@@ -169,8 +169,19 @@ def main():
                 "per": round(float(per), 2) if per is not None else None,
                 "pbr": round(float(pbr), 2) if pbr is not None else None,
                 "momentum12mPct": mom_12m,
-                "eps": info.get("trailingEps"),
-                "forwardEps": info.get("forwardEps"),
+                "eps": round(float(info["trailingEps"]), 2) if isinstance(info, dict) and info.get("trailingEps") is not None else None,
+                "forwardEps": round(float(info["forwardEps"]), 2) if isinstance(info, dict) and info.get("forwardEps") is not None else None,
+                "fcfYieldPct": (
+                    round((float(info["freeCashflow"]) / float(info["marketCap"])) * 100, 2)
+                    if isinstance(info, dict)
+                    and info.get("freeCashflow") is not None
+                    and isinstance(info.get("marketCap"), (int, float))
+                    and info["marketCap"] > 0
+                    else None
+                ),
+                "evEbitda": round(float(info["enterpriseToEbitda"]), 2) if isinstance(info, dict) and info.get("enterpriseToEbitda") is not None else None,
+                "totalDebtB": round(float(info["totalDebt"]) / 1e9, 2) if isinstance(info, dict) and info.get("totalDebt") is not None else None,
+                "totalCashB": round(float(info["totalCash"]) / 1e9, 2) if isinstance(info, dict) and info.get("totalCash") is not None else None,
             })
         except Exception as exc:
             errors.append({"ticker": ticker, "error": str(exc)})
