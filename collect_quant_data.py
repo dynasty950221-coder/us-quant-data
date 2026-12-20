@@ -169,6 +169,8 @@ def main():
                 "per": round(float(per), 2) if per is not None else None,
                 "pbr": round(float(pbr), 2) if pbr is not None else None,
                 "momentum12mPct": mom_12m,
+                "eps": info.get("trailingEps"),
+                "forwardEps": info.get("forwardEps"),
             })
         except Exception as exc:
             errors.append({"ticker": ticker, "error": str(exc)})
