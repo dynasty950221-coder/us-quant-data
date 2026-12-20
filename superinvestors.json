@@ -1,0 +1,1713 @@
+{
+  "source": "dataroma-13f",
+  "sourceUrl": "https://www.dataroma.com/m/managers.php",
+  "updatedAtUtc": "2026-12-20T08:50:08.137400+00:00",
+  "managerCount": 30,
+  "managers": [
+    {
+      "id": "abrams-bison-investments",
+      "name": "Abrams Bison Investments",
+      "portfolioValue": "$1.98 B",
+      "stockCount": 12,
+      "holdings": [
+        {
+          "ticker": "SNX",
+          "name": "SYNNEX Corp.",
+          "weightPct": 26.22
+        },
+        {
+          "ticker": "AMAT",
+          "name": "Applied Materials",
+          "weightPct": 19.42
+        },
+        {
+          "ticker": "BFAM",
+          "name": "Bright Horizons Family Solutions Inc.",
+          "weightPct": 9.18
+        },
+        {
+          "ticker": "URBN",
+          "name": "Urban Outfitters Inc.",
+          "weightPct": 8.6
+        },
+        {
+          "ticker": "SUNB",
+          "name": "Sunbelt Rentals Holdings Inc",
+          "weightPct": 7.61
+        },
+        {
+          "ticker": "ACHC",
+          "name": "Acadia Healthcare Co.",
+          "weightPct": 5.78
+        },
+        {
+          "ticker": "MDLN",
+          "name": "Medline Inc Cl A",
+          "weightPct": 5.75
+        },
+        {
+          "ticker": "TFX",
+          "name": "Teleflex",
+          "weightPct": 5.01
+        },
+        {
+          "ticker": "NYT",
+          "name": "New York Times CL A",
+          "weightPct": 4.28
+        },
+        {
+          "ticker": "COF",
+          "name": "Capital One Financial",
+          "weightPct": 4.14
+        }
+      ]
+    },
+    {
+      "id": "ako-capital",
+      "name": "AKO Capital",
+      "portfolioValue": "$3.16 B",
+      "stockCount": 18,
+      "holdings": [
+        {
+          "ticker": "ALC",
+          "name": "Alcon Inc.",
+          "weightPct": 17.68
+        },
+        {
+          "ticker": "SUNB",
+          "name": "Sunbelt Rentals Holdings Inc",
+          "weightPct": 15.81
+        },
+        {
+          "ticker": "RACE",
+          "name": "Ferrari NV",
+          "weightPct": 9.25
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 8.44
+        },
+        {
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "weightPct": 7.99
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 7.48
+        },
+        {
+          "ticker": "GE",
+          "name": "GE Aerospace",
+          "weightPct": 5.89
+        },
+        {
+          "ticker": "ICE",
+          "name": "Intercontinental Exchange Inc.",
+          "weightPct": 5.19
+        },
+        {
+          "ticker": "MCO",
+          "name": "Moody's Corp.",
+          "weightPct": 5.03
+        },
+        {
+          "ticker": "APD",
+          "name": "Air Products & Chemicals",
+          "weightPct": 4.31
+        }
+      ]
+    },
+    {
+      "id": "alex-roepers-atlantic-investment-managem",
+      "name": "Alex Roepers - Atlantic Investment Management",
+      "portfolioValue": "$180 M",
+      "stockCount": 11,
+      "holdings": [
+        {
+          "ticker": "APTV",
+          "name": "Aptiv PLC",
+          "weightPct": 17.64
+        },
+        {
+          "ticker": "KEX",
+          "name": "Kirby Corp.",
+          "weightPct": 16.73
+        },
+        {
+          "ticker": "WFRD",
+          "name": "Weatherford International Corp.",
+          "weightPct": 13.34
+        },
+        {
+          "ticker": "PVH",
+          "name": "PVH Corp.",
+          "weightPct": 10.99
+        },
+        {
+          "ticker": "XRAY",
+          "name": "DENTSPLY SIRONA Inc.",
+          "weightPct": 10.02
+        },
+        {
+          "ticker": "ABM",
+          "name": "ABM Industries",
+          "weightPct": 9.55
+        },
+        {
+          "ticker": "OSK",
+          "name": "Oshkosh Corp.",
+          "weightPct": 8.1
+        },
+        {
+          "ticker": "NOMD",
+          "name": "Nomad Foods Ltd",
+          "weightPct": 6.65
+        },
+        {
+          "ticker": "DCH",
+          "name": "Dauch Corp.",
+          "weightPct": 2.9
+        },
+        {
+          "ticker": "NESR",
+          "name": "National Energy Services Reunited Corp.",
+          "weightPct": 2.41
+        }
+      ]
+    },
+    {
+      "id": "altarock-partners",
+      "name": "AltaRock Partners",
+      "portfolioValue": "$4.21 B",
+      "stockCount": 8,
+      "holdings": [
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 32.15
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 28.53
+        },
+        {
+          "ticker": "TDG",
+          "name": "TransDigm Group Inc.",
+          "weightPct": 21.67
+        },
+        {
+          "ticker": "MA",
+          "name": "Mastercard Inc.",
+          "weightPct": 9.21
+        },
+        {
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "weightPct": 6.56
+        },
+        {
+          "ticker": "MCO",
+          "name": "Moody's Corp.",
+          "weightPct": 1.43
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "weightPct": 0.32
+        },
+        {
+          "ticker": "HLT",
+          "name": "Hilton Worldwide Holdings",
+          "weightPct": 0.11
+        }
+      ]
+    },
+    {
+      "id": "arnold-van-den-berg-century-management",
+      "name": "Arnold Van Den Berg - Century Management",
+      "portfolioValue": "$488 M",
+      "stockCount": 121,
+      "holdings": [
+        {
+          "ticker": "PHYS",
+          "name": "Sprott Physical Gold Trust",
+          "weightPct": 5.45
+        },
+        {
+          "ticker": "DELL",
+          "name": "Dell Technologies Inc.",
+          "weightPct": 4.58
+        },
+        {
+          "ticker": "XOM",
+          "name": "ExxonMobil Holdings Corp.",
+          "weightPct": 4.19
+        },
+        {
+          "ticker": "SA",
+          "name": "Seabridge Gold Inc.",
+          "weightPct": 3.8
+        },
+        {
+          "ticker": "INTC",
+          "name": "Intel Corp.",
+          "weightPct": 3.46
+        },
+        {
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. CL C",
+          "weightPct": 3.2
+        },
+        {
+          "ticker": "FANG",
+          "name": "Diamondback Energy Inc.",
+          "weightPct": 3.07
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 2.93
+        },
+        {
+          "ticker": "LUMN",
+          "name": "Lumen Technologies Inc.",
+          "weightPct": 2.7
+        },
+        {
+          "ticker": "COHR",
+          "name": "Coherent Corp.",
+          "weightPct": 2.49
+        }
+      ]
+    },
+    {
+      "id": "bill-melinda-gates-foundation-trust",
+      "name": "Bill & Melinda Gates Foundation Trust",
+      "portfolioValue": "$29.9 B",
+      "stockCount": 25,
+      "holdings": [
+        {
+          "ticker": "BRK.B",
+          "name": "Berkshire Hathaway CL B",
+          "weightPct": 20.74
+        },
+        {
+          "ticker": "CNI",
+          "name": "Canadian Natl Railway Co.",
+          "weightPct": 20.61
+        },
+        {
+          "ticker": "CAT",
+          "name": "Caterpillar Inc.",
+          "weightPct": 17.23
+        },
+        {
+          "ticker": "WM",
+          "name": "Waste Management Inc.",
+          "weightPct": 13.99
+        },
+        {
+          "ticker": "DE",
+          "name": "Deere & Co.",
+          "weightPct": 7.99
+        },
+        {
+          "ticker": "ECL",
+          "name": "Ecolab Inc.",
+          "weightPct": 4.79
+        },
+        {
+          "ticker": "WMT",
+          "name": "Walmart Inc.",
+          "weightPct": 2.92
+        },
+        {
+          "ticker": "FDX",
+          "name": "FedEx Corp.",
+          "weightPct": 2.27
+        },
+        {
+          "ticker": "KOF",
+          "name": "Coca-Cola FEMSA S A CV",
+          "weightPct": 2.25
+        },
+        {
+          "ticker": "WCN",
+          "name": "Waste Connections",
+          "weightPct": 1.05
+        }
+      ]
+    },
+    {
+      "id": "bill-ackman-pershing-square-capital-mana",
+      "name": "Bill Ackman - Pershing Square Capital Management",
+      "portfolioValue": "$30.8 B",
+      "stockCount": 16,
+      "holdings": [
+        {
+          "ticker": "PS",
+          "name": "Pershing Square Inc.",
+          "weightPct": 33.48
+        },
+        {
+          "ticker": "UBER",
+          "name": "Uber Technologies Inc.",
+          "weightPct": 7.62
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 6.88
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 6.77
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 6.67
+        },
+        {
+          "ticker": "HHH",
+          "name": "Howard Hughes Holdings Inc.",
+          "weightPct": 6.66
+        },
+        {
+          "ticker": "BN",
+          "name": "Brookfield Corp.",
+          "weightPct": 6.08
+        },
+        {
+          "ticker": "QSR",
+          "name": "Restaurant Brands International",
+          "weightPct": 5.08
+        },
+        {
+          "ticker": "NFLX",
+          "name": "Netflix Inc.",
+          "weightPct": 3.48
+        },
+        {
+          "ticker": "MA",
+          "name": "Mastercard Inc.",
+          "weightPct": 3.38
+        }
+      ]
+    },
+    {
+      "id": "bill-miller-miller-value-partners",
+      "name": "Bill Miller - Miller Value Partners",
+      "portfolioValue": "$461 M",
+      "stockCount": 53,
+      "holdings": [
+        {
+          "ticker": "NBR",
+          "name": "Nabors Industries Ltd.",
+          "weightPct": 8.66
+        },
+        {
+          "ticker": "GTN",
+          "name": "Gray Television Inc.",
+          "weightPct": 7.93
+        },
+        {
+          "ticker": "CRGY",
+          "name": "Crescent Energy Inc A",
+          "weightPct": 7.31
+        },
+        {
+          "ticker": "SPUU",
+          "name": "Dir Dai S&P 500 Bu 2x ETF Us",
+          "weightPct": 6.9
+        },
+        {
+          "ticker": "CNDT",
+          "name": "Conduent Inc.",
+          "weightPct": 4.66
+        },
+        {
+          "ticker": "CNXC",
+          "name": "Concentrix Corp.",
+          "weightPct": 4.6
+        },
+        {
+          "ticker": "QUAD",
+          "name": "Quad/Graphics Inc.",
+          "weightPct": 4.0
+        },
+        {
+          "ticker": "BLMN",
+          "name": "Bloomin Brands Inc.",
+          "weightPct": 3.88
+        },
+        {
+          "ticker": "LNC",
+          "name": "Lincoln National",
+          "weightPct": 3.8
+        },
+        {
+          "ticker": "COTY",
+          "name": "Coty Inc.",
+          "weightPct": 3.73
+        }
+      ]
+    },
+    {
+      "id": "bill-nygren-oakmark-funds",
+      "name": "Bill Nygren - Oakmark Funds",
+      "portfolioValue": "$76.8 B",
+      "stockCount": 176,
+      "holdings": [
+        {
+          "ticker": "CRM",
+          "name": "Salesforce.com",
+          "weightPct": 4.54
+        },
+        {
+          "ticker": "IQV",
+          "name": "IQVIA Holdings Inc.",
+          "weightPct": 3.66
+        },
+        {
+          "ticker": "ICE",
+          "name": "Intercontinental Exchange Inc.",
+          "weightPct": 3.57
+        },
+        {
+          "ticker": "ABNB",
+          "name": "Airbnb Inc.",
+          "weightPct": 3.48
+        },
+        {
+          "ticker": "KDP",
+          "name": "Keurig Dr Pepper Inc.",
+          "weightPct": 3.19
+        },
+        {
+          "ticker": "SCHW",
+          "name": "Charles Schwab Corp.",
+          "weightPct": 2.97
+        },
+        {
+          "ticker": "COF",
+          "name": "Capital One Financial",
+          "weightPct": 2.84
+        },
+        {
+          "ticker": "COP",
+          "name": "ConocoPhillips",
+          "weightPct": 2.44
+        },
+        {
+          "ticker": "ELV",
+          "name": "Elevance Health Inc.",
+          "weightPct": 2.42
+        },
+        {
+          "ticker": "MRSH",
+          "name": "Marsh",
+          "weightPct": 2.4
+        }
+      ]
+    },
+    {
+      "id": "bruce-berkowitz-fairholme-capital",
+      "name": "Bruce Berkowitz - Fairholme Capital",
+      "portfolioValue": "$1.55 B",
+      "stockCount": 14,
+      "holdings": [
+        {
+          "ticker": "JOE",
+          "name": "St. Joe Co.",
+          "weightPct": 77.17
+        },
+        {
+          "ticker": "EPD",
+          "name": "Enterprise Products Partners LP",
+          "weightPct": 12.54
+        },
+        {
+          "ticker": "BRK.B",
+          "name": "Berkshire Hathaway CL B",
+          "weightPct": 3.22
+        },
+        {
+          "ticker": "OZK",
+          "name": "Bank OZK",
+          "weightPct": 2.73
+        },
+        {
+          "ticker": "WRB",
+          "name": "W.R. Berkley Corp.",
+          "weightPct": 1.12
+        },
+        {
+          "ticker": "BRK.A",
+          "name": "Berkshire Hathaway CL A",
+          "weightPct": 1.01
+        },
+        {
+          "ticker": "PGR",
+          "name": "Progressive Corp.",
+          "weightPct": 0.97
+        },
+        {
+          "ticker": "PFE",
+          "name": "Pfizer Inc.",
+          "weightPct": 0.43
+        },
+        {
+          "ticker": "KHC",
+          "name": "Kraft Heinz Co.",
+          "weightPct": 0.3
+        },
+        {
+          "ticker": "CF",
+          "name": "CF Industries Holdings Inc.",
+          "weightPct": 0.15
+        }
+      ]
+    },
+    {
+      "id": "bryan-lawrence-oakcliff-capital",
+      "name": "Bryan Lawrence - Oakcliff Capital",
+      "portfolioValue": "$262 M",
+      "stockCount": 9,
+      "holdings": [
+        {
+          "ticker": "IBKR",
+          "name": "Interactive Brokers Group Inc.",
+          "weightPct": 33.56
+        },
+        {
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. CL C",
+          "weightPct": 15.35
+        },
+        {
+          "ticker": "GIL",
+          "name": "Gildan Activewear Inc.",
+          "weightPct": 11.08
+        },
+        {
+          "ticker": "TDG",
+          "name": "TransDigm Group Inc.",
+          "weightPct": 9.97
+        },
+        {
+          "ticker": "MLM",
+          "name": "Martin Marietta",
+          "weightPct": 8.4
+        },
+        {
+          "ticker": "GWRE",
+          "name": "Guidewire Software Inc.",
+          "weightPct": 6.7
+        },
+        {
+          "ticker": "MCO",
+          "name": "Moody's Corp.",
+          "weightPct": 5.89
+        },
+        {
+          "ticker": "SGU",
+          "name": "Star Gas Partners LP",
+          "weightPct": 5.38
+        },
+        {
+          "ticker": "LEN",
+          "name": "Lennar Corp.",
+          "weightPct": 3.67
+        }
+      ]
+    },
+    {
+      "id": "carl-icahn-icahn-capital-management",
+      "name": "Carl Icahn - Icahn Capital Management",
+      "portfolioValue": "$9.43 B",
+      "stockCount": 10,
+      "holdings": [
+        {
+          "ticker": "IEP",
+          "name": "Icahn Enterprises",
+          "weightPct": 47.18
+        },
+        {
+          "ticker": "CVI",
+          "name": "CVR Energy Inc.",
+          "weightPct": 38.51
+        },
+        {
+          "ticker": "UAN",
+          "name": "CVR Partners LP",
+          "weightPct": 5.47
+        },
+        {
+          "ticker": "CTRI",
+          "name": "Centuri Holdings Inc",
+          "weightPct": 3.05
+        },
+        {
+          "ticker": "IFF",
+          "name": "International Flavors & Fragrances Inc.",
+          "weightPct": 2.65
+        },
+        {
+          "ticker": "CZR",
+          "name": "Caesars Entertainment",
+          "weightPct": 0.77
+        },
+        {
+          "ticker": "MNRO",
+          "name": "Monro Inc.",
+          "weightPct": 0.75
+        },
+        {
+          "ticker": "SD",
+          "name": "SandRidge Energy Inc.",
+          "weightPct": 0.73
+        },
+        {
+          "ticker": "ECHO",
+          "name": "EchoStar Corp.",
+          "weightPct": 0.47
+        },
+        {
+          "ticker": "BLCO",
+          "name": "Bausch + Lomb Corp",
+          "weightPct": 0.43
+        }
+      ]
+    },
+    {
+      "id": "chase-coleman-tiger-global-management",
+      "name": "Chase Coleman - Tiger Global Management",
+      "portfolioValue": "$20.2 B",
+      "stockCount": 45,
+      "holdings": [
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA Corp.",
+          "weightPct": 13.59
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 11.46
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 8.08
+        },
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor S.A.",
+          "weightPct": 7.09
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 5.76
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "weightPct": 5.71
+        },
+        {
+          "ticker": "CPAY",
+          "name": "Corpay Inc.",
+          "weightPct": 4.14
+        },
+        {
+          "ticker": "CBRS",
+          "name": "Cerebras Systems Inc A",
+          "weightPct": 3.92
+        },
+        {
+          "ticker": "LRCX",
+          "name": "Lam Research",
+          "weightPct": 3.57
+        },
+        {
+          "ticker": "SE",
+          "name": "Sea Ltd",
+          "weightPct": 3.43
+        }
+      ]
+    },
+    {
+      "id": "chris-hohn-tci-fund-management",
+      "name": "Chris Hohn - TCI Fund Management",
+      "portfolioValue": "$49.6 B",
+      "stockCount": 12,
+      "holdings": [
+        {
+          "ticker": "GE",
+          "name": "GE Aerospace",
+          "weightPct": 29.83
+        },
+        {
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "weightPct": 22.02
+        },
+        {
+          "ticker": "MCO",
+          "name": "Moody's Corp.",
+          "weightPct": 13.08
+        },
+        {
+          "ticker": "SPGI",
+          "name": "S&P Global Inc.",
+          "weightPct": 11.2
+        },
+        {
+          "ticker": "CP",
+          "name": "Canadian Pacific Kansas City",
+          "weightPct": 7.64
+        },
+        {
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. CL C",
+          "weightPct": 6.92
+        },
+        {
+          "ticker": "FER",
+          "name": "Ferrovial Se",
+          "weightPct": 2.27
+        },
+        {
+          "ticker": "CNI",
+          "name": "Canadian Natl Railway Co.",
+          "weightPct": 2.26
+        },
+        {
+          "ticker": "MLM",
+          "name": "Martin Marietta",
+          "weightPct": 1.74
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "weightPct": 1.64
+        }
+      ]
+    },
+    {
+      "id": "christopher-bloomstran-semper-augustus",
+      "name": "Christopher Bloomstran - Semper Augustus",
+      "portfolioValue": "$890 M",
+      "stockCount": 51,
+      "holdings": [
+        {
+          "ticker": "BRK.B",
+          "name": "Berkshire Hathaway CL B",
+          "weightPct": 15.55
+        },
+        {
+          "ticker": "BRK.A",
+          "name": "Berkshire Hathaway CL A",
+          "weightPct": 10.08
+        },
+        {
+          "ticker": "DG",
+          "name": "Dollar General",
+          "weightPct": 8.51
+        },
+        {
+          "ticker": "ALK",
+          "name": "Alaska Air Group",
+          "weightPct": 7.96
+        },
+        {
+          "ticker": "DLTR",
+          "name": "Dollar Tree Inc.",
+          "weightPct": 6.73
+        },
+        {
+          "ticker": "OLN",
+          "name": "Olin Corp.",
+          "weightPct": 6.55
+        },
+        {
+          "ticker": "DECK",
+          "name": "Deckers Outdoor",
+          "weightPct": 6.34
+        },
+        {
+          "ticker": "BLDR",
+          "name": "Builders FirstSource Inc.",
+          "weightPct": 5.54
+        },
+        {
+          "ticker": "NEM",
+          "name": "Newmont Corp.",
+          "weightPct": 5.37
+        },
+        {
+          "ticker": "KGC",
+          "name": "Kinross Gold Corp.",
+          "weightPct": 3.79
+        }
+      ]
+    },
+    {
+      "id": "christopher-davis-davis-advisors",
+      "name": "Christopher Davis - Davis Advisors",
+      "portfolioValue": "$23.2 B",
+      "stockCount": 117,
+      "holdings": [
+        {
+          "ticker": "COF",
+          "name": "Capital One Financial",
+          "weightPct": 7.0
+        },
+        {
+          "ticker": "VTRS",
+          "name": "Viatris Inc.",
+          "weightPct": 5.54
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 5.22
+        },
+        {
+          "ticker": "USB",
+          "name": "U.S. Bancorp",
+          "weightPct": 5.2
+        },
+        {
+          "ticker": "DVN",
+          "name": "Devon Energy Corp.",
+          "weightPct": 5.17
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 4.72
+        },
+        {
+          "ticker": "CVS",
+          "name": "CVS Health Corp.",
+          "weightPct": 4.4
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "weightPct": 4.12
+        },
+        {
+          "ticker": "MGM",
+          "name": "MGM Resorts International",
+          "weightPct": 3.22
+        },
+        {
+          "ticker": "MKL",
+          "name": "Markel Group Inc.",
+          "weightPct": 2.99
+        }
+      ]
+    },
+    {
+      "id": "chuck-akre-akre-capital-management",
+      "name": "Chuck Akre - Akre Capital Management",
+      "portfolioValue": "$4.4 B",
+      "stockCount": 20,
+      "holdings": [
+        {
+          "ticker": "MA",
+          "name": "Mastercard Inc.",
+          "weightPct": 22.04
+        },
+        {
+          "ticker": "MCO",
+          "name": "Moody's Corp.",
+          "weightPct": 10.51
+        },
+        {
+          "ticker": "KKR",
+          "name": "KKR & Co. L.P.",
+          "weightPct": 8.94
+        },
+        {
+          "ticker": "BN",
+          "name": "Brookfield Corp.",
+          "weightPct": 8.7
+        },
+        {
+          "ticker": "ROP",
+          "name": "Roper Technologies Inc.",
+          "weightPct": 7.96
+        },
+        {
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "weightPct": 7.59
+        },
+        {
+          "ticker": "CSGP",
+          "name": "CoStar Group Inc.",
+          "weightPct": 6.73
+        },
+        {
+          "ticker": "FICO",
+          "name": "Fair Isaac Corp.",
+          "weightPct": 5.06
+        },
+        {
+          "ticker": "CPRT",
+          "name": "Copart Inc.",
+          "weightPct": 4.6
+        },
+        {
+          "ticker": "CCC",
+          "name": "CCC Intelligent Solutions Hldgs Inc.",
+          "weightPct": 4.42
+        }
+      ]
+    },
+    {
+      "id": "clifford-sosin-cas-investment-partners",
+      "name": "Clifford Sosin - CAS Investment Partners",
+      "portfolioValue": "$1.72 B",
+      "stockCount": 6,
+      "holdings": [
+        {
+          "ticker": "CVNA",
+          "name": "Carvana Co.",
+          "weightPct": 79.93
+        },
+        {
+          "ticker": "HGV",
+          "name": "Hilton Grand Vacations Inc.",
+          "weightPct": 10.23
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 7.29
+        },
+        {
+          "ticker": "VAC",
+          "name": "Marriott Vacations Worldwide",
+          "weightPct": 2.32
+        },
+        {
+          "ticker": "SWIM",
+          "name": "Latham Group Inc",
+          "weightPct": 0.16
+        },
+        {
+          "ticker": "CDLX",
+          "name": "Cardlytics Inc.",
+          "weightPct": 0.08
+        }
+      ]
+    },
+    {
+      "id": "daniel-loeb-third-point",
+      "name": "Daniel Loeb - Third Point",
+      "portfolioValue": "$4.46 B",
+      "stockCount": 34,
+      "holdings": [
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 10.66
+        },
+        {
+          "ticker": "UNM",
+          "name": "Unum Group",
+          "weightPct": 9.84
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA Corp.",
+          "weightPct": 7.69
+        },
+        {
+          "ticker": "CRH",
+          "name": "CRH plc",
+          "weightPct": 5.28
+        },
+        {
+          "ticker": "XYZ",
+          "name": "Block Inc.",
+          "weightPct": 5.25
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 5.18
+        },
+        {
+          "ticker": "FLEX",
+          "name": "Flex Ltd.",
+          "weightPct": 4.94
+        },
+        {
+          "ticker": "COF",
+          "name": "Capital One Financial",
+          "weightPct": 4.81
+        },
+        {
+          "ticker": "KEYS",
+          "name": "Keysight Technologies Inc.",
+          "weightPct": 4.66
+        },
+        {
+          "ticker": "LYV",
+          "name": "Live Nation Inc.",
+          "weightPct": 4.54
+        }
+      ]
+    },
+    {
+      "id": "david-abrams-abrams-capital-management",
+      "name": "David Abrams - Abrams Capital Management",
+      "portfolioValue": "$4.81 B",
+      "stockCount": 12,
+      "holdings": [
+        {
+          "ticker": "LOAR",
+          "name": "Loar Holdings Inc",
+          "weightPct": 41.02
+        },
+        {
+          "ticker": "LAD",
+          "name": "Lithia Motors Inc.",
+          "weightPct": 15.12
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "weightPct": 9.81
+        },
+        {
+          "ticker": "ABG",
+          "name": "Asbury Automotive Group Inc.",
+          "weightPct": 7.73
+        },
+        {
+          "ticker": "SGI",
+          "name": "Somnigroup International Inc.",
+          "weightPct": 7.49
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 4.91
+        },
+        {
+          "ticker": "WTW",
+          "name": "Willis Towers Watson plc",
+          "weightPct": 4.32
+        },
+        {
+          "ticker": "CPNG",
+          "name": "Coupang Inc.",
+          "weightPct": 3.76
+        },
+        {
+          "ticker": "UHAL.B",
+          "name": "U Haul Holding Co Non Voting",
+          "weightPct": 3.58
+        },
+        {
+          "ticker": "GFL",
+          "name": "Gfl Environmental Inc Sub Vt",
+          "weightPct": 2.07
+        }
+      ]
+    },
+    {
+      "id": "david-einhorn-greenlight-capital",
+      "name": "David Einhorn - Greenlight Capital",
+      "portfolioValue": "$3.55 B",
+      "stockCount": 45,
+      "holdings": [
+        {
+          "ticker": "GRBK",
+          "name": "Green Brick Partners",
+          "weightPct": 17.61
+        },
+        {
+          "ticker": "FLR",
+          "name": "Fluor Corp.",
+          "weightPct": 6.21
+        },
+        {
+          "ticker": "CNR",
+          "name": "Core Natural Resources Inc.",
+          "weightPct": 5.45
+        },
+        {
+          "ticker": "VGNT",
+          "name": "Versigent Plc",
+          "weightPct": 4.07
+        },
+        {
+          "ticker": "BHF",
+          "name": "Brighthouse Financial Inc.",
+          "weightPct": 3.99
+        },
+        {
+          "ticker": "PCG",
+          "name": "PG&E Corp.",
+          "weightPct": 3.45
+        },
+        {
+          "ticker": "ACHC",
+          "name": "Acadia Healthcare Co.",
+          "weightPct": 3.41
+        },
+        {
+          "ticker": "CNC",
+          "name": "Centene Corp.",
+          "weightPct": 2.89
+        },
+        {
+          "ticker": "DHT",
+          "name": "DHT Holdings Inc.",
+          "weightPct": 2.72
+        },
+        {
+          "ticker": "DCH",
+          "name": "Dauch Corp.",
+          "weightPct": 2.7
+        }
+      ]
+    },
+    {
+      "id": "david-katz-matrix-asset-advisors",
+      "name": "David Katz - Matrix Asset Advisors",
+      "portfolioValue": "$1.21 B",
+      "stockCount": 100,
+      "holdings": [
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 7.31
+        },
+        {
+          "ticker": "MAVF",
+          "name": "Matrix Advisors Value ETF",
+          "weightPct": 4.53
+        },
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "weightPct": 4.14
+        },
+        {
+          "ticker": "QCOM",
+          "name": "QUALCOMM Inc.",
+          "weightPct": 3.95
+        },
+        {
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. CL C",
+          "weightPct": 3.85
+        },
+        {
+          "ticker": "JPM",
+          "name": "JPMorgan Chase & Co.",
+          "weightPct": 3.52
+        },
+        {
+          "ticker": "MS",
+          "name": "Morgan Stanley",
+          "weightPct": 3.18
+        },
+        {
+          "ticker": "PNC",
+          "name": "PNC Financial Services",
+          "weightPct": 3.18
+        },
+        {
+          "ticker": "USB",
+          "name": "U.S. Bancorp",
+          "weightPct": 3.17
+        },
+        {
+          "ticker": "PEP",
+          "name": "PepsiCo Inc.",
+          "weightPct": 3.11
+        }
+      ]
+    },
+    {
+      "id": "david-rolfe-wedgewood-partners",
+      "name": "David Rolfe - Wedgewood Partners",
+      "portfolioValue": "$461 M",
+      "stockCount": 19,
+      "holdings": [
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 10.04
+        },
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor S.A.",
+          "weightPct": 9.57
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 9.12
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "weightPct": 8.7
+        },
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "weightPct": 8.64
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 8.23
+        },
+        {
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "weightPct": 6.42
+        },
+        {
+          "ticker": "MSI",
+          "name": "Motorola Solutions Inc.",
+          "weightPct": 5.81
+        },
+        {
+          "ticker": "CB",
+          "name": "Chubb Limited",
+          "weightPct": 4.4
+        },
+        {
+          "ticker": "PGR",
+          "name": "Progressive Corp.",
+          "weightPct": 4.37
+        }
+      ]
+    },
+    {
+      "id": "david-tepper-appaloosa-management",
+      "name": "David Tepper - Appaloosa Management",
+      "portfolioValue": "$7.56 B",
+      "stockCount": 24,
+      "holdings": [
+        {
+          "ticker": "MU",
+          "name": "Micron Technology Inc.",
+          "weightPct": 17.61
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 14.75
+        },
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor S.A.",
+          "weightPct": 9.5
+        },
+        {
+          "ticker": "SPCX",
+          "name": "Space Exploration Technologies Corp.",
+          "weightPct": 7.36
+        },
+        {
+          "ticker": "UBER",
+          "name": "Uber Technologies Inc.",
+          "weightPct": 6.63
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA Corp.",
+          "weightPct": 6.04
+        },
+        {
+          "ticker": "EWY",
+          "name": "iShares MSCI South Korea ETF",
+          "weightPct": 5.09
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 5.04
+        },
+        {
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. CL C",
+          "weightPct": 4.51
+        },
+        {
+          "ticker": "VST",
+          "name": "Vistra Corp.",
+          "weightPct": 3.87
+        }
+      ]
+    },
+    {
+      "id": "dennis-hong-shawspring-partners",
+      "name": "Dennis Hong - ShawSpring Partners",
+      "portfolioValue": "$234 M",
+      "stockCount": 12,
+      "holdings": [
+        {
+          "ticker": "BABA",
+          "name": "Alibaba Group Holdings",
+          "weightPct": 19.09
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 15.65
+        },
+        {
+          "ticker": "OKTA",
+          "name": "Okta Inc.",
+          "weightPct": 13.18
+        },
+        {
+          "ticker": "ZS",
+          "name": "Zscaler Inc.",
+          "weightPct": 10.5
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 9.31
+        },
+        {
+          "ticker": "FWONK",
+          "name": "Liberty Media Corp Formula One Series C",
+          "weightPct": 6.3
+        },
+        {
+          "ticker": "CR",
+          "name": "Crane Co",
+          "weightPct": 5.52
+        },
+        {
+          "ticker": "CPNG",
+          "name": "Coupang Inc.",
+          "weightPct": 5.1
+        },
+        {
+          "ticker": "BRZE",
+          "name": "Braze Inc A",
+          "weightPct": 4.79
+        },
+        {
+          "ticker": "GDS",
+          "name": "GDS Holdings Ltd",
+          "weightPct": 4.74
+        }
+      ]
+    },
+    {
+      "id": "dodge-cox-funds",
+      "name": "Dodge & Cox Funds",
+      "portfolioValue": "$186.4 B",
+      "stockCount": 223,
+      "holdings": [
+        {
+          "ticker": "JCI",
+          "name": "Johnson Controls Intl. plc",
+          "weightPct": 4.25
+        },
+        {
+          "ticker": "SCHW",
+          "name": "Charles Schwab Corp.",
+          "weightPct": 3.87
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 3.56
+        },
+        {
+          "ticker": "RTX",
+          "name": "RTX Corp.",
+          "weightPct": 3.27
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 3.03
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 2.57
+        },
+        {
+          "ticker": "SUNB",
+          "name": "Sunbelt Rentals Holdings Inc",
+          "weightPct": 2.15
+        },
+        {
+          "ticker": "CVS",
+          "name": "CVS Health Corp.",
+          "weightPct": 2.12
+        },
+        {
+          "ticker": "HUM",
+          "name": "Humana Inc.",
+          "weightPct": 2.09
+        },
+        {
+          "ticker": "TEL",
+          "name": "TE Connectivity plc",
+          "weightPct": 2.06
+        }
+      ]
+    },
+    {
+      "id": "donald-smith-co",
+      "name": "Donald Smith & Co.",
+      "portfolioValue": "$5.71 B",
+      "stockCount": 66,
+      "holdings": [
+        {
+          "ticker": "AER",
+          "name": "AerCap Holdings N.V.",
+          "weightPct": 7.21
+        },
+        {
+          "ticker": "CGAU",
+          "name": "Centerra Gold Inc",
+          "weightPct": 6.03
+        },
+        {
+          "ticker": "EGO",
+          "name": "Eldorado Gold Corp.",
+          "weightPct": 5.85
+        },
+        {
+          "ticker": "IAG",
+          "name": "IAMGOLD Corp.",
+          "weightPct": 4.04
+        },
+        {
+          "ticker": "HOG",
+          "name": "Harley-Davidson",
+          "weightPct": 3.97
+        },
+        {
+          "ticker": "SM",
+          "name": "SM Energy Co.",
+          "weightPct": 3.84
+        },
+        {
+          "ticker": "PK",
+          "name": "Park Hotels & Resorts Inc.",
+          "weightPct": 3.81
+        },
+        {
+          "ticker": "JXN",
+          "name": "Jackson Financial Inc.",
+          "weightPct": 3.69
+        },
+        {
+          "ticker": "MHO",
+          "name": "M/I Homes",
+          "weightPct": 3.18
+        },
+        {
+          "ticker": "GNW",
+          "name": "Genworth Financial Inc.",
+          "weightPct": 3.14
+        }
+      ]
+    },
+    {
+      "id": "duan-yongping-h-h-international-investme",
+      "name": "Duan Yongping - H&H International Investment",
+      "portfolioValue": "$17.2 B",
+      "stockCount": 16,
+      "holdings": [
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "weightPct": 41.07
+        },
+        {
+          "ticker": "BRK.B",
+          "name": "Berkshire Hathaway CL B",
+          "weightPct": 24.21
+        },
+        {
+          "ticker": "PDD",
+          "name": "Pinduoduo Inc.",
+          "weightPct": 12.69
+        },
+        {
+          "ticker": "TSLA",
+          "name": "Tesla Inc.",
+          "weightPct": 8.42
+        },
+        {
+          "ticker": "OXY",
+          "name": "Occidental Petroleum",
+          "weightPct": 3.3
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA Corp.",
+          "weightPct": 3.08
+        },
+        {
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. CL C",
+          "weightPct": 2.28
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corp.",
+          "weightPct": 2.07
+        },
+        {
+          "ticker": "DIS",
+          "name": "Walt Disney Co.",
+          "weightPct": 1.04
+        },
+        {
+          "ticker": "UNH",
+          "name": "United Health Group Inc.",
+          "weightPct": 0.85
+        }
+      ]
+    },
+    {
+      "id": "first-eagle-investment-management",
+      "name": "First Eagle Investment Management",
+      "portfolioValue": "$63.6 B",
+      "stockCount": 417,
+      "holdings": [
+        {
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. CL C",
+          "weightPct": 3.94
+        },
+        {
+          "ticker": "BDX",
+          "name": "Becton Dickinson",
+          "weightPct": 3.91
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 3.69
+        },
+        {
+          "ticker": "WPM",
+          "name": "Wheaton Precious Metals Corp.",
+          "weightPct": 3.1
+        },
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor S.A.",
+          "weightPct": 2.7
+        },
+        {
+          "ticker": "CRM",
+          "name": "Salesforce.com",
+          "weightPct": 2.65
+        },
+        {
+          "ticker": "WDAY",
+          "name": "Workday Inc.",
+          "weightPct": 2.64
+        },
+        {
+          "ticker": "ELV",
+          "name": "Elevance Health Inc.",
+          "weightPct": 2.57
+        },
+        {
+          "ticker": "IMO",
+          "name": "Imperial Oil Ltd.",
+          "weightPct": 2.48
+        },
+        {
+          "ticker": "FMX",
+          "name": "Fomento Economico Mexicano",
+          "weightPct": 2.42
+        }
+      ]
+    },
+    {
+      "id": "first-pacific-advisors",
+      "name": "First Pacific Advisors",
+      "portfolioValue": "$8.18 B",
+      "stockCount": 73,
+      "holdings": [
+        {
+          "ticker": "ADI",
+          "name": "Analog Devices",
+          "weightPct": 7.39
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "weightPct": 6.22
+        },
+        {
+          "ticker": "IFF",
+          "name": "International Flavors & Fragrances Inc.",
+          "weightPct": 5.64
+        },
+        {
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. CL C",
+          "weightPct": 5.58
+        },
+        {
+          "ticker": "C",
+          "name": "Citigroup Inc.",
+          "weightPct": 4.83
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "weightPct": 4.83
+        },
+        {
+          "ticker": "BDX",
+          "name": "Becton Dickinson",
+          "weightPct": 4.68
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "weightPct": 4.14
+        },
+        {
+          "ticker": "TEL",
+          "name": "TE Connectivity plc",
+          "weightPct": 4.0
+        },
+        {
+          "ticker": "AJG",
+          "name": "Arthur J. Gallagher & Co.",
+          "weightPct": 3.78
+        }
+      ]
+    }
+  ]
+}
