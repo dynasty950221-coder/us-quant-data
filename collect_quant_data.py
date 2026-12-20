@@ -10,31 +10,70 @@ import requests
 import yfinance as yf
 
 OUT_PATH = Path("data.json")
-HEADERS = {"User-Agent": "Mozilla/5.0 (USQuantHub/1.0)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+
+FALLBACK_TICKERS = [
+    "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AVGO", "COST", "NFLX",
+    "AMD", "PEP", "ADBE", "CSCO", "TMUS", "INTC", "CMCSA", "TXN", "AMGN", "HON",
+    "QCOM", "ISRG", "BKNG", "VRTX", "ADP", "GILD", "MU", "LRCX", "PANW", "KLAC",
+    "JPM", "BAC", "WFC", "GS", "MS", "BLK", "XOM", "CVX", "JNJ", "PG",
+    "HD", "MRK", "ABBV", "KO", "CRM", "ACN", "MCD", "LIN", "PM", "UNH",
+]
+
+
+def _flatten_cols(df: pd.DataFrame) -> list[str]:
+    if isinstance(df.columns, pd.MultiIndex):
+        return [" ".join(str(x) for x in col).strip() for col in df.columns]
+    return [str(col).strip() for col in df.columns]
+
+
+def _find_ticker_series(tables: list[pd.DataFrame]) -> pd.Series | None:
+    candidates = ("ticker", "symbol", "stock symbol")
+    for df in tables:
+        cols = _flatten_cols(df)
+        for idx, col_name in enumerate(cols):
+            low = col_name.lower()
+            if any(key in low for key in candidates):
+                return df.iloc[:, idx].dropna().astype(str)
+    return None
 
 
 def fetch_tickers() -> list[tuple[str, str]]:
-    sp_url = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-    nq_url = "https://en.wikipedia.org/wiki/Nasdaq-100"
-
-    sp_html = requests.get(sp_url, headers=HEADERS, timeout=20).text
-    nq_html = requests.get(nq_url, headers=HEADERS, timeout=20).text
-
-    sp_df = pd.read_html(StringIO(sp_html))[0]
-    nq_tables = pd.read_html(StringIO(nq_html))
-    nq_df = next(t for t in nq_tables if "Ticker" in t.columns or "Symbol" in t.columns)
-
-    sp_col = "Symbol" if "Symbol" in sp_df.columns else "Ticker"
-    nq_col = "Ticker" if "Ticker" in nq_df.columns else "Symbol"
-
     universe: dict[str, set[str]] = {}
-    for raw in sp_df[sp_col].dropna().astype(str):
-        t = raw.strip().replace(".", "-")
-        universe.setdefault(t, set()).add("SP500")
 
-    for raw in nq_df[nq_col].dropna().astype(str):
-        t = raw.strip().replace(".", "-")
-        universe.setdefault(t, set()).add("NASDAQ100")
+    try:
+        sp_html = requests.get(
+            "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+            headers=HEADERS,
+            timeout=20,
+        ).text
+        sp_series = _find_ticker_series(pd.read_html(StringIO(sp_html)))
+        if sp_series is not None:
+            for raw in sp_series:
+                t = raw.strip().replace(".", "-")
+                if t and t.isalpha() or "-" in t:
+                    universe.setdefault(t, set()).add("SP500")
+    except Exception:
+        pass
+
+    try:
+        nq_html = requests.get(
+            "https://en.wikipedia.org/wiki/Nasdaq-100",
+            headers=HEADERS,
+            timeout=20,
+        ).text
+        nq_series = _find_ticker_series(pd.read_html(StringIO(nq_html)))
+        if nq_series is not None:
+            for raw in nq_series:
+                t = raw.strip().replace(".", "-")
+                if t and (t.isalpha() or "-" in t):
+                    universe.setdefault(t, set()).add("NASDAQ100")
+    except Exception:
+        pass
+
+    if not universe:
+        for t in FALLBACK_TICKERS:
+            universe.setdefault(t, set()).add("CORE")
 
     return sorted((t, ",".join(sorted(idx))) for t, idx in universe.items())
 
