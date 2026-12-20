@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-20T02:58:48.652858+00:00",
+  "updatedAtUtc": "2026-12-20T11:12:37.906281+00:00",
   "universe": "SP500+NASDAQ100",
   "count": 503,
   "errorCount": 0,
@@ -20,7 +20,11 @@
       "pbr": 6.66,
       "momentum12mPct": 35.5,
       "eps": 5.13,
-      "forwardEps": 7.54084
+      "forwardEps": 7.54,
+      "fcfYieldPct": 1.96,
+      "evEbitda": 27.21,
+      "totalDebtB": 3.65,
+      "totalCashB": 1.85
     },
     {
       "ticker": "AAPL",
@@ -38,7 +42,11 @@
       "pbr": 43.79,
       "momentum12mPct": 23.85,
       "eps": 9.23,
-      "forwardEps": 10.57294
+      "forwardEps": 10.57,
+      "fcfYieldPct": 2.15,
+      "evEbitda": 28.84,
+      "totalDebtB": 94.48,
+      "totalCashB": 56.72
     },
     {
       "ticker": "ABBV",
@@ -56,7 +64,11 @@
       "pbr": -109.98,
       "momentum12mPct": 29.49,
       "eps": 5.82,
-      "forwardEps": 16.21775
+      "forwardEps": 16.22,
+      "fcfYieldPct": 3.51,
+      "evEbitda": 18.04,
+      "totalDebtB": 81.32,
+      "totalCashB": 10.77
     },
     {
       "ticker": "ABNB",
@@ -70,11 +82,15 @@
       "ebitEvPct": 3.29,
       "roicProxyPct": 8.26,
       "roePct": 35.79,
-      "per": 34.59,
+      "per": 34.21,
       "pbr": 11.66,
       "momentum12mPct": 36.29,
-      "eps": 5.33,
-      "forwardEps": 6.34675
+      "eps": 5.39,
+      "forwardEps": 6.35,
+      "fcfYieldPct": 2.95,
+      "evEbitda": 31.2,
+      "totalDebtB": 2.52,
+      "totalCashB": 12.59
     },
     {
       "ticker": "ABT",
@@ -92,7 +108,11 @@
       "pbr": 3.56,
       "momentum12mPct": -14.28,
       "eps": 2.71,
-      "forwardEps": 5.93141
+      "forwardEps": 5.93,
+      "fcfYieldPct": 3.34,
+      "evEbitda": 18.28,
+      "totalDebtB": 31.44,
+      "totalCashB": 4.3
     },
     {
       "ticker": "ACGL",
@@ -110,7 +130,11 @@
       "pbr": 1.47,
       "momentum12mPct": 4.15,
       "eps": 12.29,
-      "forwardEps": 9.96686
+      "forwardEps": 9.97,
+      "fcfYieldPct": 11.96,
+      "evEbitda": 6.34,
+      "totalDebtB": 4.29,
+      "totalCashB": 4.46
     },
     {
       "ticker": "ACN",
@@ -128,7 +152,11 @@
       "pbr": 4.19,
       "momentum12mPct": -16.05,
       "eps": 14.08,
-      "forwardEps": 15.6698
+      "forwardEps": 15.67,
+      "fcfYieldPct": 7.25,
+      "evEbitda": 10.29,
+      "totalDebtB": 14.51,
+      "totalCashB": 7.39
     },
     {
       "ticker": "ADBE",
@@ -146,7 +174,11 @@
       "pbr": 6.53,
       "momentum12mPct": -42.37,
       "eps": 18.51,
-      "forwardEps": 30.80575
+      "forwardEps": 30.81,
+      "fcfYieldPct": null,
+      "evEbitda": 7.84,
+      "totalDebtB": 6.54,
+      "totalCashB": 5.95
     },
     {
       "ticker": "ADI",
@@ -164,7 +196,11 @@
       "pbr": 5.23,
       "momentum12mPct": 35.4,
       "eps": 10.33,
-      "forwardEps": 19.79483
+      "forwardEps": 19.79,
+      "fcfYieldPct": 2.5,
+      "evEbitda": 23.35,
+      "totalDebtB": 11.8,
+      "totalCashB": 5.21
     },
     {
       "ticker": "ADM",
@@ -182,7 +218,11 @@
       "pbr": 1.23,
       "momentum12mPct": 8.61,
       "eps": 5.1,
-      "forwardEps": 5.74091
+      "forwardEps": 5.74,
+      "fcfYieldPct": -3.86,
+      "evEbitda": 10.98,
+      "totalDebtB": 10.06,
+      "totalCashB": 0.76
     },
     {
       "ticker": "ADP",
@@ -200,7 +240,11 @@
       "pbr": 24.16,
       "momentum12mPct": 24.03,
       "eps": 11.45,
-      "forwardEps": 13.52253
+      "forwardEps": 13.52,
+      "fcfYieldPct": 5.26,
+      "evEbitda": 19.1,
+      "totalDebtB": 5.59,
+      "totalCashB": 3.33
     },
     {
       "ticker": "ADSK",
@@ -218,7 +262,11 @@
       "pbr": 12.13,
       "momentum12mPct": -25.77,
       "eps": 8.8,
-      "forwardEps": 14.26543
+      "forwardEps": 14.27,
+      "fcfYieldPct": 6.86,
+      "evEbitda": 20.73,
+      "totalDebtB": 4.7,
+      "totalCashB": 1.71
     },
     {
       "ticker": "AEE",
@@ -236,7 +284,11 @@
       "pbr": 2.08,
       "momentum12mPct": 11.39,
       "eps": 5.75,
-      "forwardEps": 5.83155
+      "forwardEps": 5.83,
+      "fcfYieldPct": -8.61,
+      "evEbitda": 13.03,
+      "totalDebtB": 22.51,
+      "totalCashB": 0.04
     },
     {
       "ticker": "AEP",
@@ -254,7 +306,11 @@
       "pbr": 2.06,
       "momentum12mPct": 11.64,
       "eps": 6.12,
-      "forwardEps": 6.9039
+      "forwardEps": 6.9,
+      "fcfYieldPct": -11.51,
+      "evEbitda": 13.03,
+      "totalDebtB": 55.13,
+      "totalCashB": 0.67
     },
     {
       "ticker": "AFL",
@@ -272,7 +328,11 @@
       "pbr": 1.92,
       "momentum12mPct": 5.07,
       "eps": 6.85,
-      "forwardEps": 7.75202
+      "forwardEps": 7.75,
+      "fcfYieldPct": 6.75,
+      "evEbitda": 13.93,
+      "totalDebtB": 15.88,
+      "totalCashB": 8.2
     },
     {
       "ticker": "AIG",
@@ -290,7 +350,11 @@
       "pbr": 0.99,
       "momentum12mPct": -11.15,
       "eps": 6.13,
-      "forwardEps": 8.76452
+      "forwardEps": 8.76,
+      "fcfYieldPct": 19.54,
+      "evEbitda": 4.28,
+      "totalDebtB": 10.41,
+      "totalCashB": 11.85
     },
     {
       "ticker": "AIZ",
@@ -308,7 +372,11 @@
       "pbr": 2.46,
       "momentum12mPct": 27.2,
       "eps": 21.46,
-      "forwardEps": 24.46013
+      "forwardEps": 24.46,
+      "fcfYieldPct": 17.21,
+      "evEbitda": 8.43,
+      "totalDebtB": 2.21,
+      "totalCashB": 2.08
     },
     {
       "ticker": "AJG",
@@ -326,7 +394,11 @@
       "pbr": 2.99,
       "momentum12mPct": 11.97,
       "eps": 6.55,
-      "forwardEps": 14.79312
+      "forwardEps": 14.79,
+      "fcfYieldPct": 3.84,
+      "evEbitda": 18.29,
+      "totalDebtB": 13.49,
+      "totalCashB": 1.21
     },
     {
       "ticker": "AKAM",
@@ -344,7 +416,11 @@
       "pbr": 3.33,
       "momentum12mPct": 33.57,
       "eps": 2.72,
-      "forwardEps": 6.89688
+      "forwardEps": 6.9,
+      "fcfYieldPct": 1.11,
+      "evEbitda": 22.34,
+      "totalDebtB": 9.45,
+      "totalCashB": 3.52
     },
     {
       "ticker": "ALB",
@@ -362,7 +438,11 @@
       "pbr": 1.15,
       "momentum12mPct": -43.53,
       "eps": 4.15,
-      "forwardEps": 6.76548
+      "forwardEps": 6.77,
+      "fcfYieldPct": 13.03,
+      "evEbitda": 7.23,
+      "totalDebtB": 2.0,
+      "totalCashB": 1.85
     },
     {
       "ticker": "ALGN",
@@ -380,7 +460,11 @@
       "pbr": 2.37,
       "momentum12mPct": -8.38,
       "eps": 6.97,
-      "forwardEps": 12.27222
+      "forwardEps": 12.27,
+      "fcfYieldPct": 5.63,
+      "evEbitda": 9.54,
+      "totalDebtB": 0.15,
+      "totalCashB": 1.14
     },
     {
       "ticker": "ALL",
@@ -398,7 +482,11 @@
       "pbr": 2.11,
       "momentum12mPct": 27.32,
       "eps": 43.9,
-      "forwardEps": 28.63629
+      "forwardEps": 28.64,
+      "fcfYieldPct": 13.95,
+      "evEbitda": 4.26,
+      "totalDebtB": 7.49,
+      "totalCashB": 6.33
     },
     {
       "ticker": "ALLE",
@@ -416,7 +504,11 @@
       "pbr": 7.04,
       "momentum12mPct": 14.99,
       "eps": 7.94,
-      "forwardEps": 10.11131
+      "forwardEps": 10.11,
+      "fcfYieldPct": 3.8,
+      "evEbitda": 15.59,
+      "totalDebtB": 2.22,
+      "totalCashB": 0.39
     },
     {
       "ticker": "AMAT",
@@ -430,11 +522,15 @@
       "ebitEvPct": 4.61,
       "roicProxyPct": 17.36,
       "roePct": 43.37,
-      "per": 26.01,
+      "per": 25.87,
       "pbr": 9.93,
       "momentum12mPct": 28.67,
-      "eps": 12.62,
-      "forwardEps": 24.79535
+      "eps": 12.69,
+      "forwardEps": 24.8,
+      "fcfYieldPct": 0.93,
+      "evEbitda": 21.51,
+      "totalDebtB": 7.31,
+      "totalCashB": 9.34
     },
     {
       "ticker": "AMCR",
@@ -452,7 +548,11 @@
       "pbr": 1.6,
       "momentum12mPct": 3.74,
       "eps": 2.33,
-      "forwardEps": 4.1565
+      "forwardEps": 4.16,
+      "fcfYieldPct": 4.79,
+      "evEbitda": 9.66,
+      "totalDebtB": 15.73,
+      "totalCashB": 0.83
     },
     {
       "ticker": "AMD",
@@ -470,7 +570,11 @@
       "pbr": 12.3,
       "momentum12mPct": 140.28,
       "eps": 4.68,
-      "forwardEps": 17.60615
+      "forwardEps": 17.61,
+      "fcfYieldPct": 0.87,
+      "evEbitda": 74.89,
+      "totalDebtB": 9.21,
+      "totalCashB": 15.78
     },
     {
       "ticker": "AME",
@@ -488,7 +592,11 @@
       "pbr": 4.71,
       "momentum12mPct": 18.76,
       "eps": 7.09,
-      "forwardEps": 9.66723
+      "forwardEps": 9.67,
+      "fcfYieldPct": 2.75,
+      "evEbitda": 23.49,
+      "totalDebtB": 6.97,
+      "totalCashB": 0.67
     },
     {
       "ticker": "AMGN",
@@ -506,7 +614,11 @@
       "pbr": 17.92,
       "momentum12mPct": 49.08,
       "eps": 17.38,
-      "forwardEps": 25.18199
+      "forwardEps": 25.18,
+      "fcfYieldPct": 2.87,
+      "evEbitda": 16.9,
+      "totalDebtB": 54.01,
+      "totalCashB": 13.19
     },
     {
       "ticker": "AMP",
@@ -524,7 +636,11 @@
       "pbr": 8.0,
       "momentum12mPct": -2.64,
       "eps": 44.4,
-      "forwardEps": 51.55615
+      "forwardEps": 51.56,
+      "fcfYieldPct": 7.79,
+      "evEbitda": null,
+      "totalDebtB": 3.91,
+      "totalCashB": 9.37
     },
     {
       "ticker": "AMT",
@@ -542,7 +658,11 @@
       "pbr": 26.17,
       "momentum12mPct": 19.67,
       "eps": 7.18,
-      "forwardEps": 6.99663
+      "forwardEps": 7.0,
+      "fcfYieldPct": 3.28,
+      "evEbitda": 20.01,
+      "totalDebtB": 45.29,
+      "totalCashB": 1.87
     },
     {
       "ticker": "AMZN",
@@ -560,7 +680,11 @@
       "pbr": 4.66,
       "momentum12mPct": 16.29,
       "eps": 12.37,
-      "forwardEps": 10.93135
+      "forwardEps": 10.93,
+      "fcfYieldPct": -1.21,
+      "evEbitda": 16.6,
+      "totalDebtB": 304.84,
+      "totalCashB": 114.23
     },
     {
       "ticker": "ANET",
@@ -578,7 +702,11 @@
       "pbr": 17.38,
       "momentum12mPct": 72.51,
       "eps": 3.73,
-      "forwardEps": 6.06573
+      "forwardEps": 6.07,
+      "fcfYieldPct": 1.05,
+      "evEbitda": 51.17,
+      "totalDebtB": 0.0,
+      "totalCashB": 14.36
     },
     {
       "ticker": "AON",
@@ -596,7 +724,11 @@
       "pbr": 6.72,
       "momentum12mPct": -7.89,
       "eps": 18.27,
-      "forwardEps": 20.22219
+      "forwardEps": 20.22,
+      "fcfYieldPct": 6.48,
+      "evEbitda": 13.7,
+      "totalDebtB": 28.95,
+      "totalCashB": 15.15
     },
     {
       "ticker": "AOS",
@@ -614,7 +746,11 @@
       "pbr": 4.48,
       "momentum12mPct": -8.46,
       "eps": 3.53,
-      "forwardEps": 3.77926
+      "forwardEps": 3.78,
+      "fcfYieldPct": 5.27,
+      "evEbitda": 11.02,
+      "totalDebtB": 0.71,
+      "totalCashB": 0.23
     },
     {
       "ticker": "APA",
@@ -632,7 +768,11 @@
       "pbr": 1.91,
       "momentum12mPct": 71.77,
       "eps": 6.15,
-      "forwardEps": 5.65719
+      "forwardEps": 5.66,
+      "fcfYieldPct": 15.6,
+      "evEbitda": 2.79,
+      "totalDebtB": 3.43,
+      "totalCashB": 0.07
     },
     {
       "ticker": "APD",
@@ -650,7 +790,11 @@
       "pbr": 4.51,
       "momentum12mPct": 23.78,
       "eps": 2.39,
-      "forwardEps": 15.52526
+      "forwardEps": 15.53,
+      "fcfYieldPct": -0.45,
+      "evEbitda": 18.03,
+      "totalDebtB": 18.46,
+      "totalCashB": 1.34
     },
     {
       "ticker": "APH",
@@ -668,7 +812,11 @@
       "pbr": 11.33,
       "momentum12mPct": 16.81,
       "eps": 2.34,
-      "forwardEps": 3.66991
+      "forwardEps": 3.67,
+      "fcfYieldPct": 2.21,
+      "evEbitda": 18.95,
+      "totalDebtB": 17.87,
+      "totalCashB": 5.3
     },
     {
       "ticker": "APO",
@@ -686,7 +834,11 @@
       "pbr": 4.23,
       "momentum12mPct": -20.66,
       "eps": -1.79,
-      "forwardEps": 10.5243
+      "forwardEps": 10.52,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 44.89,
+      "totalCashB": 40.62
     },
     {
       "ticker": "APP",
@@ -704,7 +856,11 @@
       "pbr": 49.39,
       "momentum12mPct": -31.84,
       "eps": 16.22,
-      "forwardEps": 20.98488
+      "forwardEps": 20.98,
+      "fcfYieldPct": 2.28,
+      "evEbitda": 27.01,
+      "totalDebtB": 3.52,
+      "totalCashB": 3.17
     },
     {
       "ticker": "APTV",
@@ -722,7 +878,11 @@
       "pbr": 0.84,
       "momentum12mPct": -53.7,
       "eps": 3.58,
-      "forwardEps": 6.02773
+      "forwardEps": 6.03,
+      "fcfYieldPct": 21.15,
+      "evEbitda": 3.86,
+      "totalDebtB": 5.7,
+      "totalCashB": 0.67
     },
     {
       "ticker": "ARE",
@@ -740,7 +900,11 @@
       "pbr": 0.44,
       "momentum12mPct": -15.04,
       "eps": -8.41,
-      "forwardEps": -1.09
+      "forwardEps": -1.09,
+      "fcfYieldPct": 19.27,
+      "evEbitda": 13.56,
+      "totalDebtB": 13.25,
+      "totalCashB": 0.51
     },
     {
       "ticker": "ARES",
@@ -758,7 +922,11 @@
       "pbr": 12.32,
       "momentum12mPct": -18.99,
       "eps": 1.25,
-      "forwardEps": 6.98893
+      "forwardEps": 6.99,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 14.88,
+      "totalCashB": 1.76
     },
     {
       "ticker": "ATO",
@@ -776,7 +944,11 @@
       "pbr": 1.8,
       "momentum12mPct": 0.12,
       "eps": 8.49,
-      "forwardEps": 9.84241
+      "forwardEps": 9.84,
+      "fcfYieldPct": -8.1,
+      "evEbitda": 14.37,
+      "totalDebtB": 10.88,
+      "totalCashB": 0.03
     },
     {
       "ticker": "AVGO",
@@ -794,7 +966,11 @@
       "pbr": 16.61,
       "momentum12mPct": 15.75,
       "eps": 9.36,
-      "forwardEps": 30.68706
+      "forwardEps": 30.69,
+      "fcfYieldPct": 1.78,
+      "evEbitda": 29.73,
+      "totalDebtB": 58.38,
+      "totalCashB": 29.61
     },
     {
       "ticker": "AVY",
@@ -812,7 +988,11 @@
       "pbr": 5.49,
       "momentum12mPct": -2.05,
       "eps": 9.29,
-      "forwardEps": 11.04329
+      "forwardEps": 11.04,
+      "fcfYieldPct": 7.43,
+      "evEbitda": 10.94,
+      "totalDebtB": 3.62,
+      "totalCashB": 0.32
     },
     {
       "ticker": "AWK",
@@ -830,7 +1010,11 @@
       "pbr": 2.57,
       "momentum12mPct": 21.3,
       "eps": 5.79,
-      "forwardEps": 6.59875
+      "forwardEps": 6.6,
+      "fcfYieldPct": -5.32,
+      "evEbitda": 15.82,
+      "totalDebtB": 16.43,
+      "totalCashB": 0.15
     },
     {
       "ticker": "AXON",
@@ -844,11 +1028,15 @@
       "ebitEvPct": 0.97,
       "roicProxyPct": 0.42,
       "roePct": 7.61,
-      "per": 141.74,
+      "per": 133.18,
       "pbr": 9.54,
       "momentum12mPct": -25.81,
-      "eps": 3.11,
-      "forwardEps": 9.33045
+      "eps": 3.31,
+      "forwardEps": 9.33,
+      "fcfYieldPct": 0.18,
+      "evEbitda": 212.08,
+      "totalDebtB": 2.99,
+      "totalCashB": 1.66
     },
     {
       "ticker": "AXP",
@@ -866,7 +1054,11 @@
       "pbr": 5.66,
       "momentum12mPct": -18.83,
       "eps": 17.75,
-      "forwardEps": 20.20501
+      "forwardEps": 20.21,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 59.99,
+      "totalCashB": 43.46
     },
     {
       "ticker": "AZO",
@@ -875,16 +1067,20 @@
       "sector": "Consumer Cyclical",
       "price": 2929.2,
       "marketCapB": 46.67,
-      "evB": 59.38,
-      "ebitB": 4.42,
-      "ebitEvPct": 7.44,
+      "evB": 59.53,
+      "ebitB": 4.41,
+      "ebitEvPct": 7.41,
       "roicProxyPct": 11.25,
       "roePct": null,
       "per": 18.41,
       "pbr": -15.94,
       "momentum12mPct": -13.65,
       "eps": 159.07,
-      "forwardEps": 188.63953
+      "forwardEps": 188.64,
+      "fcfYieldPct": 2.6,
+      "evEbitda": 13.49,
+      "totalDebtB": 13.3,
+      "totalCashB": 0.32
     },
     {
       "ticker": "BA",
@@ -902,7 +1098,11 @@
       "pbr": 18.93,
       "momentum12mPct": -26.97,
       "eps": 9.95,
-      "forwardEps": 2.06962
+      "forwardEps": 2.07,
+      "fcfYieldPct": 3.81,
+      "evEbitda": 75.4,
+      "totalDebtB": 48.46,
+      "totalCashB": 20.67
     },
     {
       "ticker": "BAC",
@@ -920,7 +1120,11 @@
       "pbr": 1.19,
       "momentum12mPct": -13.83,
       "eps": 4.23,
-      "forwardEps": 5.1597
+      "forwardEps": 5.16,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 759.2,
+      "totalCashB": 820.67
     },
     {
       "ticker": "BALL",
@@ -938,7 +1142,11 @@
       "pbr": 2.86,
       "momentum12mPct": 21.37,
       "eps": 1.97,
-      "forwardEps": 4.47669
+      "forwardEps": 4.48,
+      "fcfYieldPct": 1.62,
+      "evEbitda": 11.2,
+      "totalDebtB": 7.64,
+      "totalCashB": 0.41
     },
     {
       "ticker": "BAX",
@@ -956,7 +1164,11 @@
       "pbr": 2.05,
       "momentum12mPct": 36.05,
       "eps": -1.21,
-      "forwardEps": 2.04551
+      "forwardEps": 2.05,
+      "fcfYieldPct": 9.18,
+      "evEbitda": 10.98,
+      "totalDebtB": 8.81,
+      "totalCashB": 1.98
     },
     {
       "ticker": "BBY",
@@ -974,7 +1186,11 @@
       "pbr": 6.2,
       "momentum12mPct": 40.25,
       "eps": 7.2,
-      "forwardEps": 7.37661
+      "forwardEps": 7.38,
+      "fcfYieldPct": 9.03,
+      "evEbitda": 8.37,
+      "totalDebtB": 4.11,
+      "totalCashB": 2.15
     },
     {
       "ticker": "BDX",
@@ -992,7 +1208,11 @@
       "pbr": 2.29,
       "momentum12mPct": 38.55,
       "eps": 5.08,
-      "forwardEps": 14.28073
+      "forwardEps": 14.28,
+      "fcfYieldPct": 7.86,
+      "evEbitda": 13.31,
+      "totalDebtB": 16.88,
+      "totalCashB": 0.73
     },
     {
       "ticker": "BE",
@@ -1010,7 +1230,11 @@
       "pbr": 32.55,
       "momentum12mPct": 139.66,
       "eps": 1.65,
-      "forwardEps": 5.35406
+      "forwardEps": 5.35,
+      "fcfYieldPct": -0.0,
+      "evEbitda": 104.92,
+      "totalDebtB": 2.79,
+      "totalCashB": 2.49
     },
     {
       "ticker": "BEN",
@@ -1028,7 +1252,11 @@
       "pbr": 1.34,
       "momentum12mPct": 36.08,
       "eps": 1.97,
-      "forwardEps": 3.60505
+      "forwardEps": 3.61,
+      "fcfYieldPct": -22.98,
+      "evEbitda": 10.29,
+      "totalDebtB": 3.83,
+      "totalCashB": 3.23
     },
     {
       "ticker": "BF-B",
@@ -1046,7 +1274,11 @@
       "pbr": 3.03,
       "momentum12mPct": -0.67,
       "eps": 1.56,
-      "forwardEps": 1.68163
+      "forwardEps": 1.68,
+      "fcfYieldPct": 6.26,
+      "evEbitda": 12.34,
+      "totalDebtB": 2.58,
+      "totalCashB": 0.47
     },
     {
       "ticker": "BG",
@@ -1064,7 +1296,11 @@
       "pbr": 1.03,
       "momentum12mPct": -2.42,
       "eps": 5.82,
-      "forwardEps": 10.94863
+      "forwardEps": 10.95,
+      "fcfYieldPct": -18.04,
+      "evEbitda": 10.41,
+      "totalDebtB": 18.73,
+      "totalCashB": 0.89
     },
     {
       "ticker": "BIIB",
@@ -1082,7 +1318,11 @@
       "pbr": 2.33,
       "momentum12mPct": 70.9,
       "eps": 2.31,
-      "forwardEps": 16.25837
+      "forwardEps": 16.26,
+      "fcfYieldPct": 1.83,
+      "evEbitda": 15.34,
+      "totalDebtB": 7.8,
+      "totalCashB": 1.3
     },
     {
       "ticker": "BKNG",
@@ -1100,7 +1340,11 @@
       "pbr": -10.98,
       "momentum12mPct": -28.27,
       "eps": 9.53,
-      "forwardEps": 12.2517
+      "forwardEps": 12.25,
+      "fcfYieldPct": 6.68,
+      "evEbitda": 12.1,
+      "totalDebtB": 20.8,
+      "totalCashB": 15.81
     },
     {
       "ticker": "BKR",
@@ -1118,7 +1362,11 @@
       "pbr": 2.33,
       "momentum12mPct": 7.22,
       "eps": 3.0,
-      "forwardEps": 2.83854
+      "forwardEps": 2.84,
+      "fcfYieldPct": 10.84,
+      "evEbitda": 11.99,
+      "totalDebtB": 18.26,
+      "totalCashB": 5.38
     },
     {
       "ticker": "BLK",
@@ -1136,7 +1384,11 @@
       "pbr": 2.94,
       "momentum12mPct": 6.6,
       "eps": 44.45,
-      "forwardEps": 64.25094
+      "forwardEps": 64.25,
+      "fcfYieldPct": 4.95,
+      "evEbitda": 14.94,
+      "totalDebtB": 14.98,
+      "totalCashB": 16.18
     },
     {
       "ticker": "BMY",
@@ -1154,7 +1406,11 @@
       "pbr": 4.8,
       "momentum12mPct": 5.97,
       "eps": 4.6,
-      "forwardEps": 6.69375
+      "forwardEps": 6.69,
+      "fcfYieldPct": 5.66,
+      "evEbitda": 7.93,
+      "totalDebtB": 44.81,
+      "totalCashB": 12.58
     },
     {
       "ticker": "BNY",
@@ -1172,7 +1428,11 @@
       "pbr": 2.41,
       "momentum12mPct": 23.53,
       "eps": 9.03,
-      "forwardEps": 10.40719
+      "forwardEps": 10.41,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 92.5,
+      "totalCashB": 195.75
     },
     {
       "ticker": "BR",
@@ -1190,7 +1450,11 @@
       "pbr": 8.27,
       "momentum12mPct": -13.19,
       "eps": 9.05,
-      "forwardEps": 11.71748
+      "forwardEps": 11.72,
+      "fcfYieldPct": 6.22,
+      "evEbitda": 13.95,
+      "totalDebtB": 3.64,
+      "totalCashB": 0.28
     },
     {
       "ticker": "BRK-B",
@@ -1208,7 +1472,11 @@
       "pbr": 0.0,
       "momentum12mPct": 16.51,
       "eps": 36.34,
-      "forwardEps": 22.81662
+      "forwardEps": 22.82,
+      "fcfYieldPct": 4.29,
+      "evEbitda": -2.04,
+      "totalDebtB": 130.78,
+      "totalCashB": 377.43
     },
     {
       "ticker": "BRO",
@@ -1226,7 +1494,11 @@
       "pbr": 1.89,
       "momentum12mPct": -8.44,
       "eps": 3.16,
-      "forwardEps": 4.74328
+      "forwardEps": 4.74,
+      "fcfYieldPct": 5.02,
+      "evEbitda": 13.23,
+      "totalDebtB": 8.1,
+      "totalCashB": 1.1
     },
     {
       "ticker": "BSX",
@@ -1244,7 +1516,11 @@
       "pbr": 2.55,
       "momentum12mPct": -52.92,
       "eps": 2.37,
-      "forwardEps": 3.13167
+      "forwardEps": 3.13,
+      "fcfYieldPct": 3.82,
+      "evEbitda": 13.79,
+      "totalDebtB": 11.95,
+      "totalCashB": 0.61
     },
     {
       "ticker": "BX",
@@ -1262,7 +1538,11 @@
       "pbr": 10.29,
       "momentum12mPct": -21.92,
       "eps": 4.49,
-      "forwardEps": 7.36011
+      "forwardEps": 7.36,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 15.49,
+      "totalCashB": 3.2
     },
     {
       "ticker": "BXP",
@@ -1280,7 +1560,11 @@
       "pbr": 1.93,
       "momentum12mPct": -4.41,
       "eps": 3.34,
-      "forwardEps": 1.9705
+      "forwardEps": 1.97,
+      "fcfYieldPct": 9.83,
+      "evEbitda": 17.17,
+      "totalDebtB": 17.33,
+      "totalCashB": 1.48
     },
     {
       "ticker": "C",
@@ -1298,7 +1582,11 @@
       "pbr": 0.96,
       "momentum12mPct": -1.86,
       "eps": 10.26,
-      "forwardEps": 13.1285
+      "forwardEps": 13.13,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 888.9,
+      "totalCashB": 1172.85
     },
     {
       "ticker": "CAH",
@@ -1316,7 +1604,11 @@
       "pbr": -20.57,
       "momentum12mPct": 33.4,
       "eps": 7.73,
-      "forwardEps": 14.4442
+      "forwardEps": 14.44,
+      "fcfYieldPct": 8.1,
+      "evEbitda": 14.97,
+      "totalDebtB": 8.81,
+      "totalCashB": 5.26
     },
     {
       "ticker": "CARR",
@@ -1334,7 +1626,11 @@
       "pbr": 4.01,
       "momentum12mPct": -7.07,
       "eps": -2.21,
-      "forwardEps": 3.15409
+      "forwardEps": 3.15,
+      "fcfYieldPct": 4.83,
+      "evEbitda": 15.73,
+      "totalDebtB": 11.88,
+      "totalCashB": 1.35
     },
     {
       "ticker": "CASY",
@@ -1352,7 +1648,11 @@
       "pbr": 6.73,
       "momentum12mPct": 39.36,
       "eps": 21.18,
-      "forwardEps": 23.93608
+      "forwardEps": 23.94,
+      "fcfYieldPct": 1.53,
+      "evEbitda": 19.44,
+      "totalDebtB": 2.88,
+      "totalCashB": 0.58
     },
     {
       "ticker": "CAT",
@@ -1370,7 +1670,11 @@
       "pbr": 12.16,
       "momentum12mPct": -0.04,
       "eps": 25.55,
-      "forwardEps": 32.18986
+      "forwardEps": 32.19,
+      "fcfYieldPct": 1.52,
+      "evEbitda": 17.67,
+      "totalDebtB": 45.2,
+      "totalCashB": 7.1
     },
     {
       "ticker": "CB",
@@ -1388,7 +1692,11 @@
       "pbr": 1.85,
       "momentum12mPct": 15.52,
       "eps": 28.05,
-      "forwardEps": 29.46499
+      "forwardEps": 29.46,
+      "fcfYieldPct": 8.29,
+      "evEbitda": 11.28,
+      "totalDebtB": 25.87,
+      "totalCashB": 8.05
     },
     {
       "ticker": "CBOE",
@@ -1406,7 +1714,11 @@
       "pbr": 6.53,
       "momentum12mPct": 51.39,
       "eps": 14.3,
-      "forwardEps": 15.71558
+      "forwardEps": 15.72,
+      "fcfYieldPct": 2.19,
+      "evEbitda": 18.52,
+      "totalDebtB": 1.58,
+      "totalCashB": 2.66
     },
     {
       "ticker": "CBRE",
@@ -1424,7 +1736,11 @@
       "pbr": 4.48,
       "momentum12mPct": -16.68,
       "eps": 4.67,
-      "forwardEps": 8.88431
+      "forwardEps": 8.88,
+      "fcfYieldPct": 3.28,
+      "evEbitda": 22.1,
+      "totalDebtB": 10.68,
+      "totalCashB": 1.68
     },
     {
       "ticker": "CCI",
@@ -1442,7 +1758,11 @@
       "pbr": -11.2,
       "momentum12mPct": 10.03,
       "eps": 2.54,
-      "forwardEps": 2.94632
+      "forwardEps": 2.95,
+      "fcfYieldPct": 2.56,
+      "evEbitda": 23.09,
+      "totalDebtB": 22.92,
+      "totalCashB": 0.13
     },
     {
       "ticker": "CCL",
@@ -1460,7 +1780,11 @@
       "pbr": 2.98,
       "momentum12mPct": 2.55,
       "eps": 2.27,
-      "forwardEps": 2.56384
+      "forwardEps": 2.56,
+      "fcfYieldPct": null,
+      "evEbitda": 9.22,
+      "totalDebtB": 24.28,
+      "totalCashB": 0.81
     },
     {
       "ticker": "CDNS",
@@ -1478,7 +1802,11 @@
       "pbr": 12.94,
       "momentum12mPct": 2.99,
       "eps": 5.06,
-      "forwardEps": 9.85887
+      "forwardEps": 9.86,
+      "fcfYieldPct": 1.96,
+      "evEbitda": 40.65,
+      "totalDebtB": 2.81,
+      "totalCashB": 1.54
     },
     {
       "ticker": "CDW",
@@ -1496,7 +1824,11 @@
       "pbr": 8.83,
       "momentum12mPct": 34.97,
       "eps": 8.57,
-      "forwardEps": 12.44546
+      "forwardEps": 12.45,
+      "fcfYieldPct": 3.74,
+      "evEbitda": 14.07,
+      "totalDebtB": 7.87,
+      "totalCashB": 1.54
     },
     {
       "ticker": "CEG",
@@ -1514,7 +1846,11 @@
       "pbr": 2.94,
       "momentum12mPct": -22.54,
       "eps": 12.44,
-      "forwardEps": 13.38039
+      "forwardEps": 13.38,
+      "fcfYieldPct": -5.58,
+      "evEbitda": 12.59,
+      "totalDebtB": 23.39,
+      "totalCashB": 0.6
     },
     {
       "ticker": "CF",
@@ -1532,7 +1868,11 @@
       "pbr": 2.83,
       "momentum12mPct": 41.14,
       "eps": 14.18,
-      "forwardEps": 12.04684
+      "forwardEps": 12.05,
+      "fcfYieldPct": 9.97,
+      "evEbitda": 5.04,
+      "totalDebtB": 3.66,
+      "totalCashB": 2.82
     },
     {
       "ticker": "CFG",
@@ -1550,7 +1890,11 @@
       "pbr": 1.0,
       "momentum12mPct": -4.89,
       "eps": 4.95,
-      "forwardEps": 6.49538
+      "forwardEps": 6.5,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 17.83,
+      "totalCashB": 13.56
     },
     {
       "ticker": "CHD",
@@ -1568,7 +1912,11 @@
       "pbr": 5.84,
       "momentum12mPct": 31.36,
       "eps": 3.28,
-      "forwardEps": 4.05583
+      "forwardEps": 4.06,
+      "fcfYieldPct": 2.98,
+      "evEbitda": 20.12,
+      "totalDebtB": 2.37,
+      "totalCashB": 0.45
     },
     {
       "ticker": "CHRW",
@@ -1586,7 +1934,11 @@
       "pbr": 10.51,
       "momentum12mPct": -12.67,
       "eps": 5.47,
-      "forwardEps": 7.44952
+      "forwardEps": 7.45,
+      "fcfYieldPct": 2.29,
+      "evEbitda": 18.5,
+      "totalDebtB": 2.15,
+      "totalCashB": 0.19
     },
     {
       "ticker": "CHTR",
@@ -1604,7 +1956,11 @@
       "pbr": 1.92,
       "momentum12mPct": -10.29,
       "eps": 10.64,
-      "forwardEps": 45.61596
+      "forwardEps": 45.62,
+      "fcfYieldPct": 9.81,
+      "evEbitda": 6.71,
+      "totalDebtB": 109.93,
+      "totalCashB": 0.57
     },
     {
       "ticker": "CI",
@@ -1622,7 +1978,11 @@
       "pbr": 1.55,
       "momentum12mPct": -4.17,
       "eps": 22.77,
-      "forwardEps": 33.25301
+      "forwardEps": 33.25,
+      "fcfYieldPct": 12.2,
+      "evEbitda": 7.17,
+      "totalDebtB": 31.14,
+      "totalCashB": 7.3
     },
     {
       "ticker": "CIEN",
@@ -1640,7 +2000,11 @@
       "pbr": 13.26,
       "momentum12mPct": 27.34,
       "eps": 5.81,
-      "forwardEps": 18.37779
+      "forwardEps": 18.38,
+      "fcfYieldPct": 0.84,
+      "evEbitda": 36.35,
+      "totalDebtB": 3.32,
+      "totalCashB": 2.35
     },
     {
       "ticker": "CINF",
@@ -1658,7 +2022,11 @@
       "pbr": 1.67,
       "momentum12mPct": 7.92,
       "eps": 17.04,
-      "forwardEps": 9.22656
+      "forwardEps": 9.23,
+      "fcfYieldPct": 8.87,
+      "evEbitda": 7.58,
+      "totalDebtB": 0.88,
+      "totalCashB": 1.38
     },
     {
       "ticker": "CL",
@@ -1676,7 +2044,11 @@
       "pbr": 262.98,
       "momentum12mPct": 24.41,
       "eps": 2.6,
-      "forwardEps": 4.0874
+      "forwardEps": 4.09,
+      "fcfYieldPct": 4.46,
+      "evEbitda": 16.29,
+      "totalDebtB": 7.72,
+      "totalCashB": 1.61
     },
     {
       "ticker": "CLX",
@@ -1694,7 +2066,11 @@
       "pbr": -339.04,
       "momentum12mPct": 16.69,
       "eps": 5.56,
-      "forwardEps": 6.18314
+      "forwardEps": 6.18,
+      "fcfYieldPct": 1.57,
+      "evEbitda": 14.49,
+      "totalDebtB": 5.59,
+      "totalCashB": 0.18
     },
     {
       "ticker": "CMCSA",
@@ -1712,7 +2088,11 @@
       "pbr": 1.02,
       "momentum12mPct": 1.2,
       "eps": 3.29,
-      "forwardEps": 3.53336
+      "forwardEps": 3.53,
+      "fcfYieldPct": 13.83,
+      "evEbitda": 5.2,
+      "totalDebtB": 87.37,
+      "totalCashB": 7.6
     },
     {
       "ticker": "CME",
@@ -1730,7 +2110,11 @@
       "pbr": 4.2,
       "momentum12mPct": 20.49,
       "eps": 12.2,
-      "forwardEps": 13.24274
+      "forwardEps": 13.24,
+      "fcfYieldPct": 2.73,
+      "evEbitda": 22.93,
+      "totalDebtB": 3.85,
+      "totalCashB": 2.33
     },
     {
       "ticker": "CMG",
@@ -1748,7 +2132,11 @@
       "pbr": 18.41,
       "momentum12mPct": -5.07,
       "eps": 1.07,
-      "forwardEps": 1.32281
+      "forwardEps": 1.32,
+      "fcfYieldPct": 2.62,
+      "evEbitda": 22.07,
+      "totalDebtB": 5.6,
+      "totalCashB": 0.9
     },
     {
       "ticker": "CMI",
@@ -1766,7 +2154,11 @@
       "pbr": 4.45,
       "momentum12mPct": -13.17,
       "eps": 23.86,
-      "forwardEps": 33.76298
+      "forwardEps": 33.76,
+      "fcfYieldPct": 3.95,
+      "evEbitda": 12.0,
+      "totalDebtB": 8.12,
+      "totalCashB": 4.18
     },
     {
       "ticker": "CMS",
@@ -1784,7 +2176,11 @@
       "pbr": 2.27,
       "momentum12mPct": 2.81,
       "eps": 2.82,
-      "forwardEps": 4.14987
+      "forwardEps": 4.15,
+      "fcfYieldPct": -9.58,
+      "evEbitda": 13.51,
+      "totalDebtB": 20.21,
+      "totalCashB": 0.45
     },
     {
       "ticker": "CNC",
@@ -1802,7 +2198,11 @@
       "pbr": 1.39,
       "momentum12mPct": 59.79,
       "eps": 2.91,
-      "forwardEps": 5.5708
+      "forwardEps": 5.57,
+      "fcfYieldPct": 9.99,
+      "evEbitda": 4.89,
+      "totalDebtB": 15.54,
+      "totalCashB": 23.59
     },
     {
       "ticker": "CNP",
@@ -1820,7 +2220,11 @@
       "pbr": 2.25,
       "momentum12mPct": 8.23,
       "eps": 1.76,
-      "forwardEps": 2.09005
+      "forwardEps": 2.09,
+      "fcfYieldPct": -18.91,
+      "evEbitda": 12.45,
+      "totalDebtB": 24.9,
+      "totalCashB": 0.56
     },
     {
       "ticker": "COF",
@@ -1838,7 +2242,11 @@
       "pbr": 0.98,
       "momentum12mPct": -28.75,
       "eps": 16.32,
-      "forwardEps": 23.87632
+      "forwardEps": 23.88,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 55.08,
+      "totalCashB": 52.22
     },
     {
       "ticker": "COHR",
@@ -1856,7 +2264,11 @@
       "pbr": 5.1,
       "momentum12mPct": 57.85,
       "eps": 4.93,
-      "forwardEps": 15.78813
+      "forwardEps": 15.79,
+      "fcfYieldPct": -2.92,
+      "evEbitda": 36.52,
+      "totalDebtB": 4.35,
+      "totalCashB": 1.75
     },
     {
       "ticker": "COIN",
@@ -1874,7 +2286,11 @@
       "pbr": 1.78,
       "momentum12mPct": -61.79,
       "eps": -2.77,
-      "forwardEps": 2.4906
+      "forwardEps": 2.49,
+      "fcfYieldPct": 14.85,
+      "evEbitda": 84.22,
+      "totalDebtB": 6.89,
+      "totalCashB": 8.82
     },
     {
       "ticker": "COO",
@@ -1892,7 +2308,11 @@
       "pbr": 1.31,
       "momentum12mPct": -29.87,
       "eps": 3.08,
-      "forwardEps": 4.8921
+      "forwardEps": 4.89,
+      "fcfYieldPct": 2.22,
+      "evEbitda": 14.21,
+      "totalDebtB": 3.07,
+      "totalCashB": 0.12
     },
     {
       "ticker": "COP",
@@ -1910,7 +2330,11 @@
       "pbr": 2.33,
       "momentum12mPct": 45.25,
       "eps": 9.49,
-      "forwardEps": 11.07151
+      "forwardEps": 11.07,
+      "fcfYieldPct": 7.47,
+      "evEbitda": 5.59,
+      "totalDebtB": 23.26,
+      "totalCashB": 9.93
     },
     {
       "ticker": "COR",
@@ -1928,7 +2352,11 @@
       "pbr": 19.26,
       "momentum12mPct": 4.04,
       "eps": 18.08,
-      "forwardEps": 21.70326
+      "forwardEps": 21.7,
+      "fcfYieldPct": 2.41,
+      "evEbitda": 13.21,
+      "totalDebtB": 13.46,
+      "totalCashB": 4.88
     },
     {
       "ticker": "COST",
@@ -1946,7 +2374,11 @@
       "pbr": 19.36,
       "momentum12mPct": 25.82,
       "eps": 21.92,
-      "forwardEps": 25.06429
+      "forwardEps": 25.06,
+      "fcfYieldPct": 4.27,
+      "evEbitda": 31.02,
+      "totalDebtB": 8.5,
+      "totalCashB": 23.2
     },
     {
       "ticker": "CPAY",
@@ -1964,7 +2396,11 @@
       "pbr": 9.21,
       "momentum12mPct": 52.19,
       "eps": 18.19,
-      "forwardEps": 31.8378
+      "forwardEps": 31.84,
+      "fcfYieldPct": 6.61,
+      "evEbitda": 13.08,
+      "totalDebtB": 11.38,
+      "totalCashB": 3.12
     },
     {
       "ticker": "CPRT",
@@ -1982,7 +2418,11 @@
       "pbr": 3.33,
       "momentum12mPct": -17.3,
       "eps": 1.48,
-      "forwardEps": 1.7676
+      "forwardEps": 1.77,
+      "fcfYieldPct": 2.75,
+      "evEbitda": 14.3,
+      "totalDebtB": 0.13,
+      "totalCashB": 2.25
     },
     {
       "ticker": "CPT",
@@ -2000,7 +2440,11 @@
       "pbr": 2.17,
       "momentum12mPct": -5.83,
       "eps": 10.63,
-      "forwardEps": 0.505
+      "forwardEps": 0.51,
+      "fcfYieldPct": 2.55,
+      "evEbitda": 15.58,
+      "totalDebtB": 4.25,
+      "totalCashB": 0.17
     },
     {
       "ticker": "CRH",
@@ -2018,7 +2462,11 @@
       "pbr": 2.28,
       "momentum12mPct": -29.95,
       "eps": 5.31,
-      "forwardEps": 5.79318
+      "forwardEps": 5.79,
+      "fcfYieldPct": 3.99,
+      "evEbitda": 9.66,
+      "totalDebtB": 21.58,
+      "totalCashB": 5.11
     },
     {
       "ticker": "CRL",
@@ -2036,7 +2484,11 @@
       "pbr": 5.13,
       "momentum12mPct": 75.41,
       "eps": 0.93,
-      "forwardEps": 12.96959
+      "forwardEps": 12.97,
+      "fcfYieldPct": 2.68,
+      "evEbitda": 21.18,
+      "totalDebtB": 2.85,
+      "totalCashB": 0.2
     },
     {
       "ticker": "CRM",
@@ -2054,7 +2506,11 @@
       "pbr": 3.06,
       "momentum12mPct": null,
       "eps": 11.22,
-      "forwardEps": 16.0997
+      "forwardEps": 16.1,
+      "fcfYieldPct": 13.67,
+      "evEbitda": 12.25,
+      "totalDebtB": 42.26,
+      "totalCashB": 7.33
     },
     {
       "ticker": "CRWD",
@@ -2072,7 +2528,11 @@
       "pbr": 44.47,
       "momentum12mPct": 112.05,
       "eps": 0.13,
-      "forwardEps": 1.65969
+      "forwardEps": 1.66,
+      "fcfYieldPct": 0.79,
+      "evEbitda": 1347.08,
+      "totalDebtB": 0.82,
+      "totalCashB": 5.37
     },
     {
       "ticker": "CSCO",
@@ -2090,7 +2550,11 @@
       "pbr": 9.99,
       "momentum12mPct": 70.1,
       "eps": 3.76,
-      "forwardEps": 6.04935
+      "forwardEps": 6.05,
+      "fcfYieldPct": 2.02,
+      "evEbitda": 25.7,
+      "totalDebtB": 31.46,
+      "totalCashB": 15.85
     },
     {
       "ticker": "CSGP",
@@ -2108,7 +2572,11 @@
       "pbr": 1.54,
       "momentum12mPct": -53.3,
       "eps": 0.43,
-      "forwardEps": 1.76577
+      "forwardEps": 1.77,
+      "fcfYieldPct": 3.61,
+      "evEbitda": 23.2,
+      "totalDebtB": 1.17,
+      "totalCashB": 0.5
     },
     {
       "ticker": "CSX",
@@ -2126,7 +2594,11 @@
       "pbr": 6.17,
       "momentum12mPct": 33.43,
       "eps": 1.89,
-      "forwardEps": 2.35027
+      "forwardEps": 2.35,
+      "fcfYieldPct": 2.73,
+      "evEbitda": 14.92,
+      "totalDebtB": 19.44,
+      "totalCashB": 1.6
     },
     {
       "ticker": "CTAS",
@@ -2144,7 +2616,11 @@
       "pbr": 17.23,
       "momentum12mPct": 20.87,
       "eps": 5.07,
-      "forwardEps": 6.16096
+      "forwardEps": 6.16,
+      "fcfYieldPct": 1.79,
+      "evEbitda": 28.84,
+      "totalDebtB": 2.98,
+      "totalCashB": 0.17
     },
     {
       "ticker": "CTSH",
@@ -2162,7 +2638,11 @@
       "pbr": 1.82,
       "momentum12mPct": -28.45,
       "eps": 5.48,
-      "forwardEps": 6.27763
+      "forwardEps": 6.28,
+      "fcfYieldPct": 7.79,
+      "evEbitda": 6.64,
+      "totalDebtB": 2.13,
+      "totalCashB": 1.55
     },
     {
       "ticker": "CVNA",
@@ -2180,7 +2660,11 @@
       "pbr": 13.21,
       "momentum12mPct": -11.53,
       "eps": 2.13,
-      "forwardEps": 2.14211
+      "forwardEps": 2.14,
+      "fcfYieldPct": 0.74,
+      "evEbitda": 22.82,
+      "totalDebtB": 5.7,
+      "totalCashB": 3.61
     },
     {
       "ticker": "CVS",
@@ -2198,7 +2682,11 @@
       "pbr": 1.26,
       "momentum12mPct": 4.78,
       "eps": 8.61,
-      "forwardEps": 8.7239
+      "forwardEps": 8.72,
+      "fcfYieldPct": 11.7,
+      "evEbitda": 9.35,
+      "totalDebtB": 75.3,
+      "totalCashB": 14.89
     },
     {
       "ticker": "CVX",
@@ -2216,7 +2704,11 @@
       "pbr": 2.01,
       "momentum12mPct": 40.7,
       "eps": 13.62,
-      "forwardEps": 16.49704
+      "forwardEps": 16.5,
+      "fcfYieldPct": 6.66,
+      "evEbitda": 7.19,
+      "totalDebtB": 33.53,
+      "totalCashB": 12.8
     },
     {
       "ticker": "D",
@@ -2234,7 +2726,11 @@
       "pbr": 2.01,
       "momentum12mPct": 14.53,
       "eps": 3.03,
-      "forwardEps": 3.81916
+      "forwardEps": 3.82,
+      "fcfYieldPct": -13.59,
+      "evEbitda": 13.35,
+      "totalDebtB": 55.6,
+      "totalCashB": 0.43
     },
     {
       "ticker": "DAL",
@@ -2252,7 +2748,11 @@
       "pbr": 2.37,
       "momentum12mPct": 16.13,
       "eps": 5.01,
-      "forwardEps": 7.46988
+      "forwardEps": 7.47,
+      "fcfYieldPct": 4.64,
+      "evEbitda": 9.27,
+      "totalDebtB": 19.94,
+      "totalCashB": 3.79
     },
     {
       "ticker": "DASH",
@@ -2270,7 +2770,11 @@
       "pbr": 6.98,
       "momentum12mPct": -26.72,
       "eps": 2.43,
-      "forwardEps": 7.62651
+      "forwardEps": 7.63,
+      "fcfYieldPct": 8.51,
+      "evEbitda": 42.2,
+      "totalDebtB": 3.3,
+      "totalCashB": 5.98
     },
     {
       "ticker": "DD",
@@ -2288,7 +2792,11 @@
       "pbr": 1.51,
       "momentum12mPct": 26.58,
       "eps": 2.91,
-      "forwardEps": 8.17382
+      "forwardEps": 8.17,
+      "fcfYieldPct": 23.24,
+      "evEbitda": 13.47,
+      "totalDebtB": 3.18,
+      "totalCashB": 1.65
     },
     {
       "ticker": "DDOG",
@@ -2306,7 +2814,11 @@
       "pbr": 15.55,
       "momentum12mPct": 44.68,
       "eps": 0.72,
-      "forwardEps": 3.1829
+      "forwardEps": 3.18,
+      "fcfYieldPct": 1.45,
+      "evEbitda": 407.63,
+      "totalDebtB": 1.31,
+      "totalCashB": 5.23
     },
     {
       "ticker": "DE",
@@ -2320,11 +2832,15 @@
       "ebitEvPct": 3.69,
       "roicProxyPct": 3.64,
       "roePct": 17.89,
-      "per": 34.69,
+      "per": 34.18,
       "pbr": 5.94,
       "momentum12mPct": 33.85,
-      "eps": 17.95,
-      "forwardEps": 26.46296
+      "eps": 18.22,
+      "forwardEps": 26.34,
+      "fcfYieldPct": 1.32,
+      "evEbitda": 27.12,
+      "totalDebtB": 62.21,
+      "totalCashB": 5.47
     },
     {
       "ticker": "DECK",
@@ -2342,7 +2858,11 @@
       "pbr": 4.36,
       "momentum12mPct": -23.9,
       "eps": 7.68,
-      "forwardEps": 8.16806
+      "forwardEps": 8.17,
+      "fcfYieldPct": 8.07,
+      "evEbitda": 6.79,
+      "totalDebtB": 0.54,
+      "totalCashB": 1.21
     },
     {
       "ticker": "DELL",
@@ -2356,11 +2876,15 @@
       "ebitEvPct": 9.37,
       "roicProxyPct": 10.89,
       "roePct": null,
-      "per": 14.93,
-      "pbr": -493.38,
+      "per": 14.75,
+      "pbr": -489.97,
       "momentum12mPct": 183.17,
-      "eps": 23.72,
-      "forwardEps": 34.7815
+      "eps": 24.02,
+      "forwardEps": 34.93,
+      "fcfYieldPct": 2.33,
+      "evEbitda": 10.67,
+      "totalDebtB": 38.56,
+      "totalCashB": 13.55
     },
     {
       "ticker": "DG",
@@ -2378,7 +2902,11 @@
       "pbr": 3.35,
       "momentum12mPct": 4.84,
       "eps": 7.7,
-      "forwardEps": 8.3215
+      "forwardEps": 8.32,
+      "fcfYieldPct": 4.54,
+      "evEbitda": 12.33,
+      "totalDebtB": 15.69,
+      "totalCashB": 1.49
     },
     {
       "ticker": "DGX",
@@ -2396,7 +2924,11 @@
       "pbr": 3.92,
       "momentum12mPct": 56.98,
       "eps": 10.04,
-      "forwardEps": 11.98411
+      "forwardEps": 11.98,
+      "fcfYieldPct": 2.92,
+      "evEbitda": 15.27,
+      "totalDebtB": 6.4,
+      "totalCashB": 0.8
     },
     {
       "ticker": "DHI",
@@ -2414,7 +2946,11 @@
       "pbr": 1.53,
       "momentum12mPct": -10.17,
       "eps": 10.11,
-      "forwardEps": 10.70289
+      "forwardEps": 10.7,
+      "fcfYieldPct": 6.7,
+      "evEbitda": 9.89,
+      "totalDebtB": 6.18,
+      "totalCashB": 2.06
     },
     {
       "ticker": "DHR",
@@ -2428,11 +2964,15 @@
       "ebitEvPct": 2.78,
       "roicProxyPct": 4.06,
       "roePct": 8.19,
-      "per": 38.6,
+      "per": 38.8,
       "pbr": 3.06,
       "momentum12mPct": 4.47,
-      "eps": 6.04,
-      "forwardEps": 9.31434
+      "eps": 6.01,
+      "forwardEps": 9.31,
+      "fcfYieldPct": 2.89,
+      "evEbitda": 22.55,
+      "totalDebtB": 27.78,
+      "totalCashB": 5.68
     },
     {
       "ticker": "DIS",
@@ -2450,7 +2990,11 @@
       "pbr": 2.01,
       "momentum12mPct": 17.87,
       "eps": 5.75,
-      "forwardEps": 8.5822
+      "forwardEps": 8.58,
+      "fcfYieldPct": 3.38,
+      "evEbitda": 11.92,
+      "totalDebtB": 47.89,
+      "totalCashB": 6.68
     },
     {
       "ticker": "DLR",
@@ -2468,7 +3012,11 @@
       "pbr": 2.37,
       "momentum12mPct": 18.5,
       "eps": 2.43,
-      "forwardEps": 2.98859
+      "forwardEps": 2.99,
+      "fcfYieldPct": 5.91,
+      "evEbitda": 26.22,
+      "totalDebtB": 20.89,
+      "totalCashB": 0.84
     },
     {
       "ticker": "DLTR",
@@ -2482,11 +3030,15 @@
       "ebitEvPct": 7.16,
       "roicProxyPct": 7.94,
       "roePct": 46.32,
-      "per": 18.3,
+      "per": 17.87,
       "pbr": 8.1,
       "momentum12mPct": 18.23,
-      "eps": 8.26,
-      "forwardEps": 7.99219
+      "eps": 8.46,
+      "forwardEps": 7.99,
+      "fcfYieldPct": 4.11,
+      "evEbitda": 13.97,
+      "totalDebtB": 7.74,
+      "totalCashB": 0.97
     },
     {
       "ticker": "DOC",
@@ -2504,7 +3056,11 @@
       "pbr": 1.78,
       "momentum12mPct": 35.18,
       "eps": 0.55,
-      "forwardEps": 0.14
+      "forwardEps": 0.14,
+      "fcfYieldPct": 10.96,
+      "evEbitda": 16.39,
+      "totalDebtB": 9.67,
+      "totalCashB": 0.54
     },
     {
       "ticker": "DOV",
@@ -2522,7 +3078,11 @@
       "pbr": 3.45,
       "momentum12mPct": 1.98,
       "eps": 8.57,
-      "forwardEps": 11.79828
+      "forwardEps": 11.8,
+      "fcfYieldPct": 3.28,
+      "evEbitda": 14.25,
+      "totalDebtB": 3.26,
+      "totalCashB": 1.69
     },
     {
       "ticker": "DOW",
@@ -2540,7 +3100,11 @@
       "pbr": 1.15,
       "momentum12mPct": 15.23,
       "eps": -1.28,
-      "forwardEps": 1.82402
+      "forwardEps": 1.82,
+      "fcfYieldPct": 4.84,
+      "evEbitda": 7.64,
+      "totalDebtB": 18.97,
+      "totalCashB": 4.49
     },
     {
       "ticker": "DPZ",
@@ -2558,7 +3122,11 @@
       "pbr": -3.06,
       "momentum12mPct": -12.68,
       "eps": 18.15,
-      "forwardEps": 20.61346
+      "forwardEps": 20.61,
+      "fcfYieldPct": 4.67,
+      "evEbitda": 16.31,
+      "totalDebtB": 5.12,
+      "totalCashB": 0.23
     },
     {
       "ticker": "DRI",
@@ -2567,16 +3135,20 @@
       "sector": "Consumer Cyclical",
       "price": 245.37,
       "marketCapB": 27.76,
-      "evB": 34.56,
+      "evB": 36.12,
       "ebitB": 1.61,
-      "ebitEvPct": 4.65,
-      "roicProxyPct": 7.65,
-      "roePct": 55.43,
+      "ebitEvPct": 4.45,
+      "roicProxyPct": 7.7,
+      "roePct": 59.04,
       "per": 23.82,
       "pbr": 13.44,
       "momentum12mPct": 33.34,
       "eps": 10.3,
-      "forwardEps": 12.39594
+      "forwardEps": 12.4,
+      "fcfYieldPct": 4.38,
+      "evEbitda": 16.61,
+      "totalDebtB": 8.62,
+      "totalCashB": 0.2
     },
     {
       "ticker": "DTE",
@@ -2590,11 +3162,15 @@
       "ebitEvPct": 4.34,
       "roicProxyPct": 2.62,
       "roePct": 11.02,
-      "per": 20.53,
+      "per": 20.4,
       "pbr": 2.21,
       "momentum12mPct": 8.16,
-      "eps": 6.56,
-      "forwardEps": 8.01791
+      "eps": 6.6,
+      "forwardEps": 7.91,
+      "fcfYieldPct": -9.64,
+      "evEbitda": 15.81,
+      "totalDebtB": 28.78,
+      "totalCashB": 0.03
     },
     {
       "ticker": "DUK",
@@ -2612,7 +3188,11 @@
       "pbr": 1.8,
       "momentum12mPct": 12.37,
       "eps": 6.83,
-      "forwardEps": 7.17749
+      "forwardEps": 7.18,
+      "fcfYieldPct": -6.16,
+      "evEbitda": 11.59,
+      "totalDebtB": 93.78,
+      "totalCashB": 0.45
     },
     {
       "ticker": "DVA",
@@ -2630,7 +3210,11 @@
       "pbr": -17.31,
       "momentum12mPct": 40.05,
       "eps": 13.21,
-      "forwardEps": 16.91868
+      "forwardEps": 16.92,
+      "fcfYieldPct": 8.92,
+      "evEbitda": 8.67,
+      "totalDebtB": 13.39,
+      "totalCashB": 0.57
     },
     {
       "ticker": "DVN",
@@ -2644,11 +3228,15 @@
       "ebitEvPct": 8.84,
       "roicProxyPct": 6.5,
       "roePct": 12.55,
-      "per": 9.61,
+      "per": 9.37,
       "pbr": 1.11,
       "momentum12mPct": 17.29,
-      "eps": 4.26,
-      "forwardEps": 4.98826
+      "eps": 4.37,
+      "forwardEps": 4.94,
+      "fcfYieldPct": 2.85,
+      "evEbitda": 5.63,
+      "totalDebtB": 11.2,
+      "totalCashB": 0.35
     },
     {
       "ticker": "DXCM",
@@ -2666,7 +3254,11 @@
       "pbr": 11.64,
       "momentum12mPct": 19.82,
       "eps": 2.53,
-      "forwardEps": 3.14085
+      "forwardEps": 3.14,
+      "fcfYieldPct": 2.75,
+      "evEbitda": 19.41,
+      "totalDebtB": 1.39,
+      "totalCashB": 1.82
     },
     {
       "ticker": "EBAY",
@@ -2680,11 +3272,15 @@
       "ebitEvPct": 5.6,
       "roicProxyPct": 9.33,
       "roePct": 46.04,
-      "per": 22.07,
+      "per": 21.74,
       "pbr": 10.08,
       "momentum12mPct": 20.84,
-      "eps": 4.58,
-      "forwardEps": 6.88778
+      "eps": 4.65,
+      "forwardEps": 6.89,
+      "fcfYieldPct": 3.84,
+      "evEbitda": 15.6,
+      "totalDebtB": 7.21,
+      "totalCashB": 1.98
     },
     {
       "ticker": "ECHO",
@@ -2702,7 +3298,11 @@
       "pbr": 1.75,
       "momentum12mPct": -1.8,
       "eps": 27.58,
-      "forwardEps": 17.16333
+      "forwardEps": 17.16,
+      "fcfYieldPct": -7.68,
+      "evEbitda": 12.72,
+      "totalDebtB": 9.68,
+      "totalCashB": 13.97
     },
     {
       "ticker": "ECL",
@@ -2720,7 +3320,11 @@
       "pbr": 8.13,
       "momentum12mPct": 15.82,
       "eps": 7.35,
-      "forwardEps": 9.44758
+      "forwardEps": 9.45,
+      "fcfYieldPct": 1.7,
+      "evEbitda": 22.87,
+      "totalDebtB": 13.94,
+      "totalCashB": 0.72
     },
     {
       "ticker": "ED",
@@ -2738,7 +3342,11 @@
       "pbr": 1.62,
       "momentum12mPct": 21.02,
       "eps": 6.23,
-      "forwardEps": 6.50452
+      "forwardEps": 6.5,
+      "fcfYieldPct": -3.15,
+      "evEbitda": 11.19,
+      "totalDebtB": 27.99,
+      "totalCashB": 0.1
     },
     {
       "ticker": "EFX",
@@ -2756,7 +3364,11 @@
       "pbr": 4.39,
       "momentum12mPct": -22.59,
       "eps": 6.18,
-      "forwardEps": 9.46725
+      "forwardEps": 9.47,
+      "fcfYieldPct": 4.82,
+      "evEbitda": 12.22,
+      "totalDebtB": 5.21,
+      "totalCashB": 0.19
     },
     {
       "ticker": "EG",
@@ -2770,11 +3382,15 @@
       "ebitEvPct": 17.07,
       "roicProxyPct": 2.43,
       "roePct": 12.77,
-      "per": 8.19,
+      "per": 8.13,
       "pbr": 1.02,
       "momentum12mPct": 20.26,
-      "eps": 47.59,
-      "forwardEps": 60.79219
+      "eps": 47.95,
+      "forwardEps": 60.71,
+      "fcfYieldPct": 11.24,
+      "evEbitda": null,
+      "totalDebtB": 3.59,
+      "totalCashB": 4.04
     },
     {
       "ticker": "EIX",
@@ -2792,7 +3408,11 @@
       "pbr": 1.38,
       "momentum12mPct": 11.95,
       "eps": 9.39,
-      "forwardEps": 6.49392
+      "forwardEps": 6.49,
+      "fcfYieldPct": -0.72,
+      "evEbitda": 8.49,
+      "totalDebtB": 42.71,
+      "totalCashB": 0.17
     },
     {
       "ticker": "EL",
@@ -2810,7 +3430,11 @@
       "pbr": 9.66,
       "momentum12mPct": 1.01,
       "eps": 1.02,
-      "forwardEps": 4.08328
+      "forwardEps": 4.08,
+      "fcfYieldPct": 5.48,
+      "evEbitda": 17.31,
+      "totalDebtB": 9.2,
+      "totalCashB": 3.2
     },
     {
       "ticker": "ELV",
@@ -2828,7 +3452,11 @@
       "pbr": 1.79,
       "momentum12mPct": 10.92,
       "eps": 23.55,
-      "forwardEps": 30.28654
+      "forwardEps": 30.29,
+      "fcfYieldPct": 9.97,
+      "evEbitda": 8.39,
+      "totalDebtB": 30.76,
+      "totalCashB": 37.85
     },
     {
       "ticker": "EME",
@@ -2842,11 +3470,15 @@
       "ebitEvPct": 7.11,
       "roicProxyPct": 12.33,
       "roePct": 40.55,
-      "per": 19.87,
+      "per": 19.7,
       "pbr": 7.07,
       "momentum12mPct": 12.64,
-      "eps": 34.59,
-      "forwardEps": 41.06266
+      "eps": 34.89,
+      "forwardEps": 41.06,
+      "fcfYieldPct": 4.27,
+      "evEbitda": 13.74,
+      "totalDebtB": 0.57,
+      "totalCashB": 0.77
     },
     {
       "ticker": "EMR",
@@ -2864,7 +3496,11 @@
       "pbr": 4.37,
       "momentum12mPct": 24.04,
       "eps": 4.79,
-      "forwardEps": 8.04879
+      "forwardEps": 8.05,
+      "fcfYieldPct": 4.16,
+      "evEbitda": 16.47,
+      "totalDebtB": 12.87,
+      "totalCashB": 1.81
     },
     {
       "ticker": "EOG",
@@ -2882,7 +3518,11 @@
       "pbr": 2.22,
       "momentum12mPct": 43.18,
       "eps": 15.49,
-      "forwardEps": 16.73029
+      "forwardEps": 16.73,
+      "fcfYieldPct": 7.58,
+      "evEbitda": 4.72,
+      "totalDebtB": 8.26,
+      "totalCashB": 5.75
     },
     {
       "ticker": "EQIX",
@@ -2900,7 +3540,11 @@
       "pbr": 7.18,
       "momentum12mPct": 41.82,
       "eps": 16.41,
-      "forwardEps": 20.36833
+      "forwardEps": 20.37,
+      "fcfYieldPct": 3.04,
+      "evEbitda": 27.38,
+      "totalDebtB": 26.41,
+      "totalCashB": 2.36
     },
     {
       "ticker": "EQT",
@@ -2918,7 +3562,11 @@
       "pbr": 1.15,
       "momentum12mPct": -11.84,
       "eps": 4.33,
-      "forwardEps": 3.1574
+      "forwardEps": 3.16,
+      "fcfYieldPct": 8.15,
+      "evEbitda": 5.77,
+      "totalDebtB": 5.55,
+      "totalCashB": 0.08
     },
     {
       "ticker": "ERIE",
@@ -2936,7 +3584,11 @@
       "pbr": 5.22,
       "momentum12mPct": -8.02,
       "eps": 11.1,
-      "forwardEps": 13.33
+      "forwardEps": 13.33,
+      "fcfYieldPct": 3.82,
+      "evEbitda": 15.59,
+      "totalDebtB": 0.05,
+      "totalCashB": 0.38
     },
     {
       "ticker": "ES",
@@ -2954,7 +3606,11 @@
       "pbr": 1.6,
       "momentum12mPct": 8.78,
       "eps": 3.83,
-      "forwardEps": 4.91295
+      "forwardEps": 4.91,
+      "fcfYieldPct": -3.03,
+      "evEbitda": 11.29,
+      "totalDebtB": 29.18,
+      "totalCashB": 0.53
     },
     {
       "ticker": "ESS",
@@ -2972,7 +3628,11 @@
       "pbr": 3.28,
       "momentum12mPct": 9.2,
       "eps": 5.39,
-      "forwardEps": 6.28864
+      "forwardEps": 6.29,
+      "fcfYieldPct": 5.89,
+      "evEbitda": 18.83,
+      "totalDebtB": 6.64,
+      "totalCashB": 0.1
     },
     {
       "ticker": "ETN",
@@ -2990,7 +3650,11 @@
       "pbr": 6.21,
       "momentum12mPct": 6.73,
       "eps": 10.12,
-      "forwardEps": 16.36016
+      "forwardEps": 16.36,
+      "fcfYieldPct": 2.33,
+      "evEbitda": 21.31,
+      "totalDebtB": 20.92,
+      "totalCashB": 0.82
     },
     {
       "ticker": "ETR",
@@ -3008,7 +3672,11 @@
       "pbr": 2.49,
       "momentum12mPct": 15.49,
       "eps": 4.35,
-      "forwardEps": 5.11272
+      "forwardEps": 5.11,
+      "fcfYieldPct": -10.34,
+      "evEbitda": 13.55,
+      "totalDebtB": 34.81,
+      "totalCashB": 4.21
     },
     {
       "ticker": "EVRG",
@@ -3026,7 +3694,11 @@
       "pbr": 1.74,
       "momentum12mPct": 16.31,
       "eps": 4.47,
-      "forwardEps": 4.5772
+      "forwardEps": 4.58,
+      "fcfYieldPct": -7.67,
+      "evEbitda": 11.77,
+      "totalDebtB": 16.22,
+      "totalCashB": 0.02
     },
     {
       "ticker": "EW",
@@ -3044,7 +3716,11 @@
       "pbr": 5.61,
       "momentum12mPct": 23.63,
       "eps": 1.72,
-      "forwardEps": 3.40476
+      "forwardEps": 3.4,
+      "fcfYieldPct": 1.88,
+      "evEbitda": 27.24,
+      "totalDebtB": 0.7,
+      "totalCashB": 4.64
     },
     {
       "ticker": "EXC",
@@ -3062,7 +3738,11 @@
       "pbr": 1.49,
       "momentum12mPct": 3.17,
       "eps": 2.57,
-      "forwardEps": 3.02126
+      "forwardEps": 3.02,
+      "fcfYieldPct": -7.32,
+      "evEbitda": 11.6,
+      "totalDebtB": 53.19,
+      "totalCashB": 1.47
     },
     {
       "ticker": "EXE",
@@ -3080,7 +3760,11 @@
       "pbr": 0.98,
       "momentum12mPct": -21.82,
       "eps": 11.59,
-      "forwardEps": 7.33497
+      "forwardEps": 7.33,
+      "fcfYieldPct": 7.13,
+      "evEbitda": 3.55,
+      "totalDebtB": 4.67,
+      "totalCashB": 0.12
     },
     {
       "ticker": "EXPD",
@@ -3098,7 +3782,11 @@
       "pbr": 11.04,
       "momentum12mPct": 31.68,
       "eps": 7.87,
-      "forwardEps": 9.59194
+      "forwardEps": 9.59,
+      "fcfYieldPct": 3.06,
+      "evEbitda": 17.76,
+      "totalDebtB": 0.58,
+      "totalCashB": 1.09
     },
     {
       "ticker": "EXPE",
@@ -3116,7 +3804,11 @@
       "pbr": 16.87,
       "momentum12mPct": -18.14,
       "eps": 17.15,
-      "forwardEps": 24.89959
+      "forwardEps": 24.9,
+      "fcfYieldPct": 8.42,
+      "evEbitda": 9.33,
+      "totalDebtB": 5.69,
+      "totalCashB": 5.57
     },
     {
       "ticker": "EXR",
@@ -3134,7 +3826,11 @@
       "pbr": 2.53,
       "momentum12mPct": 25.3,
       "eps": 4.92,
-      "forwardEps": 4.94016
+      "forwardEps": 4.94,
+      "fcfYieldPct": 4.7,
+      "evEbitda": 20.53,
+      "totalDebtB": 14.17,
+      "totalCashB": 0.12
     },
     {
       "ticker": "F",
@@ -3152,7 +3848,11 @@
       "pbr": 1.28,
       "momentum12mPct": -7.8,
       "eps": -1.98,
-      "forwardEps": 1.86573
+      "forwardEps": 1.87,
+      "fcfYieldPct": -13.08,
+      "evEbitda": 23.96,
+      "totalDebtB": 165.43,
+      "totalCashB": 25.09
     },
     {
       "ticker": "FANG",
@@ -3170,7 +3870,11 @@
       "pbr": 1.22,
       "momentum12mPct": 17.39,
       "eps": 7.43,
-      "forwardEps": 20.88779
+      "forwardEps": 20.89,
+      "fcfYieldPct": 12.74,
+      "evEbitda": 5.18,
+      "totalDebtB": 13.23,
+      "totalCashB": 0.56
     },
     {
       "ticker": "FAST",
@@ -3188,7 +3892,11 @@
       "pbr": 14.42,
       "momentum12mPct": 25.82,
       "eps": 1.24,
-      "forwardEps": 1.41819
+      "forwardEps": 1.42,
+      "fcfYieldPct": 1.53,
+      "evEbitda": 29.39,
+      "totalDebtB": 0.45,
+      "totalCashB": 0.21
     },
     {
       "ticker": "FCX",
@@ -3206,7 +3914,11 @@
       "pbr": 3.48,
       "momentum12mPct": 4.5,
       "eps": 2.4,
-      "forwardEps": 4.06523
+      "forwardEps": 4.07,
+      "fcfYieldPct": 2.56,
+      "evEbitda": 9.21,
+      "totalDebtB": 10.36,
+      "totalCashB": 4.34
     },
     {
       "ticker": "FDS",
@@ -3224,7 +3936,11 @@
       "pbr": 5.35,
       "momentum12mPct": 7.02,
       "eps": 15.26,
-      "forwardEps": 21.71432
+      "forwardEps": 21.71,
+      "fcfYieldPct": 6.33,
+      "evEbitda": 12.86,
+      "totalDebtB": 1.54,
+      "totalCashB": 0.26
     },
     {
       "ticker": "FDX",
@@ -3242,7 +3958,11 @@
       "pbr": 2.04,
       "momentum12mPct": 30.94,
       "eps": 18.64,
-      "forwardEps": 20.9792
+      "forwardEps": 20.98,
+      "fcfYieldPct": 8.02,
+      "evEbitda": 7.87,
+      "totalDebtB": 34.13,
+      "totalCashB": 11.48
     },
     {
       "ticker": "FDXF",
@@ -3260,7 +3980,11 @@
       "pbr": -72.04,
       "momentum12mPct": -19.85,
       "eps": 3.44,
-      "forwardEps": 5.15
+      "forwardEps": 5.15,
+      "fcfYieldPct": -2.82,
+      "evEbitda": 24.24,
+      "totalDebtB": 6.26,
+      "totalCashB": 0.39
     },
     {
       "ticker": "FE",
@@ -3278,7 +4002,11 @@
       "pbr": 1.99,
       "momentum12mPct": 5.09,
       "eps": 2.08,
-      "forwardEps": 2.95201
+      "forwardEps": 2.95,
+      "fcfYieldPct": -9.74,
+      "evEbitda": 11.18,
+      "totalDebtB": 30.05,
+      "totalCashB": 0.05
     },
     {
       "ticker": "FERG",
@@ -3296,7 +4024,11 @@
       "pbr": 6.95,
       "momentum12mPct": 6.57,
       "eps": 10.57,
-      "forwardEps": 12.69574
+      "forwardEps": 12.7,
+      "fcfYieldPct": null,
+      "evEbitda": 17.0,
+      "totalDebtB": 8.18,
+      "totalCashB": 0.48
     },
     {
       "ticker": "FFIV",
@@ -3314,7 +4046,11 @@
       "pbr": 6.44,
       "momentum12mPct": 76.68,
       "eps": 12.9,
-      "forwardEps": 19.31967
+      "forwardEps": 19.32,
+      "fcfYieldPct": 2.34,
+      "evEbitda": 26.58,
+      "totalDebtB": 0.25,
+      "totalCashB": 1.59
     },
     {
       "ticker": "FICO",
@@ -3332,7 +4068,11 @@
       "pbr": -3.5,
       "momentum12mPct": -63.79,
       "eps": 36.32,
-      "forwardEps": 50.94805
+      "forwardEps": 50.95,
+      "fcfYieldPct": 6.23,
+      "evEbitda": 14.21,
+      "totalDebtB": 5.29,
+      "totalCashB": 0.22
     },
     {
       "ticker": "FIS",
@@ -3346,11 +4086,15 @@
       "ebitEvPct": 6.57,
       "roicProxyPct": 4.52,
       "roePct": 23.04,
-      "per": 3.62,
+      "per": 3.58,
       "pbr": 0.77,
       "momentum12mPct": -61.47,
-      "eps": 6.69,
-      "forwardEps": 5.39143
+      "eps": 6.75,
+      "forwardEps": 5.34,
+      "fcfYieldPct": 18.58,
+      "evEbitda": 8.8,
+      "totalDebtB": 20.85,
+      "totalCashB": 0.74
     },
     {
       "ticker": "FISV",
@@ -3368,7 +4112,11 @@
       "pbr": 1.23,
       "momentum12mPct": -27.92,
       "eps": null,
-      "forwardEps": null
+      "forwardEps": null,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": null,
+      "totalCashB": null
     },
     {
       "ticker": "FITB",
@@ -3386,7 +4134,11 @@
       "pbr": 1.36,
       "momentum12mPct": 0.52,
       "eps": 3.02,
-      "forwardEps": 4.96663
+      "forwardEps": 4.97,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 22.17,
+      "totalCashB": 9.51
     },
     {
       "ticker": "FIX",
@@ -3404,7 +4156,11 @@
       "pbr": 12.75,
       "momentum12mPct": 29.7,
       "eps": 46.3,
-      "forwardEps": 67.31282
+      "forwardEps": 67.31,
+      "fcfYieldPct": 5.0,
+      "evEbitda": 17.9,
+      "totalDebtB": 0.37,
+      "totalCashB": 2.22
     },
     {
       "ticker": "FLEX",
@@ -3422,7 +4178,11 @@
       "pbr": 5.65,
       "momentum12mPct": 38.25,
       "eps": 2.78,
-      "forwardEps": 7.98782
+      "forwardEps": 7.99,
+      "fcfYieldPct": 1.89,
+      "evEbitda": 16.25,
+      "totalDebtB": 5.98,
+      "totalCashB": 3.08
     },
     {
       "ticker": "FOX",
@@ -3440,7 +4200,11 @@
       "pbr": 2.07,
       "momentum12mPct": -2.86,
       "eps": 4.7,
-      "forwardEps": 4.765
+      "forwardEps": 4.76,
+      "fcfYieldPct": 4.63,
+      "evEbitda": 6.55,
+      "totalDebtB": 7.58,
+      "totalCashB": 4.54
     },
     {
       "ticker": "FOXA",
@@ -3458,7 +4222,11 @@
       "pbr": 2.31,
       "momentum12mPct": -3.78,
       "eps": 4.7,
-      "forwardEps": 5.32503
+      "forwardEps": 5.33,
+      "fcfYieldPct": 3.08,
+      "evEbitda": 7.24,
+      "totalDebtB": 7.58,
+      "totalCashB": 4.54
     },
     {
       "ticker": "FRT",
@@ -3476,7 +4244,11 @@
       "pbr": 3.04,
       "momentum12mPct": 11.98,
       "eps": 5.0,
-      "forwardEps": 3.18458
+      "forwardEps": 3.18,
+      "fcfYieldPct": 4.63,
+      "evEbitda": 17.21,
+      "totalDebtB": 4.97,
+      "totalCashB": 0.12
     },
     {
       "ticker": "FSLR",
@@ -3494,7 +4266,11 @@
       "pbr": 1.48,
       "momentum12mPct": -44.0,
       "eps": 17.44,
-      "forwardEps": 23.10172
+      "forwardEps": 23.1,
+      "fcfYieldPct": 4.28,
+      "evEbitda": 5.95,
+      "totalDebtB": 0.32,
+      "totalCashB": 1.62
     },
     {
       "ticker": "FTNT",
@@ -3512,7 +4288,11 @@
       "pbr": 62.05,
       "momentum12mPct": 136.57,
       "eps": 3.06,
-      "forwardEps": 3.90142
+      "forwardEps": 3.9,
+      "fcfYieldPct": 1.78,
+      "evEbitda": 49.1,
+      "totalDebtB": 0.56,
+      "totalCashB": 4.8
     },
     {
       "ticker": "FTV",
@@ -3530,7 +4310,11 @@
       "pbr": 3.23,
       "momentum12mPct": 17.9,
       "eps": 2.14,
-      "forwardEps": 3.33112
+      "forwardEps": 3.33,
+      "fcfYieldPct": 5.12,
+      "evEbitda": 17.07,
+      "totalDebtB": 3.6,
+      "totalCashB": 0.38
     },
     {
       "ticker": "GD",
@@ -3548,7 +4332,11 @@
       "pbr": 3.63,
       "momentum12mPct": 10.23,
       "eps": 16.57,
-      "forwardEps": 18.98464
+      "forwardEps": 18.98,
+      "fcfYieldPct": 4.59,
+      "evEbitda": 15.22,
+      "totalDebtB": 9.03,
+      "totalCashB": 4.39
     },
     {
       "ticker": "GDDY",
@@ -3566,7 +4354,11 @@
       "pbr": -89.82,
       "momentum12mPct": -19.86,
       "eps": 7.27,
-      "forwardEps": 11.39
+      "forwardEps": 11.39,
+      "fcfYieldPct": 10.46,
+      "evEbitda": 10.54,
+      "totalDebtB": 3.84,
+      "totalCashB": 1.16
     },
     {
       "ticker": "GE",
@@ -3584,7 +4376,11 @@
       "pbr": 20.02,
       "momentum12mPct": 11.09,
       "eps": 8.95,
-      "forwardEps": 9.32615
+      "forwardEps": 9.33,
+      "fcfYieldPct": 1.81,
+      "evEbitda": 31.14,
+      "totalDebtB": 20.59,
+      "totalCashB": 9.8
     },
     {
       "ticker": "GEHC",
@@ -3602,7 +4398,11 @@
       "pbr": 3.03,
       "momentum12mPct": -5.81,
       "eps": 4.8,
-      "forwardEps": 5.4954
+      "forwardEps": 5.5,
+      "fcfYieldPct": 5.2,
+      "evEbitda": 11.97,
+      "totalDebtB": 10.41,
+      "totalCashB": 2.83
     },
     {
       "ticker": "GEN",
@@ -3620,7 +4420,11 @@
       "pbr": 6.92,
       "momentum12mPct": 18.15,
       "eps": 2.04,
-      "forwardEps": 3.33736
+      "forwardEps": 3.34,
+      "fcfYieldPct": 9.54,
+      "evEbitda": 10.62,
+      "totalDebtB": 8.12,
+      "totalCashB": 0.58
     },
     {
       "ticker": "GEV",
@@ -3638,7 +4442,11 @@
       "pbr": 19.01,
       "momentum12mPct": 24.51,
       "eps": 38.09,
-      "forwardEps": 26.42527
+      "forwardEps": 26.43,
+      "fcfYieldPct": 10.21,
+      "evEbitda": 40.61,
+      "totalDebtB": 3.75,
+      "totalCashB": 16.36
     },
     {
       "ticker": "GILD",
@@ -3656,7 +4464,11 @@
       "pbr": 14.9,
       "momentum12mPct": 28.89,
       "eps": -3.1,
-      "forwardEps": 10.12315
+      "forwardEps": 10.12,
+      "fcfYieldPct": 5.5,
+      "evEbitda": 14.49,
+      "totalDebtB": 26.23,
+      "totalCashB": 7.95
     },
     {
       "ticker": "GIS",
@@ -3667,14 +4479,18 @@
       "marketCapB": 16.01,
       "evB": 28.53,
       "ebitB": 3.18,
-      "ebitEvPct": 11.16,
-      "roicProxyPct": 5.23,
+      "ebitEvPct": 11.15,
+      "roicProxyPct": 5.22,
       "roePct": -5.2,
       "per": null,
       "pbr": 1.9,
       "momentum12mPct": -33.15,
       "eps": -0.83,
-      "forwardEps": 3.04152
+      "forwardEps": 3.04,
+      "fcfYieldPct": 5.05,
+      "evEbitda": 8.97,
+      "totalDebtB": 13.07,
+      "totalCashB": 0.56
     },
     {
       "ticker": "GL",
@@ -3692,7 +4508,11 @@
       "pbr": 1.59,
       "momentum12mPct": -0.08,
       "eps": 14.94,
-      "forwardEps": 16.37862
+      "forwardEps": 16.38,
+      "fcfYieldPct": 14.28,
+      "evEbitda": 8.19,
+      "totalDebtB": 3.45,
+      "totalCashB": 0.35
     },
     {
       "ticker": "GLW",
@@ -3710,7 +4530,11 @@
       "pbr": 7.4,
       "momentum12mPct": 28.02,
       "eps": 2.47,
-      "forwardEps": 4.55067
+      "forwardEps": 4.55,
+      "fcfYieldPct": 0.9,
+      "evEbitda": 23.17,
+      "totalDebtB": 9.17,
+      "totalCashB": 2.54
     },
     {
       "ticker": "GM",
@@ -3728,7 +4552,11 @@
       "pbr": 1.15,
       "momentum12mPct": 4.25,
       "eps": 4.57,
-      "forwardEps": 14.77554
+      "forwardEps": 14.78,
+      "fcfYieldPct": 39.73,
+      "evEbitda": 9.38,
+      "totalDebtB": 130.71,
+      "totalCashB": 27.8
     },
     {
       "ticker": "GNRC",
@@ -3742,11 +4570,15 @@
       "ebitEvPct": 3.17,
       "roicProxyPct": 4.24,
       "roePct": 10.64,
-      "per": 45.89,
+      "per": 44.91,
       "pbr": 4.56,
       "momentum12mPct": 67.45,
-      "eps": 5.07,
-      "forwardEps": 14.11066
+      "eps": 5.18,
+      "forwardEps": 14.11,
+      "fcfYieldPct": 2.44,
+      "evEbitda": 23.74,
+      "totalDebtB": 1.42,
+      "totalCashB": 0.4
     },
     {
       "ticker": "GOOG",
@@ -3764,7 +4596,11 @@
       "pbr": 5.19,
       "momentum12mPct": -9.47,
       "eps": 19.15,
-      "forwardEps": 15.40719
+      "forwardEps": 15.41,
+      "fcfYieldPct": -0.03,
+      "evEbitda": 17.94,
+      "totalDebtB": 150.33,
+      "totalCashB": 265.1
     },
     {
       "ticker": "GOOGL",
@@ -3782,7 +4618,11 @@
       "pbr": 5.27,
       "momentum12mPct": -7.78,
       "eps": 19.15,
-      "forwardEps": 15.40719
+      "forwardEps": 15.41,
+      "fcfYieldPct": -0.03,
+      "evEbitda": 18.2,
+      "totalDebtB": 150.33,
+      "totalCashB": 265.1
     },
     {
       "ticker": "GPC",
@@ -3800,7 +4640,11 @@
       "pbr": 3.42,
       "momentum12mPct": -4.77,
       "eps": 0.26,
-      "forwardEps": 8.12813
+      "forwardEps": 8.13,
+      "fcfYieldPct": 5.76,
+      "evEbitda": 10.64,
+      "totalDebtB": 6.82,
+      "totalCashB": 0.76
     },
     {
       "ticker": "GPN",
@@ -3818,7 +4662,11 @@
       "pbr": 1.0,
       "momentum12mPct": 10.02,
       "eps": 0.56,
-      "forwardEps": 16.18789
+      "forwardEps": 16.19,
+      "fcfYieldPct": 32.13,
+      "evEbitda": 8.53,
+      "totalDebtB": 23.7,
+      "totalCashB": 5.57
     },
     {
       "ticker": "GRMN",
@@ -3836,7 +4684,11 @@
       "pbr": 5.54,
       "momentum12mPct": 38.35,
       "eps": 10.46,
-      "forwardEps": 11.46437
+      "forwardEps": 11.46,
+      "fcfYieldPct": 1.57,
+      "evEbitda": 21.04,
+      "totalDebtB": 0.22,
+      "totalCashB": 2.34
     },
     {
       "ticker": "GS",
@@ -3854,7 +4706,11 @@
       "pbr": 2.24,
       "momentum12mPct": -6.0,
       "eps": 69.55,
-      "forwardEps": 74.35648
+      "forwardEps": 74.36,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 949.43,
+      "totalCashB": 1162.91
     },
     {
       "ticker": "GWW",
@@ -3872,7 +4728,11 @@
       "pbr": 15.42,
       "momentum12mPct": 40.3,
       "eps": 45.51,
-      "forwardEps": 52.13272
+      "forwardEps": 52.13,
+      "fcfYieldPct": 1.99,
+      "evEbitda": 20.77,
+      "totalDebtB": 3.07,
+      "totalCashB": 0.77
     },
     {
       "ticker": "HAL",
@@ -3890,7 +4750,11 @@
       "pbr": 2.19,
       "momentum12mPct": 8.08,
       "eps": 2.44,
-      "forwardEps": 2.94171
+      "forwardEps": 2.94,
+      "fcfYieldPct": 6.72,
+      "evEbitda": 7.42,
+      "totalDebtB": 8.2,
+      "totalCashB": 1.84
     },
     {
       "ticker": "HAS",
@@ -3908,7 +4772,11 @@
       "pbr": 17.23,
       "momentum12mPct": 41.02,
       "eps": 6.71,
-      "forwardEps": 7.00165
+      "forwardEps": 7.0,
+      "fcfYieldPct": 5.12,
+      "evEbitda": 11.73,
+      "totalDebtB": 3.85,
+      "totalCashB": 1.43
     },
     {
       "ticker": "HBAN",
@@ -3926,7 +4794,11 @@
       "pbr": 0.91,
       "momentum12mPct": null,
       "eps": 1.22,
-      "forwardEps": 1.74782
+      "forwardEps": 1.75,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 24.75,
+      "totalCashB": 18.24
     },
     {
       "ticker": "HCA",
@@ -3944,7 +4816,11 @@
       "pbr": -12.8,
       "momentum12mPct": 4.38,
       "eps": 30.56,
-      "forwardEps": 31.24461
+      "forwardEps": 31.24,
+      "fcfYieldPct": 3.85,
+      "evEbitda": 9.96,
+      "totalDebtB": 52.43,
+      "totalCashB": 1.02
     },
     {
       "ticker": "HD",
@@ -3962,7 +4838,11 @@
       "pbr": 18.28,
       "momentum12mPct": -0.97,
       "eps": 14.25,
-      "forwardEps": 15.68439
+      "forwardEps": 15.68,
+      "fcfYieldPct": 3.49,
+      "evEbitda": 15.81,
+      "totalDebtB": 61.97,
+      "totalCashB": 1.97
     },
     {
       "ticker": "HIG",
@@ -3976,11 +4856,15 @@
       "ebitEvPct": 16.82,
       "roicProxyPct": 4.08,
       "roePct": 23.25,
-      "per": 8.32,
+      "per": 8.3,
       "pbr": 1.8,
       "momentum12mPct": -8.93,
-      "eps": 14.94,
-      "forwardEps": 13.56046
+      "eps": 14.98,
+      "forwardEps": 13.54,
+      "fcfYieldPct": 22.21,
+      "evEbitda": 5.61,
+      "totalDebtB": 4.37,
+      "totalCashB": 4.51
     },
     {
       "ticker": "HII",
@@ -3998,7 +4882,11 @@
       "pbr": 2.21,
       "momentum12mPct": -6.81,
       "eps": 19.28,
-      "forwardEps": 20.5255
+      "forwardEps": 20.53,
+      "fcfYieldPct": 1.59,
+      "evEbitda": 11.84,
+      "totalDebtB": 2.93,
+      "totalCashB": 0.39
     },
     {
       "ticker": "HLT",
@@ -4016,7 +4904,11 @@
       "pbr": -11.86,
       "momentum12mPct": 20.18,
       "eps": 7.41,
-      "forwardEps": 10.44883
+      "forwardEps": 10.45,
+      "fcfYieldPct": 1.89,
+      "evEbitda": 28.27,
+      "totalDebtB": 13.97,
+      "totalCashB": 0.77
     },
     {
       "ticker": "HON",
@@ -4034,7 +4926,11 @@
       "pbr": 3.22,
       "momentum12mPct": 10.77,
       "eps": 20.17,
-      "forwardEps": 9.87451
+      "forwardEps": 9.87,
+      "fcfYieldPct": 9.73,
+      "evEbitda": 9.26,
+      "totalDebtB": 17.24,
+      "totalCashB": 6.19
     },
     {
       "ticker": "HONA",
@@ -4048,11 +4944,15 @@
       "ebitEvPct": 3.94,
       "roicProxyPct": null,
       "roePct": null,
-      "per": 48.55,
+      "per": 47.87,
       "pbr": -21.12,
       "momentum12mPct": -14.11,
-      "eps": 3.53,
-      "forwardEps": 8.64607
+      "eps": 3.58,
+      "forwardEps": 8.65,
+      "fcfYieldPct": null,
+      "evEbitda": 16.2,
+      "totalDebtB": 16.18,
+      "totalCashB": 1.56
     },
     {
       "ticker": "HOOD",
@@ -4070,7 +4970,11 @@
       "pbr": 6.59,
       "momentum12mPct": -39.73,
       "eps": 2.19,
-      "forwardEps": 3.23958
+      "forwardEps": 3.24,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 22.55,
+      "totalCashB": 24.83
     },
     {
       "ticker": "HPE",
@@ -4088,7 +4992,11 @@
       "pbr": 2.31,
       "momentum12mPct": 100.88,
       "eps": 3.07,
-      "forwardEps": 5.97674
+      "forwardEps": 5.98,
+      "fcfYieldPct": 5.89,
+      "evEbitda": 9.08,
+      "totalDebtB": 20.56,
+      "totalCashB": 5.75
     },
     {
       "ticker": "HPQ",
@@ -4102,11 +5010,15 @@
       "ebitEvPct": 13.58,
       "roicProxyPct": 4.92,
       "roePct": 2679.56,
-      "per": 11.39,
+      "per": 11.06,
       "pbr": 50.34,
       "momentum12mPct": 34.62,
-      "eps": 2.62,
-      "forwardEps": 3.52462
+      "eps": 2.7,
+      "forwardEps": 3.52,
+      "fcfYieldPct": 10.42,
+      "evEbitda": 7.37,
+      "totalDebtB": 10.41,
+      "totalCashB": 4.39
     },
     {
       "ticker": "HRL",
@@ -4124,7 +5036,11 @@
       "pbr": 1.28,
       "momentum12mPct": -18.35,
       "eps": 0.62,
-      "forwardEps": 1.57325
+      "forwardEps": 1.57,
+      "fcfYieldPct": 6.28,
+      "evEbitda": 9.41,
+      "totalDebtB": 3.0,
+      "totalCashB": 1.04
     },
     {
       "ticker": "HSIC",
@@ -4142,7 +5058,11 @@
       "pbr": 2.98,
       "momentum12mPct": 10.14,
       "eps": 3.65,
-      "forwardEps": 5.99894
+      "forwardEps": 6.0,
+      "fcfYieldPct": 4.94,
+      "evEbitda": 13.4,
+      "totalDebtB": 3.89,
+      "totalCashB": 0.18
     },
     {
       "ticker": "HST",
@@ -4160,7 +5080,11 @@
       "pbr": 2.6,
       "momentum12mPct": 40.14,
       "eps": 1.36,
-      "forwardEps": 1.17071
+      "forwardEps": 1.17,
+      "fcfYieldPct": 8.18,
+      "evEbitda": 12.15,
+      "totalDebtB": 5.65,
+      "totalCashB": 1.49
     },
     {
       "ticker": "HSY",
@@ -4178,7 +5102,11 @@
       "pbr": 6.96,
       "momentum12mPct": -8.08,
       "eps": 8.84,
-      "forwardEps": 9.44478
+      "forwardEps": 9.44,
+      "fcfYieldPct": 4.93,
+      "evEbitda": 12.33,
+      "totalDebtB": 5.43,
+      "totalCashB": 0.68
     },
     {
       "ticker": "HUBB",
@@ -4196,7 +5124,11 @@
       "pbr": 5.6,
       "momentum12mPct": -0.39,
       "eps": 17.34,
-      "forwardEps": 23.0621
+      "forwardEps": 23.06,
+      "fcfYieldPct": 2.4,
+      "evEbitda": 17.44,
+      "totalDebtB": 5.31,
+      "totalCashB": 0.35
     },
     {
       "ticker": "HUM",
@@ -4214,7 +5146,11 @@
       "pbr": 2.75,
       "momentum12mPct": 68.61,
       "eps": 10.25,
-      "forwardEps": 20.66796
+      "forwardEps": 20.67,
+      "fcfYieldPct": 6.35,
+      "evEbitda": 13.24,
+      "totalDebtB": 13.37,
+      "totalCashB": 25.11
     },
     {
       "ticker": "HWM",
@@ -4228,11 +5164,15 @@
       "ebitEvPct": 2.69,
       "roicProxyPct": 13.97,
       "roePct": 37.65,
-      "per": 47.13,
+      "per": 47.23,
       "pbr": 16.59,
       "momentum12mPct": 18.39,
-      "eps": 5.1,
-      "forwardEps": 6.6468
+      "eps": 5.09,
+      "forwardEps": 6.66,
+      "fcfYieldPct": 1.35,
+      "evEbitda": 32.62,
+      "totalDebtB": 4.62,
+      "totalCashB": 0.51
     },
     {
       "ticker": "IBKR",
@@ -4250,7 +5190,11 @@
       "pbr": 5.93,
       "momentum12mPct": 27.25,
       "eps": 2.52,
-      "forwardEps": 3.27644
+      "forwardEps": 3.28,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 35.88,
+      "totalCashB": 129.99
     },
     {
       "ticker": "IBM",
@@ -4268,7 +5212,11 @@
       "pbr": 7.36,
       "momentum12mPct": -5.59,
       "eps": 11.72,
-      "forwardEps": 13.25881
+      "forwardEps": 13.26,
+      "fcfYieldPct": 4.73,
+      "evEbitda": 19.13,
+      "totalDebtB": 67.14,
+      "totalCashB": 11.06
     },
     {
       "ticker": "ICE",
@@ -4286,7 +5234,11 @@
       "pbr": 3.29,
       "momentum12mPct": 11.45,
       "eps": 7.44,
-      "forwardEps": 8.93341
+      "forwardEps": 8.93,
+      "fcfYieldPct": 0.3,
+      "evEbitda": 17.38,
+      "totalDebtB": 23.99,
+      "totalCashB": 0.94
     },
     {
       "ticker": "IDXX",
@@ -4304,7 +5256,11 @@
       "pbr": 29.96,
       "momentum12mPct": 1.48,
       "eps": 14.84,
-      "forwardEps": 16.88144
+      "forwardEps": 16.88,
+      "fcfYieldPct": 1.9,
+      "evEbitda": 33.93,
+      "totalDebtB": 0.97,
+      "totalCashB": 0.2
     },
     {
       "ticker": "IEX",
@@ -4322,7 +5278,11 @@
       "pbr": 4.24,
       "momentum12mPct": 31.74,
       "eps": 7.2,
-      "forwardEps": 9.8493
+      "forwardEps": 9.85,
+      "fcfYieldPct": 3.44,
+      "evEbitda": 18.23,
+      "totalDebtB": 1.78,
+      "totalCashB": 0.6
     },
     {
       "ticker": "IFF",
@@ -4340,7 +5300,11 @@
       "pbr": 1.5,
       "momentum12mPct": 23.12,
       "eps": 0.35,
-      "forwardEps": 3.8572
+      "forwardEps": 3.86,
+      "fcfYieldPct": -11.1,
+      "evEbitda": 14.16,
+      "totalDebtB": 6.83,
+      "totalCashB": 0.27
     },
     {
       "ticker": "ILMN",
@@ -4358,7 +5322,11 @@
       "pbr": 11.28,
       "momentum12mPct": 73.22,
       "eps": 5.81,
-      "forwardEps": 6.18226
+      "forwardEps": 6.18,
+      "fcfYieldPct": 2.43,
+      "evEbitda": 31.77,
+      "totalDebtB": 2.31,
+      "totalCashB": 1.34
     },
     {
       "ticker": "INCY",
@@ -4376,7 +5344,11 @@
       "pbr": 4.24,
       "momentum12mPct": 14.28,
       "eps": 1.99,
-      "forwardEps": 8.66193
+      "forwardEps": 8.66,
+      "fcfYieldPct": 5.38,
+      "evEbitda": 9.88,
+      "totalDebtB": 0.04,
+      "totalCashB": 3.85
     },
     {
       "ticker": "INTC",
@@ -4394,7 +5366,11 @@
       "pbr": 2.72,
       "momentum12mPct": 59.7,
       "eps": -2.35,
-      "forwardEps": 1.79134
+      "forwardEps": 1.79,
+      "fcfYieldPct": 0.26,
+      "evEbitda": 17.0,
+      "totalDebtB": 50.13,
+      "totalCashB": 54.0
     },
     {
       "ticker": "INTU",
@@ -4412,7 +5388,11 @@
       "pbr": 4.03,
       "momentum12mPct": -58.04,
       "eps": 17.57,
-      "forwardEps": 25.90136
+      "forwardEps": 25.9,
+      "fcfYieldPct": 9.46,
+      "evEbitda": 10.52,
+      "totalDebtB": 7.71,
+      "totalCashB": 5.32
     },
     {
       "ticker": "INVH",
@@ -4430,7 +5410,11 @@
       "pbr": 1.79,
       "momentum12mPct": 4.67,
       "eps": 1.14,
-      "forwardEps": 0.6845
+      "forwardEps": 0.68,
+      "fcfYieldPct": 7.42,
+      "evEbitda": 16.36,
+      "totalDebtB": 8.81,
+      "totalCashB": 0.14
     },
     {
       "ticker": "IP",
@@ -4448,7 +5432,11 @@
       "pbr": 1.17,
       "momentum12mPct": -20.32,
       "eps": -6.17,
-      "forwardEps": 2.49702
+      "forwardEps": 2.5,
+      "fcfYieldPct": 14.84,
+      "evEbitda": 6.29,
+      "totalDebtB": 10.35,
+      "totalCashB": 0.81
     },
     {
       "ticker": "IQV",
@@ -4466,7 +5454,11 @@
       "pbr": 6.65,
       "momentum12mPct": 21.85,
       "eps": 8.22,
-      "forwardEps": 14.1217
+      "forwardEps": 14.12,
+      "fcfYieldPct": 4.77,
+      "evEbitda": 18.71,
+      "totalDebtB": 16.31,
+      "totalCashB": 2.42
     },
     {
       "ticker": "IR",
@@ -4484,7 +5476,11 @@
       "pbr": 3.05,
       "momentum12mPct": 5.4,
       "eps": 3.56,
-      "forwardEps": 3.95821
+      "forwardEps": 3.96,
+      "fcfYieldPct": 3.17,
+      "evEbitda": 17.7,
+      "totalDebtB": 4.9,
+      "totalCashB": 1.36
     },
     {
       "ticker": "IRM",
@@ -4502,7 +5498,11 @@
       "pbr": -24.04,
       "momentum12mPct": 44.53,
       "eps": 1.56,
-      "forwardEps": 2.71601
+      "forwardEps": 2.72,
+      "fcfYieldPct": -1.35,
+      "evEbitda": 20.48,
+      "totalDebtB": 20.49,
+      "totalCashB": 0.19
     },
     {
       "ticker": "ISRG",
@@ -4520,7 +5520,11 @@
       "pbr": 9.05,
       "momentum12mPct": -27.07,
       "eps": 8.1,
-      "forwardEps": 12.46813
+      "forwardEps": 12.47,
+      "fcfYieldPct": 2.37,
+      "evEbitda": 31.5,
+      "totalDebtB": 0.0,
+      "totalCashB": 4.04
     },
     {
       "ticker": "IT",
@@ -4538,7 +5542,11 @@
       "pbr": -320.0,
       "momentum12mPct": -30.45,
       "eps": 14.39,
-      "forwardEps": 16.61507
+      "forwardEps": 16.62,
+      "fcfYieldPct": 9.71,
+      "evEbitda": 8.93,
+      "totalDebtB": 3.31,
+      "totalCashB": 1.63
     },
     {
       "ticker": "ITW",
@@ -4556,7 +5564,11 @@
       "pbr": 24.76,
       "momentum12mPct": 12.2,
       "eps": 11.31,
-      "forwardEps": 12.33694
+      "forwardEps": 12.34,
+      "fcfYieldPct": 2.97,
+      "evEbitda": 17.73,
+      "totalDebtB": 9.37,
+      "totalCashB": 0.81
     },
     {
       "ticker": "IVZ",
@@ -4574,7 +5586,11 @@
       "pbr": 1.21,
       "momentum12mPct": 6.18,
       "eps": -0.7,
-      "forwardEps": 3.22386
+      "forwardEps": 3.22,
+      "fcfYieldPct": 10.79,
+      "evEbitda": 10.01,
+      "totalDebtB": 1.28,
+      "totalCashB": 0.97
     },
     {
       "ticker": "J",
@@ -4592,7 +5608,11 @@
       "pbr": 5.08,
       "momentum12mPct": 9.94,
       "eps": 3.36,
-      "forwardEps": 9.42429
+      "forwardEps": 9.42,
+      "fcfYieldPct": 4.43,
+      "evEbitda": 13.35,
+      "totalDebtB": 4.06,
+      "totalCashB": 1.26
     },
     {
       "ticker": "JBHT",
@@ -4610,7 +5630,11 @@
       "pbr": 5.66,
       "momentum12mPct": 12.52,
       "eps": 7.2,
-      "forwardEps": 9.84521
+      "forwardEps": 9.85,
+      "fcfYieldPct": 4.09,
+      "evEbitda": 13.09,
+      "totalDebtB": 1.45,
+      "totalCashB": 0.0
     },
     {
       "ticker": "JBL",
@@ -4628,7 +5652,11 @@
       "pbr": 25.12,
       "momentum12mPct": 38.25,
       "eps": 12.49,
-      "forwardEps": 27.74094
+      "forwardEps": 27.74,
+      "fcfYieldPct": 4.58,
+      "evEbitda": 12.53,
+      "totalDebtB": 4.04,
+      "totalCashB": 1.41
     },
     {
       "ticker": "JCI",
@@ -4646,7 +5674,11 @@
       "pbr": 6.29,
       "momentum12mPct": 20.16,
       "eps": 4.72,
-      "forwardEps": 7.4271
+      "forwardEps": 7.43,
+      "fcfYieldPct": 3.22,
+      "evEbitda": 21.18,
+      "totalDebtB": 10.65,
+      "totalCashB": 0.62
     },
     {
       "ticker": "JKHY",
@@ -4664,7 +5696,11 @@
       "pbr": 5.06,
       "momentum12mPct": -16.11,
       "eps": 7.28,
-      "forwardEps": 7.99786
+      "forwardEps": 8.0,
+      "fcfYieldPct": 3.81,
+      "evEbitda": 14.68,
+      "totalDebtB": 0.12,
+      "totalCashB": 0.03
     },
     {
       "ticker": "JNJ",
@@ -4682,7 +5718,11 @@
       "pbr": 7.5,
       "momentum12mPct": 25.74,
       "eps": 6.62,
-      "forwardEps": 11.25075
+      "forwardEps": 11.25,
+      "fcfYieldPct": 3.02,
+      "evEbitda": 18.52,
+      "totalDebtB": 44.65,
+      "totalCashB": 17.23
     },
     {
       "ticker": "JPM",
@@ -4700,7 +5740,11 @@
       "pbr": 2.3,
       "momentum12mPct": -2.24,
       "eps": 24.1,
-      "forwardEps": 25.62473
+      "forwardEps": 25.62,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 1335.69,
+      "totalCashB": 1591.95
     },
     {
       "ticker": "KDP",
@@ -4718,7 +5762,11 @@
       "pbr": 1.78,
       "momentum12mPct": 23.28,
       "eps": 1.13,
-      "forwardEps": 2.50627
+      "forwardEps": 2.51,
+      "fcfYieldPct": 9.49,
+      "evEbitda": 15.86,
+      "totalDebtB": 32.34,
+      "totalCashB": 1.29
     },
     {
       "ticker": "KEY",
@@ -4736,7 +5784,11 @@
       "pbr": 1.2,
       "momentum12mPct": -11.2,
       "eps": 1.83,
-      "forwardEps": 2.17953
+      "forwardEps": 2.18,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 17.98,
+      "totalCashB": 2.81
     },
     {
       "ticker": "KEYS",
@@ -4745,16 +5797,20 @@
       "sector": "Technology",
       "price": 332.78,
       "marketCapB": 56.69,
-      "evB": 56.35,
+      "evB": 56.53,
       "ebitB": 1.78,
-      "ebitEvPct": 3.17,
-      "roicProxyPct": 8.91,
+      "ebitEvPct": 3.16,
+      "roicProxyPct": 8.71,
       "roePct": 23.59,
       "per": 37.43,
       "pbr": 8.13,
       "momentum12mPct": 64.36,
       "eps": 8.89,
-      "forwardEps": 17.29023
+      "forwardEps": 17.29,
+      "fcfYieldPct": 2.27,
+      "evEbitda": 27.14,
+      "totalDebtB": 2.76,
+      "totalCashB": 2.92
     },
     {
       "ticker": "KHC",
@@ -4772,7 +5828,11 @@
       "pbr": 0.77,
       "momentum12mPct": 2.41,
       "eps": -2.93,
-      "forwardEps": 2.04628
+      "forwardEps": 2.05,
+      "fcfYieldPct": 11.48,
+      "evEbitda": 8.15,
+      "totalDebtB": 18.0,
+      "totalCashB": 1.9
     },
     {
       "ticker": "KIM",
@@ -4790,7 +5850,11 @@
       "pbr": 1.62,
       "momentum12mPct": 29.18,
       "eps": 1.08,
-      "forwardEps": 0.88667
+      "forwardEps": 0.89,
+      "fcfYieldPct": 5.35,
+      "evEbitda": 18.23,
+      "totalDebtB": 8.59,
+      "totalCashB": 0.56
     },
     {
       "ticker": "KKR",
@@ -4808,7 +5872,11 @@
       "pbr": 2.98,
       "momentum12mPct": -28.83,
       "eps": 3.41,
-      "forwardEps": 7.17144
+      "forwardEps": 7.17,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 56.42,
+      "totalCashB": 49.26
     },
     {
       "ticker": "KLAC",
@@ -4826,7 +5894,11 @@
       "pbr": 30.53,
       "momentum12mPct": 23.32,
       "eps": 3.98,
-      "forwardEps": 7.11015
+      "forwardEps": 7.11,
+      "fcfYieldPct": 1.41,
+      "evEbitda": 30.45,
+      "totalDebtB": 5.99,
+      "totalCashB": 4.74
     },
     {
       "ticker": "KMB",
@@ -4844,7 +5916,11 @@
       "pbr": 11.67,
       "momentum12mPct": 7.36,
       "eps": 5.24,
-      "forwardEps": 7.1076
+      "forwardEps": 7.11,
+      "fcfYieldPct": 2.54,
+      "evEbitda": 11.03,
+      "totalDebtB": 6.51,
+      "totalCashB": 1.87
     },
     {
       "ticker": "KMI",
@@ -4862,7 +5938,11 @@
       "pbr": 2.29,
       "momentum12mPct": 27.43,
       "eps": 1.66,
-      "forwardEps": 1.51529
+      "forwardEps": 1.52,
+      "fcfYieldPct": 2.18,
+      "evEbitda": 13.82,
+      "totalDebtB": 33.4,
+      "totalCashB": 0.92
     },
     {
       "ticker": "KO",
@@ -4880,7 +5960,11 @@
       "pbr": 10.75,
       "momentum12mPct": 36.63,
       "eps": 3.41,
-      "forwardEps": 3.53364
+      "forwardEps": 3.53,
+      "fcfYieldPct": 1.08,
+      "evEbitda": 24.64,
+      "totalDebtB": 42.48,
+      "totalCashB": 16.6
     },
     {
       "ticker": "KR",
@@ -4898,7 +5982,11 @@
       "pbr": 7.28,
       "momentum12mPct": 12.7,
       "eps": 5.03,
-      "forwardEps": 5.50225
+      "forwardEps": 5.5,
+      "fcfYieldPct": 5.87,
+      "evEbitda": 7.92,
+      "totalDebtB": 24.85,
+      "totalCashB": 1.31
     },
     {
       "ticker": "L",
@@ -4916,7 +6004,11 @@
       "pbr": 1.14,
       "momentum12mPct": -3.02,
       "eps": 7.27,
-      "forwardEps": 2.9
+      "forwardEps": 2.9,
+      "fcfYieldPct": 9.58,
+      "evEbitda": 8.16,
+      "totalDebtB": 8.94,
+      "totalCashB": 6.5
     },
     {
       "ticker": "LDOS",
@@ -4934,7 +6026,11 @@
       "pbr": 3.28,
       "momentum12mPct": -23.77,
       "eps": 11.19,
-      "forwardEps": 11.82032
+      "forwardEps": 11.82,
+      "fcfYieldPct": 6.12,
+      "evEbitda": 9.52,
+      "totalDebtB": 6.56,
+      "totalCashB": 0.63
     },
     {
       "ticker": "LEN",
@@ -4952,7 +6048,11 @@
       "pbr": 0.71,
       "momentum12mPct": -39.39,
       "eps": 5.24,
-      "forwardEps": 5.06314
+      "forwardEps": 5.06,
+      "fcfYieldPct": null,
+      "evEbitda": 14.58,
+      "totalDebtB": 6.26,
+      "totalCashB": 1.29
     },
     {
       "ticker": "LH",
@@ -4970,7 +6070,11 @@
       "pbr": 3.49,
       "momentum12mPct": 52.34,
       "eps": 12.2,
-      "forwardEps": 19.59857
+      "forwardEps": 19.6,
+      "fcfYieldPct": 3.42,
+      "evEbitda": 15.99,
+      "totalDebtB": 6.85,
+      "totalCashB": 0.26
     },
     {
       "ticker": "LHX",
@@ -4988,7 +6092,11 @@
       "pbr": 2.43,
       "momentum12mPct": -6.58,
       "eps": 10.99,
-      "forwardEps": 13.65004
+      "forwardEps": 13.65,
+      "fcfYieldPct": 6.98,
+      "evEbitda": 13.94,
+      "totalDebtB": 11.0,
+      "totalCashB": 3.02
     },
     {
       "ticker": "LII",
@@ -5006,7 +6114,11 @@
       "pbr": 8.98,
       "momentum12mPct": -29.59,
       "eps": 22.11,
-      "forwardEps": 23.15773
+      "forwardEps": 23.16,
+      "fcfYieldPct": 3.1,
+      "evEbitda": 11.79,
+      "totalDebtB": 2.08,
+      "totalCashB": 0.05
     },
     {
       "ticker": "LIN",
@@ -5024,7 +6136,11 @@
       "pbr": 5.75,
       "momentum12mPct": 18.77,
       "eps": 15.12,
-      "forwardEps": 19.55705
+      "forwardEps": 19.56,
+      "fcfYieldPct": 1.85,
+      "evEbitda": 18.18,
+      "totalDebtB": 26.7,
+      "totalCashB": 3.95
     },
     {
       "ticker": "LITE",
@@ -5042,7 +6158,11 @@
       "pbr": 13.7,
       "momentum12mPct": 86.09,
       "eps": -90.42,
-      "forwardEps": 40.09589
+      "forwardEps": 40.1,
+      "fcfYieldPct": 0.23,
+      "evEbitda": 54.02,
+      "totalDebtB": 1.43,
+      "totalCashB": 1.98
     },
     {
       "ticker": "LLY",
@@ -5060,7 +6180,11 @@
       "pbr": 29.1,
       "momentum12mPct": 23.47,
       "eps": 30.58,
-      "forwardEps": 51.1055
+      "forwardEps": 51.11,
+      "fcfYieldPct": 0.8,
+      "evEbitda": 26.16,
+      "totalDebtB": 49.5,
+      "totalCashB": 4.89
     },
     {
       "ticker": "LMT",
@@ -5078,7 +6202,11 @@
       "pbr": 13.74,
       "momentum12mPct": 29.85,
       "eps": 29.05,
-      "forwardEps": 33.33392
+      "forwardEps": 33.33,
+      "fcfYieldPct": 4.07,
+      "evEbitda": 15.56,
+      "totalDebtB": 20.5,
+      "totalCashB": 5.96
     },
     {
       "ticker": "LNT",
@@ -5096,7 +6224,11 @@
       "pbr": 2.3,
       "momentum12mPct": 10.62,
       "eps": 3.59,
-      "forwardEps": 3.68582
+      "forwardEps": 3.69,
+      "fcfYieldPct": -8.5,
+      "evEbitda": 16.23,
+      "totalDebtB": 12.56,
+      "totalCashB": 0.03
     },
     {
       "ticker": "LOW",
@@ -5114,7 +6246,11 @@
       "pbr": -19.1,
       "momentum12mPct": -7.25,
       "eps": 12.06,
-      "forwardEps": 12.61586
+      "forwardEps": 12.62,
+      "fcfYieldPct": 5.03,
+      "evEbitda": 12.65,
+      "totalDebtB": 42.02,
+      "totalCashB": 3.74
     },
     {
       "ticker": "LRCX",
@@ -5132,7 +6268,11 @@
       "pbr": 17.71,
       "momentum12mPct": 14.98,
       "eps": 6.71,
-      "forwardEps": 12.2511
+      "forwardEps": 12.25,
+      "fcfYieldPct": 1.85,
+      "evEbitda": 23.98,
+      "totalDebtB": 3.74,
+      "totalCashB": 7.44
     },
     {
       "ticker": "LULU",
@@ -5150,7 +6290,11 @@
       "pbr": 2.1,
       "momentum12mPct": -56.72,
       "eps": 11.1,
-      "forwardEps": 7.50775
+      "forwardEps": 7.51,
+      "fcfYieldPct": 10.93,
+      "evEbitda": 5.03,
+      "totalDebtB": 2.18,
+      "totalCashB": 1.16
     },
     {
       "ticker": "LUV",
@@ -5168,7 +6312,11 @@
       "pbr": 2.82,
       "momentum12mPct": 4.51,
       "eps": 2.05,
-      "forwardEps": 4.26912
+      "forwardEps": 4.27,
+      "fcfYieldPct": -2.97,
+      "evEbitda": 8.9,
+      "totalDebtB": 6.87,
+      "totalCashB": 3.62
     },
     {
       "ticker": "LVS",
@@ -5186,7 +6334,11 @@
       "pbr": -64.26,
       "momentum12mPct": -45.94,
       "eps": 2.44,
-      "forwardEps": 3.06599
+      "forwardEps": 3.07,
+      "fcfYieldPct": 9.95,
+      "evEbitda": 7.86,
+      "totalDebtB": 15.46,
+      "totalCashB": 2.86
     },
     {
       "ticker": "LYB",
@@ -5204,7 +6356,11 @@
       "pbr": 1.35,
       "momentum12mPct": 14.04,
       "eps": 4.13,
-      "forwardEps": 6.29457
+      "forwardEps": 6.29,
+      "fcfYieldPct": 11.71,
+      "evEbitda": 6.09,
+      "totalDebtB": 13.71,
+      "totalCashB": 3.25
     },
     {
       "ticker": "LYV",
@@ -5222,7 +6378,11 @@
       "pbr": 96.44,
       "momentum12mPct": 35.06,
       "eps": -0.11,
-      "forwardEps": 1.89558
+      "forwardEps": 1.9,
+      "fcfYieldPct": 2.85,
+      "evEbitda": 23.35,
+      "totalDebtB": 11.91,
+      "totalCashB": 8.26
     },
     {
       "ticker": "MA",
@@ -5240,7 +6400,11 @@
       "pbr": 84.57,
       "momentum12mPct": 15.17,
       "eps": 19.11,
-      "forwardEps": 23.18772
+      "forwardEps": 23.19,
+      "fcfYieldPct": 2.92,
+      "evEbitda": 25.36,
+      "totalDebtB": 23.94,
+      "totalCashB": 10.46
     },
     {
       "ticker": "MAA",
@@ -5258,7 +6422,11 @@
       "pbr": 2.57,
       "momentum12mPct": -8.52,
       "eps": 3.28,
-      "forwardEps": 3.27957
+      "forwardEps": 3.28,
+      "fcfYieldPct": 6.67,
+      "evEbitda": 15.81,
+      "totalDebtB": 5.86,
+      "totalCashB": 0.03
     },
     {
       "ticker": "MAR",
@@ -5276,7 +6444,11 @@
       "pbr": -20.48,
       "momentum12mPct": 30.92,
       "eps": 10.03,
-      "forwardEps": 13.53759
+      "forwardEps": 13.54,
+      "fcfYieldPct": 2.55,
+      "evEbitda": 24.49,
+      "totalDebtB": 17.68,
+      "totalCashB": 0.45
     },
     {
       "ticker": "MAS",
@@ -5294,7 +6466,11 @@
       "pbr": -33.33,
       "momentum12mPct": 22.92,
       "eps": 4.61,
-      "forwardEps": 4.71066
+      "forwardEps": 4.71,
+      "fcfYieldPct": 5.46,
+      "evEbitda": 12.46,
+      "totalDebtB": 3.48,
+      "totalCashB": 0.61
     },
     {
       "ticker": "MCD",
@@ -5312,7 +6488,11 @@
       "pbr": -581.48,
       "momentum12mPct": -8.13,
       "eps": 12.77,
-      "forwardEps": 13.62734
+      "forwardEps": 13.63,
+      "fcfYieldPct": 2.84,
+      "evEbitda": 16.77,
+      "totalDebtB": 54.54,
+      "totalCashB": 1.19
     },
     {
       "ticker": "MCHP",
@@ -5330,7 +6510,11 @@
       "pbr": 5.29,
       "momentum12mPct": 1.91,
       "eps": 1.38,
-      "forwardEps": 4.4574
+      "forwardEps": 4.46,
+      "fcfYieldPct": 4.38,
+      "evEbitda": 21.54,
+      "totalDebtB": 5.55,
+      "totalCashB": 0.46
     },
     {
       "ticker": "MCK",
@@ -5348,7 +6532,11 @@
       "pbr": -30.8,
       "momentum12mPct": 29.6,
       "eps": 38.38,
-      "forwardEps": 52.55474
+      "forwardEps": 52.55,
+      "fcfYieldPct": 6.05,
+      "evEbitda": 17.79,
+      "totalDebtB": 11.2,
+      "totalCashB": 6.53
     },
     {
       "ticker": "MCO",
@@ -5366,7 +6554,11 @@
       "pbr": 24.87,
       "momentum12mPct": -5.49,
       "eps": 15.5,
-      "forwardEps": 18.59223
+      "forwardEps": 18.59,
+      "fcfYieldPct": 3.12,
+      "evEbitda": 21.59,
+      "totalDebtB": 7.62,
+      "totalCashB": 1.62
     },
     {
       "ticker": "MDLZ",
@@ -5384,7 +6576,11 @@
       "pbr": 3.01,
       "momentum12mPct": 19.92,
       "eps": 3.19,
-      "forwardEps": 3.3623
+      "forwardEps": 3.36,
+      "fcfYieldPct": 3.48,
+      "evEbitda": 13.97,
+      "totalDebtB": 22.33,
+      "totalCashB": 1.63
     },
     {
       "ticker": "MDT",
@@ -5402,7 +6598,11 @@
       "pbr": 2.42,
       "momentum12mPct": -2.36,
       "eps": 5.16,
-      "forwardEps": 6.30661
+      "forwardEps": 6.31,
+      "fcfYieldPct": 5.75,
+      "evEbitda": 13.05,
+      "totalDebtB": 27.36,
+      "totalCashB": 7.73
     },
     {
       "ticker": "MET",
@@ -5420,7 +6620,11 @@
       "pbr": 2.54,
       "momentum12mPct": 12.48,
       "eps": 7.65,
-      "forwardEps": 11.18487
+      "forwardEps": 11.18,
+      "fcfYieldPct": -6.3,
+      "evEbitda": 10.23,
+      "totalDebtB": 50.83,
+      "totalCashB": 27.67
     },
     {
       "ticker": "META",
@@ -5438,7 +6642,11 @@
       "pbr": 6.69,
       "momentum12mPct": 8.51,
       "eps": 29.31,
-      "forwardEps": 35.55798
+      "forwardEps": 35.56,
+      "fcfYieldPct": 0.93,
+      "evEbitda": 15.95,
+      "totalDebtB": 114.84,
+      "totalCashB": 82.45
     },
     {
       "ticker": "MGM",
@@ -5456,7 +6664,11 @@
       "pbr": 3.37,
       "momentum12mPct": -10.03,
       "eps": 2.56,
-      "forwardEps": 1.40553
+      "forwardEps": 1.41,
+      "fcfYieldPct": 10.47,
+      "evEbitda": 17.14,
+      "totalDebtB": 29.73,
+      "totalCashB": 2.61
     },
     {
       "ticker": "MKC",
@@ -5474,7 +6686,11 @@
       "pbr": 1.81,
       "momentum12mPct": -28.72,
       "eps": 5.53,
-      "forwardEps": 3.21389
+      "forwardEps": 3.21,
+      "fcfYieldPct": 5.85,
+      "evEbitda": 11.94,
+      "totalDebtB": 5.02,
+      "totalCashB": 0.33
     },
     {
       "ticker": "MLM",
@@ -5492,7 +6708,11 @@
       "pbr": 2.2,
       "momentum12mPct": -13.49,
       "eps": 13.4,
-      "forwardEps": 17.8007
+      "forwardEps": 17.8,
+      "fcfYieldPct": 4.31,
+      "evEbitda": 23.26,
+      "totalDebtB": 13.25,
+      "totalCashB": 0.14
     },
     {
       "ticker": "MMM",
@@ -5510,7 +6730,11 @@
       "pbr": 23.22,
       "momentum12mPct": 16.59,
       "eps": 6.84,
-      "forwardEps": 9.90894
+      "forwardEps": 9.91,
+      "fcfYieldPct": 6.65,
+      "evEbitda": 16.16,
+      "totalDebtB": 15.6,
+      "totalCashB": 7.4
     },
     {
       "ticker": "MNST",
@@ -5528,7 +6752,11 @@
       "pbr": 8.81,
       "momentum12mPct": 16.18,
       "eps": 1.1,
-      "forwardEps": 1.29933
+      "forwardEps": 1.3,
+      "fcfYieldPct": 1.67,
+      "evEbitda": 27.9,
+      "totalDebtB": 0.09,
+      "totalCashB": 3.7
     },
     {
       "ticker": "MO",
@@ -5546,7 +6774,11 @@
       "pbr": -57.14,
       "momentum12mPct": 40.44,
       "eps": 4.89,
-      "forwardEps": 5.94705
+      "forwardEps": 5.95,
+      "fcfYieldPct": 5.55,
+      "evEbitda": 11.54,
+      "totalDebtB": 24.06,
+      "totalCashB": 2.7
     },
     {
       "ticker": "MOS",
@@ -5563,8 +6795,12 @@
       "per": null,
       "pbr": 0.6,
       "momentum12mPct": -6.65,
-      "eps": -3.54,
-      "forwardEps": 1.22284
+      "eps": -3.68,
+      "forwardEps": 1.13,
+      "fcfYieldPct": -7.53,
+      "evEbitda": 10.49,
+      "totalDebtB": 6.13,
+      "totalCashB": 0.27
     },
     {
       "ticker": "MPC",
@@ -5582,7 +6818,11 @@
       "pbr": 4.26,
       "momentum12mPct": 116.85,
       "eps": 51.44,
-      "forwardEps": 51.08461
+      "forwardEps": 51.08,
+      "fcfYieldPct": 16.58,
+      "evEbitda": 5.28,
+      "totalDebtB": 34.45,
+      "totalCashB": 13.61
     },
     {
       "ticker": "MPWR",
@@ -5600,7 +6840,11 @@
       "pbr": 20.09,
       "momentum12mPct": 65.19,
       "eps": 18.13,
-      "forwardEps": 46.64835
+      "forwardEps": 46.65,
+      "fcfYieldPct": 0.68,
+      "evEbitda": 63.29,
+      "totalDebtB": 0.02,
+      "totalCashB": 1.09
     },
     {
       "ticker": "MRK",
@@ -5618,7 +6862,11 @@
       "pbr": 7.47,
       "momentum12mPct": 38.21,
       "eps": 1.0,
-      "forwardEps": 8.96497
+      "forwardEps": 8.96,
+      "fcfYieldPct": 4.18,
+      "evEbitda": 12.87,
+      "totalDebtB": 53.9,
+      "totalCashB": 9.65
     },
     {
       "ticker": "MRNA",
@@ -5636,7 +6884,11 @@
       "pbr": 14.23,
       "momentum12mPct": 612.31,
       "eps": -7.04,
-      "forwardEps": -4.18873
+      "forwardEps": -4.19,
+      "fcfYieldPct": -0.6,
+      "evEbitda": -54.11,
+      "totalDebtB": 4.23,
+      "totalCashB": 5.17
     },
     {
       "ticker": "MRSH",
@@ -5650,11 +6902,15 @@
       "ebitEvPct": 5.31,
       "roicProxyPct": 7.35,
       "roePct": 27.24,
-      "per": 24.82,
+      "per": 24.61,
       "pbr": 6.72,
       "momentum12mPct": 14.8,
-      "eps": 8.36,
-      "forwardEps": 11.46921
+      "eps": 8.43,
+      "forwardEps": 11.47,
+      "fcfYieldPct": 4.38,
+      "evEbitda": 15.14,
+      "totalDebtB": 22.33,
+      "totalCashB": 1.84
     },
     {
       "ticker": "MRVL",
@@ -5672,7 +6928,11 @@
       "pbr": 8.07,
       "momentum12mPct": 108.7,
       "eps": 1.6,
-      "forwardEps": 8.65334
+      "forwardEps": 8.65,
+      "fcfYieldPct": 1.0,
+      "evEbitda": 49.22,
+      "totalDebtB": 5.3,
+      "totalCashB": 3.92
     },
     {
       "ticker": "MS",
@@ -5690,7 +6950,11 @@
       "pbr": 2.45,
       "momentum12mPct": -2.8,
       "eps": 12.61,
-      "forwardEps": 13.63812
+      "forwardEps": 13.64,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 579.49,
+      "totalCashB": 767.41
     },
     {
       "ticker": "MSCI",
@@ -5708,7 +6972,11 @@
       "pbr": -15.11,
       "momentum12mPct": 13.49,
       "eps": 19.05,
-      "forwardEps": 22.41338
+      "forwardEps": 22.41,
+      "fcfYieldPct": 2.61,
+      "evEbitda": 25.81,
+      "totalDebtB": 6.89,
+      "totalCashB": 0.26
     },
     {
       "ticker": "MSFT",
@@ -5726,7 +6994,11 @@
       "pbr": 7.14,
       "momentum12mPct": -6.18,
       "eps": 19.16,
-      "forwardEps": 24.22781
+      "forwardEps": 24.23,
+      "fcfYieldPct": 0.09,
+      "evEbitda": 16.66,
+      "totalDebtB": 133.93,
+      "totalCashB": 64.51
     },
     {
       "ticker": "MSI",
@@ -5744,7 +7016,11 @@
       "pbr": 30.11,
       "momentum12mPct": 52.54,
       "eps": 12.55,
-      "forwardEps": 19.5491
+      "forwardEps": 19.55,
+      "fcfYieldPct": 2.06,
+      "evEbitda": 27.91,
+      "totalDebtB": 10.66,
+      "totalCashB": 0.77
     },
     {
       "ticker": "MTB",
@@ -5762,7 +7038,11 @@
       "pbr": 1.08,
       "momentum12mPct": -5.57,
       "eps": 19.23,
-      "forwardEps": 21.09331
+      "forwardEps": 21.09,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 20.96,
+      "totalCashB": 16.59
     },
     {
       "ticker": "MTD",
@@ -5780,7 +7060,11 @@
       "pbr": 426.88,
       "momentum12mPct": 18.83,
       "eps": 46.51,
-      "forwardEps": 53.2235
+      "forwardEps": 53.22,
+      "fcfYieldPct": 2.05,
+      "evEbitda": 28.09,
+      "totalDebtB": 2.02,
+      "totalCashB": 0.05
     },
     {
       "ticker": "MU",
@@ -5789,16 +7073,20 @@
       "sector": "Technology",
       "price": 806.37,
       "marketCapB": 911.73,
-      "evB": 847.76,
+      "evB": 841.56,
       "ebitB": 155.85,
-      "ebitEvPct": 18.38,
+      "ebitEvPct": 18.52,
       "roicProxyPct": 51.94,
       "roePct": 104.48,
       "per": 7.76,
-      "pbr": 4.96,
+      "pbr": 4.97,
       "momentum12mPct": 203.58,
       "eps": 103.97,
-      "forwardEps": 206.0443
+      "forwardEps": 206.04,
+      "fcfYieldPct": 5.19,
+      "evEbitda": 5.4,
+      "totalDebtB": 4.74,
+      "totalCashB": 74.91
     },
     {
       "ticker": "NCLH",
@@ -5816,7 +7104,11 @@
       "pbr": 2.85,
       "momentum12mPct": -15.32,
       "eps": 1.81,
-      "forwardEps": 1.41484
+      "forwardEps": 1.41,
+      "fcfYieldPct": -11.68,
+      "evEbitda": 9.86,
+      "totalDebtB": 16.03,
+      "totalCashB": 0.26
     },
     {
       "ticker": "NDAQ",
@@ -5834,7 +7126,11 @@
       "pbr": 5.22,
       "momentum12mPct": 19.25,
       "eps": 3.72,
-      "forwardEps": 4.73129
+      "forwardEps": 4.73,
+      "fcfYieldPct": 3.24,
+      "evEbitda": 20.42,
+      "totalDebtB": 9.29,
+      "totalCashB": 0.38
     },
     {
       "ticker": "NDSN",
@@ -5848,11 +7144,15 @@
       "ebitEvPct": 4.95,
       "roicProxyPct": 8.64,
       "roePct": 18.38,
-      "per": 31.15,
+      "per": 30.56,
       "pbr": 5.44,
       "momentum12mPct": 36.62,
-      "eps": 10.42,
-      "forwardEps": 14.39429
+      "eps": 10.62,
+      "forwardEps": 14.44,
+      "fcfYieldPct": 3.41,
+      "evEbitda": 20.2,
+      "totalDebtB": 1.89,
+      "totalCashB": 0.12
     },
     {
       "ticker": "NEE",
@@ -5870,7 +7170,11 @@
       "pbr": 2.8,
       "momentum12mPct": 6.43,
       "eps": 5.55,
-      "forwardEps": 4.36962
+      "forwardEps": 4.37,
+      "fcfYieldPct": -12.3,
+      "evEbitda": 21.91,
+      "totalDebtB": 113.93,
+      "totalCashB": 5.58
     },
     {
       "ticker": "NEM",
@@ -5888,7 +7192,11 @@
       "pbr": 3.1,
       "momentum12mPct": 5.72,
       "eps": 8.62,
-      "forwardEps": 9.93783
+      "forwardEps": 9.94,
+      "fcfYieldPct": 8.3,
+      "evEbitda": 6.09,
+      "totalDebtB": 5.58,
+      "totalCashB": 8.83
     },
     {
       "ticker": "NFLX",
@@ -5906,7 +7214,11 @@
       "pbr": 8.63,
       "momentum12mPct": -34.81,
       "eps": 3.52,
-      "forwardEps": 3.75747
+      "forwardEps": 3.76,
+      "fcfYieldPct": 10.08,
+      "evEbitda": 16.42,
+      "totalDebtB": 17.53,
+      "totalCashB": 8.22
     },
     {
       "ticker": "NI",
@@ -5924,7 +7236,11 @@
       "pbr": 2.14,
       "momentum12mPct": 6.94,
       "eps": 1.95,
-      "forwardEps": 2.25876
+      "forwardEps": 2.26,
+      "fcfYieldPct": -10.87,
+      "evEbitda": 13.23,
+      "totalDebtB": 18.3,
+      "totalCashB": 0.06
     },
     {
       "ticker": "NKE",
@@ -5942,7 +7258,11 @@
       "pbr": 3.09,
       "momentum12mPct": -43.86,
       "eps": 2.08,
-      "forwardEps": 1.37011
+      "forwardEps": 1.37,
+      "fcfYieldPct": null,
+      "evEbitda": 10.59,
+      "totalDebtB": 9.89,
+      "totalCashB": 7.09
     },
     {
       "ticker": "NOC",
@@ -5960,7 +7280,11 @@
       "pbr": 4.26,
       "momentum12mPct": 0.27,
       "eps": 31.68,
-      "forwardEps": 29.94077
+      "forwardEps": 29.94,
+      "fcfYieldPct": 3.95,
+      "evEbitda": 12.76,
+      "totalDebtB": 17.4,
+      "totalCashB": 3.74
     },
     {
       "ticker": "NOW",
@@ -5978,7 +7302,11 @@
       "pbr": 6.3,
       "momentum12mPct": null,
       "eps": 1.39,
-      "forwardEps": 4.7863
+      "forwardEps": 4.79,
+      "fcfYieldPct": 6.97,
+      "evEbitda": 26.68,
+      "totalDebtB": 8.42,
+      "totalCashB": 4.61
     },
     {
       "ticker": "NRG",
@@ -5996,7 +7324,11 @@
       "pbr": 4.87,
       "momentum12mPct": -30.39,
       "eps": 5.72,
-      "forwardEps": 9.57988
+      "forwardEps": 9.58,
+      "fcfYieldPct": 6.15,
+      "evEbitda": 11.23,
+      "totalDebtB": 23.13,
+      "totalCashB": 0.15
     },
     {
       "ticker": "NSC",
@@ -6014,7 +7346,11 @@
       "pbr": 4.26,
       "momentum12mPct": 10.78,
       "eps": 11.93,
-      "forwardEps": 14.56162
+      "forwardEps": 14.56,
+      "fcfYieldPct": 2.27,
+      "evEbitda": 14.99,
+      "totalDebtB": 17.15,
+      "totalCashB": 1.6
     },
     {
       "ticker": "NTAP",
@@ -6032,7 +7368,11 @@
       "pbr": 23.47,
       "momentum12mPct": 79.73,
       "eps": 8.14,
-      "forwardEps": 12.62279
+      "forwardEps": 12.62,
+      "fcfYieldPct": 3.36,
+      "evEbitda": 16.9,
+      "totalDebtB": 2.53,
+      "totalCashB": 3.4
     },
     {
       "ticker": "NTRS",
@@ -6050,7 +7390,11 @@
       "pbr": 2.25,
       "momentum12mPct": 13.59,
       "eps": 12.75,
-      "forwardEps": 13.05141
+      "forwardEps": 13.05,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 16.59,
+      "totalCashB": 8.65
     },
     {
       "ticker": "NUE",
@@ -6068,7 +7412,11 @@
       "pbr": 2.63,
       "momentum12mPct": 69.51,
       "eps": 15.68,
-      "forwardEps": 24.19138
+      "forwardEps": 24.19,
+      "fcfYieldPct": 2.58,
+      "evEbitda": 9.66,
+      "totalDebtB": 7.09,
+      "totalCashB": 3.64
     },
     {
       "ticker": "NVDA",
@@ -6086,7 +7434,11 @@
       "pbr": 12.74,
       "momentum12mPct": -21.67,
       "eps": 9.54,
-      "forwardEps": 16.62243
+      "forwardEps": 16.62,
+      "fcfYieldPct": 2.28,
+      "evEbitda": 13.78,
+      "totalDebtB": 38.71,
+      "totalCashB": 76.73
     },
     {
       "ticker": "NVR",
@@ -6100,11 +7452,15 @@
       "ebitEvPct": 10.9,
       "roicProxyPct": 15.09,
       "roePct": 28.3,
-      "per": 13.43,
+      "per": 13.86,
       "pbr": 3.74,
       "momentum12mPct": -34.36,
-      "eps": 361.76,
-      "forwardEps": 346.36853
+      "eps": 350.34,
+      "forwardEps": 346.37,
+      "fcfYieldPct": 5.5,
+      "evEbitda": 9.01,
+      "totalDebtB": 1.11,
+      "totalCashB": 1.09
     },
     {
       "ticker": "NWS",
@@ -6122,7 +7478,11 @@
       "pbr": 1.85,
       "momentum12mPct": -1.36,
       "eps": 1.12,
-      "forwardEps": 1.51039
+      "forwardEps": 1.51,
+      "fcfYieldPct": 4.82,
+      "evEbitda": 12.54,
+      "totalDebtB": 2.93,
+      "totalCashB": 1.78
     },
     {
       "ticker": "NWSA",
@@ -6140,7 +7500,11 @@
       "pbr": 1.64,
       "momentum12mPct": -0.29,
       "eps": 1.12,
-      "forwardEps": 1.51039
+      "forwardEps": 1.51,
+      "fcfYieldPct": 5.46,
+      "evEbitda": 11.25,
+      "totalDebtB": 2.93,
+      "totalCashB": 1.78
     },
     {
       "ticker": "NXPI",
@@ -6158,7 +7522,11 @@
       "pbr": 5.7,
       "momentum12mPct": 22.99,
       "eps": 12.77,
-      "forwardEps": 18.34831
+      "forwardEps": 18.35,
+      "fcfYieldPct": 5.93,
+      "evEbitda": 14.18,
+      "totalDebtB": 10.98,
+      "totalCashB": 3.94
     },
     {
       "ticker": "O",
@@ -6176,7 +7544,11 @@
       "pbr": 1.4,
       "momentum12mPct": 8.89,
       "eps": 1.46,
-      "forwardEps": 1.55302
+      "forwardEps": 1.55,
+      "fcfYieldPct": 2.94,
+      "evEbitda": 16.41,
+      "totalDebtB": 32.11,
+      "totalCashB": 0.4
     },
     {
       "ticker": "ODFL",
@@ -6194,7 +7566,11 @@
       "pbr": 7.47,
       "momentum12mPct": 7.96,
       "eps": 5.61,
-      "forwardEps": 6.77709
+      "forwardEps": 6.78,
+      "fcfYieldPct": 2.86,
+      "evEbitda": 18.26,
+      "totalDebtB": 0.02,
+      "totalCashB": 0.47
     },
     {
       "ticker": "OKE",
@@ -6212,7 +7588,11 @@
       "pbr": 2.43,
       "momentum12mPct": 31.43,
       "eps": 6.43,
-      "forwardEps": 6.12094
+      "forwardEps": 6.12,
+      "fcfYieldPct": 1.37,
+      "evEbitda": 12.22,
+      "totalDebtB": 28.52,
+      "totalCashB": 0.19
     },
     {
       "ticker": "OKTA",
@@ -6230,7 +7610,11 @@
       "pbr": 5.55,
       "momentum12mPct": 148.18,
       "eps": 1.84,
-      "forwardEps": 4.45452
+      "forwardEps": 4.45,
+      "fcfYieldPct": 2.64,
+      "evEbitda": 94.31,
+      "totalDebtB": 0.05,
+      "totalCashB": 2.25
     },
     {
       "ticker": "OMC",
@@ -6248,7 +7632,11 @@
       "pbr": 2.37,
       "momentum12mPct": 11.96,
       "eps": 1.0,
-      "forwardEps": 10.95385
+      "forwardEps": 10.95,
+      "fcfYieldPct": 19.51,
+      "evEbitda": 7.63,
+      "totalDebtB": 11.36,
+      "totalCashB": 3.8
     },
     {
       "ticker": "ON",
@@ -6266,7 +7654,11 @@
       "pbr": 3.7,
       "momentum12mPct": 30.05,
       "eps": 1.69,
-      "forwardEps": 4.73472
+      "forwardEps": 4.73,
+      "fcfYieldPct": 5.78,
+      "evEbitda": 14.58,
+      "totalDebtB": 4.71,
+      "totalCashB": 4.37
     },
     {
       "ticker": "ORCL",
@@ -6284,7 +7676,11 @@
       "pbr": 4.96,
       "momentum12mPct": -36.41,
       "eps": 5.88,
-      "forwardEps": 10.85351
+      "forwardEps": 10.85,
+      "fcfYieldPct": -14.24,
+      "evEbitda": 13.54,
+      "totalDebtB": 187.85,
+      "totalCashB": 34.74
     },
     {
       "ticker": "ORLY",
@@ -6298,11 +7694,15 @@
       "ebitEvPct": 4.76,
       "roicProxyPct": 13.71,
       "roePct": null,
-      "per": 26.45,
+      "per": 26.7,
       "pbr": -33.15,
       "momentum12mPct": -5.24,
-      "eps": 3.26,
-      "forwardEps": 3.66653
+      "eps": 3.23,
+      "forwardEps": 3.67,
+      "fcfYieldPct": 2.29,
+      "evEbitda": 18.59,
+      "totalDebtB": 10.3,
+      "totalCashB": 0.19
     },
     {
       "ticker": "OTIS",
@@ -6320,7 +7720,11 @@
       "pbr": -4.82,
       "momentum12mPct": -19.31,
       "eps": 4.02,
-      "forwardEps": 4.44312
+      "forwardEps": 4.44,
+      "fcfYieldPct": 5.3,
+      "evEbitda": 13.64,
+      "totalDebtB": 8.69,
+      "totalCashB": 0.87
     },
     {
       "ticker": "OXY",
@@ -6338,7 +7742,11 @@
       "pbr": 1.44,
       "momentum12mPct": 28.99,
       "eps": 4.49,
-      "forwardEps": 5.16764
+      "forwardEps": 5.17,
+      "fcfYieldPct": 9.79,
+      "evEbitda": 4.61,
+      "totalDebtB": 12.62,
+      "totalCashB": 3.88
     },
     {
       "ticker": "P",
@@ -6356,7 +7764,11 @@
       "pbr": 26.42,
       "momentum12mPct": 93.35,
       "eps": 0.86,
-      "forwardEps": 4.29029
+      "forwardEps": 4.29,
+      "fcfYieldPct": 0.01,
+      "evEbitda": 89.53,
+      "totalDebtB": 0.25,
+      "totalCashB": 1.14
     },
     {
       "ticker": "PANW",
@@ -6374,7 +7786,11 @@
       "pbr": 13.93,
       "momentum12mPct": 160.84,
       "eps": 0.6,
-      "forwardEps": 4.92822
+      "forwardEps": 4.93,
+      "fcfYieldPct": 1.12,
+      "evEbitda": 246.06,
+      "totalDebtB": 2.71,
+      "totalCashB": 3.06
     },
     {
       "ticker": "PAYX",
@@ -6392,7 +7808,11 @@
       "pbr": 10.55,
       "momentum12mPct": 2.16,
       "eps": 5.13,
-      "forwardEps": 6.38261
+      "forwardEps": 6.38,
+      "fcfYieldPct": 4.83,
+      "evEbitda": 13.9,
+      "totalDebtB": 4.62,
+      "totalCashB": 0.93
     },
     {
       "ticker": "PCAR",
@@ -6410,7 +7830,11 @@
       "pbr": 2.61,
       "momentum12mPct": -4.38,
       "eps": 5.26,
-      "forwardEps": 6.88072
+      "forwardEps": 6.88,
+      "fcfYieldPct": 3.18,
+      "evEbitda": 16.66,
+      "totalDebtB": 15.1,
+      "totalCashB": 9.24
     },
     {
       "ticker": "PCG",
@@ -6428,7 +7852,11 @@
       "pbr": 0.98,
       "momentum12mPct": -5.2,
       "eps": 1.35,
-      "forwardEps": 1.80208
+      "forwardEps": 1.8,
+      "fcfYieldPct": -20.02,
+      "evEbitda": 9.25,
+      "totalDebtB": 65.48,
+      "totalCashB": 0.9
     },
     {
       "ticker": "PEG",
@@ -6446,7 +7874,11 @@
       "pbr": 2.11,
       "momentum12mPct": -4.94,
       "eps": 3.48,
-      "forwardEps": 4.62535
+      "forwardEps": 4.63,
+      "fcfYieldPct": -0.89,
+      "evEbitda": 14.47,
+      "totalDebtB": 25.76,
+      "totalCashB": 0.84
     },
     {
       "ticker": "PEP",
@@ -6464,7 +7896,11 @@
       "pbr": 8.53,
       "momentum12mPct": -2.03,
       "eps": 8.12,
-      "forwardEps": 8.55469
+      "forwardEps": 8.55,
+      "fcfYieldPct": 4.76,
+      "evEbitda": 12.04,
+      "totalDebtB": 51.88,
+      "totalCashB": 11.16
     },
     {
       "ticker": "PFE",
@@ -6482,7 +7918,11 @@
       "pbr": 1.65,
       "momentum12mPct": 9.24,
       "eps": 0.69,
-      "forwardEps": 2.9443
+      "forwardEps": 2.94,
+      "fcfYieldPct": 8.85,
+      "evEbitda": 7.88,
+      "totalDebtB": 63.41,
+      "totalCashB": 14.28
     },
     {
       "ticker": "PFG",
@@ -6500,7 +7940,11 @@
       "pbr": 1.72,
       "momentum12mPct": 11.19,
       "eps": 8.98,
-      "forwardEps": 10.01414
+      "forwardEps": 10.01,
+      "fcfYieldPct": 8.54,
+      "evEbitda": 7.29,
+      "totalDebtB": 4.85,
+      "totalCashB": 5.62
     },
     {
       "ticker": "PG",
@@ -6518,7 +7962,11 @@
       "pbr": 7.43,
       "momentum12mPct": 24.14,
       "eps": 6.73,
-      "forwardEps": 7.43927
+      "forwardEps": 7.44,
+      "fcfYieldPct": 3.13,
+      "evEbitda": 17.08,
+      "totalDebtB": 38.93,
+      "totalCashB": 15.37
     },
     {
       "ticker": "PGR",
@@ -6536,7 +7984,11 @@
       "pbr": 3.8,
       "momentum12mPct": 7.36,
       "eps": 19.87,
-      "forwardEps": 15.93615
+      "forwardEps": 15.94,
+      "fcfYieldPct": 9.97,
+      "evEbitda": 8.94,
+      "totalDebtB": 8.39,
+      "totalCashB": 2.27
     },
     {
       "ticker": "PH",
@@ -6554,7 +8006,11 @@
       "pbr": 7.42,
       "momentum12mPct": 8.3,
       "eps": 29.45,
-      "forwardEps": 41.34941
+      "forwardEps": 41.35,
+      "fcfYieldPct": 2.39,
+      "evEbitda": 22.7,
+      "totalDebtB": 17.48,
+      "totalCashB": 0.71
     },
     {
       "ticker": "PHM",
@@ -6572,7 +8028,11 @@
       "pbr": 1.61,
       "momentum12mPct": -4.0,
       "eps": 9.36,
-      "forwardEps": 9.40916
+      "forwardEps": 9.41,
+      "fcfYieldPct": 4.02,
+      "evEbitda": 8.44,
+      "totalDebtB": 2.41,
+      "totalCashB": 1.37
     },
     {
       "ticker": "PKG",
@@ -6590,7 +8050,11 @@
       "pbr": 4.21,
       "momentum12mPct": 14.87,
       "eps": 8.03,
-      "forwardEps": 14.22391
+      "forwardEps": 14.22,
+      "fcfYieldPct": 3.0,
+      "evEbitda": 11.53,
+      "totalDebtB": 4.41,
+      "totalCashB": 0.68
     },
     {
       "ticker": "PLD",
@@ -6608,7 +8072,11 @@
       "pbr": 2.19,
       "momentum12mPct": 4.53,
       "eps": 4.53,
-      "forwardEps": 3.6
+      "forwardEps": 3.6,
+      "fcfYieldPct": 4.53,
+      "evEbitda": 23.48,
+      "totalDebtB": 37.49,
+      "totalCashB": 2.29
     },
     {
       "ticker": "PLTR",
@@ -6626,7 +8094,11 @@
       "pbr": 43.82,
       "momentum12mPct": 5.63,
       "eps": 1.49,
-      "forwardEps": 2.5449
+      "forwardEps": 2.54,
+      "fcfYieldPct": 0.54,
+      "evEbitda": 143.64,
+      "totalDebtB": 0.23,
+      "totalCashB": 10.56
     },
     {
       "ticker": "PM",
@@ -6644,7 +8116,11 @@
       "pbr": -35.53,
       "momentum12mPct": 19.45,
       "eps": 6.93,
-      "forwardEps": 9.00447
+      "forwardEps": 9.0,
+      "fcfYieldPct": 4.09,
+      "evEbitda": 16.16,
+      "totalDebtB": 47.73,
+      "totalCashB": 6.69
     },
     {
       "ticker": "PNC",
@@ -6662,7 +8138,11 @@
       "pbr": 1.4,
       "momentum12mPct": -2.17,
       "eps": 18.78,
-      "forwardEps": 21.35255
+      "forwardEps": 21.35,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 82.0,
+      "totalCashB": 13.08
     },
     {
       "ticker": "PNR",
@@ -6680,7 +8160,11 @@
       "pbr": 2.68,
       "momentum12mPct": -36.79,
       "eps": 3.63,
-      "forwardEps": 5.30159
+      "forwardEps": 5.3,
+      "fcfYieldPct": 5.03,
+      "evEbitda": 12.25,
+      "totalDebtB": 1.64,
+      "totalCashB": 0.07
     },
     {
       "ticker": "PNW",
@@ -6698,7 +8182,11 @@
       "pbr": 1.6,
       "momentum12mPct": 17.12,
       "eps": 5.32,
-      "forwardEps": 5.59808
+      "forwardEps": 5.6,
+      "fcfYieldPct": -8.35,
+      "evEbitda": 13.1,
+      "totalDebtB": 16.97,
+      "totalCashB": 0.01
     },
     {
       "ticker": "PODD",
@@ -6716,7 +8204,11 @@
       "pbr": 6.05,
       "momentum12mPct": -52.43,
       "eps": 6.12,
-      "forwardEps": 7.92098
+      "forwardEps": 7.92,
+      "fcfYieldPct": 1.19,
+      "evEbitda": 14.44,
+      "totalDebtB": 1.04,
+      "totalCashB": 0.58
     },
     {
       "ticker": "PPG",
@@ -6734,7 +8226,11 @@
       "pbr": 3.02,
       "momentum12mPct": 15.68,
       "eps": 7.18,
-      "forwardEps": 8.66895
+      "forwardEps": 8.67,
+      "fcfYieldPct": 4.29,
+      "evEbitda": 11.45,
+      "totalDebtB": 7.47,
+      "totalCashB": 1.64
     },
     {
       "ticker": "PPL",
@@ -6752,7 +8248,11 @@
       "pbr": 1.62,
       "momentum12mPct": -1.15,
       "eps": 1.74,
-      "forwardEps": 2.11885
+      "forwardEps": 2.12,
+      "fcfYieldPct": -7.61,
+      "evEbitda": 11.69,
+      "totalDebtB": 20.94,
+      "totalCashB": 0.39
     },
     {
       "ticker": "PRU",
@@ -6770,7 +8270,11 @@
       "pbr": 1.25,
       "momentum12mPct": -1.56,
       "eps": 10.98,
-      "forwardEps": 13.82573
+      "forwardEps": 13.83,
+      "fcfYieldPct": 19.33,
+      "evEbitda": 10.59,
+      "totalDebtB": 57.1,
+      "totalCashB": 41.06
     },
     {
       "ticker": "PSA",
@@ -6788,7 +8292,11 @@
       "pbr": 6.19,
       "momentum12mPct": 30.0,
       "eps": 9.53,
-      "forwardEps": 8.81884
+      "forwardEps": 8.82,
+      "fcfYieldPct": 4.9,
+      "evEbitda": 22.02,
+      "totalDebtB": 12.19,
+      "totalCashB": 0.56
     },
     {
       "ticker": "PSX",
@@ -6806,7 +8314,11 @@
       "pbr": 2.8,
       "momentum12mPct": 96.23,
       "eps": 31.83,
-      "forwardEps": 28.36322
+      "forwardEps": 28.36,
+      "fcfYieldPct": 9.9,
+      "evEbitda": 7.15,
+      "totalDebtB": 18.53,
+      "totalCashB": 5.85
     },
     {
       "ticker": "PTC",
@@ -6824,7 +8336,11 @@
       "pbr": 6.24,
       "momentum12mPct": 9.95,
       "eps": 8.89,
-      "forwardEps": 10.00308
+      "forwardEps": 10.0,
+      "fcfYieldPct": 4.03,
+      "evEbitda": 21.97,
+      "totalDebtB": 1.8,
+      "totalCashB": 0.23
     },
     {
       "ticker": "PWR",
@@ -6842,7 +8358,11 @@
       "pbr": 9.41,
       "momentum12mPct": 54.34,
       "eps": 11.05,
-      "forwardEps": 21.72309
+      "forwardEps": 21.72,
+      "fcfYieldPct": 3.17,
+      "evEbitda": 27.94,
+      "totalDebtB": 7.51,
+      "totalCashB": 2.32
     },
     {
       "ticker": "PYPL",
@@ -6860,7 +8380,11 @@
       "pbr": 2.38,
       "momentum12mPct": -6.38,
       "eps": 5.24,
-      "forwardEps": 5.90358
+      "forwardEps": 5.9,
+      "fcfYieldPct": 9.76,
+      "evEbitda": 7.66,
+      "totalDebtB": 14.25,
+      "totalCashB": 10.28
     },
     {
       "ticker": "Q",
@@ -6878,7 +8402,11 @@
       "pbr": 3.19,
       "momentum12mPct": 45.52,
       "eps": 2.66,
-      "forwardEps": 6.05909
+      "forwardEps": 6.06,
+      "fcfYieldPct": 2.88,
+      "evEbitda": 16.94,
+      "totalDebtB": 4.53,
+      "totalCashB": 1.12
     },
     {
       "ticker": "QCOM",
@@ -6896,7 +8424,11 @@
       "pbr": 5.95,
       "momentum12mPct": -1.6,
       "eps": 12.7,
-      "forwardEps": 12.14303
+      "forwardEps": 12.14,
+      "fcfYieldPct": 5.04,
+      "evEbitda": 17.8,
+      "totalDebtB": 15.99,
+      "totalCashB": 7.68
     },
     {
       "ticker": "RCL",
@@ -6914,7 +8446,11 @@
       "pbr": 7.43,
       "momentum12mPct": 12.99,
       "eps": 16.9,
-      "forwardEps": 20.51318
+      "forwardEps": 20.51,
+      "fcfYieldPct": -0.06,
+      "evEbitda": 15.3,
+      "totalDebtB": 23.17,
+      "totalCashB": 0.85
     },
     {
       "ticker": "RDDT",
@@ -6932,7 +8468,11 @@
       "pbr": 5.81,
       "momentum12mPct": -53.75,
       "eps": 4.9,
-      "forwardEps": 9.10039
+      "forwardEps": 9.1,
+      "fcfYieldPct": 3.9,
+      "evEbitda": 19.27,
+      "totalDebtB": 0.03,
+      "totalCashB": 3.03
     },
     {
       "ticker": "REG",
@@ -6950,7 +8490,11 @@
       "pbr": 2.01,
       "momentum12mPct": 10.42,
       "eps": 2.79,
-      "forwardEps": 2.55133
+      "forwardEps": 2.55,
+      "fcfYieldPct": 5.53,
+      "evEbitda": 17.16,
+      "totalDebtB": 5.13,
+      "totalCashB": 0.14
     },
     {
       "ticker": "REGN",
@@ -6968,7 +8512,11 @@
       "pbr": 3.08,
       "momentum12mPct": 34.76,
       "eps": 45.24,
-      "forwardEps": 72.89675
+      "forwardEps": 72.9,
+      "fcfYieldPct": 2.42,
+      "evEbitda": 17.14,
+      "totalDebtB": 2.71,
+      "totalCashB": 9.3
     },
     {
       "ticker": "RF",
@@ -6986,7 +8534,11 @@
       "pbr": 1.24,
       "momentum12mPct": -9.2,
       "eps": 2.57,
-      "forwardEps": 2.85388
+      "forwardEps": 2.85,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 11.65,
+      "totalCashB": 3.37
     },
     {
       "ticker": "RJF",
@@ -7004,7 +8556,11 @@
       "pbr": 2.22,
       "momentum12mPct": -5.68,
       "eps": 12.05,
-      "forwardEps": 16.43078
+      "forwardEps": 16.43,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 6.11,
+      "totalCashB": 15.2
     },
     {
       "ticker": "RKT",
@@ -7022,7 +8578,11 @@
       "pbr": 1.82,
       "momentum12mPct": -18.29,
       "eps": null,
-      "forwardEps": 0.64915
+      "forwardEps": 0.65,
+      "fcfYieldPct": 3.7,
+      "evEbitda": 18.25,
+      "totalDebtB": 30.38,
+      "totalCashB": 2.83
     },
     {
       "ticker": "RL",
@@ -7040,7 +8600,11 @@
       "pbr": 8.47,
       "momentum12mPct": 9.1,
       "eps": 17.42,
-      "forwardEps": 21.20118
+      "forwardEps": 21.2,
+      "fcfYieldPct": 4.8,
+      "evEbitda": 14.94,
+      "totalDebtB": 3.0,
+      "totalCashB": 1.82
     },
     {
       "ticker": "RMD",
@@ -7058,7 +8622,11 @@
       "pbr": 5.69,
       "momentum12mPct": -0.6,
       "eps": 11.15,
-      "forwardEps": 13.24681
+      "forwardEps": 13.25,
+      "fcfYieldPct": 3.84,
+      "evEbitda": 15.72,
+      "totalDebtB": 0.61,
+      "totalCashB": 1.01
     },
     {
       "ticker": "ROK",
@@ -7072,11 +8640,15 @@
       "ebitEvPct": 3.88,
       "roicProxyPct": 9.41,
       "roePct": 38.73,
-      "per": 31.75,
+      "per": 31.08,
       "pbr": 12.32,
       "momentum12mPct": 1.92,
-      "eps": 12.54,
-      "forwardEps": 16.752
+      "eps": 12.81,
+      "forwardEps": 16.73,
+      "fcfYieldPct": 3.08,
+      "evEbitda": 23.5,
+      "totalDebtB": 3.64,
+      "totalCashB": 0.43
     },
     {
       "ticker": "ROL",
@@ -7094,7 +8666,11 @@
       "pbr": 12.79,
       "momentum12mPct": -37.02,
       "eps": 1.11,
-      "forwardEps": 1.23174
+      "forwardEps": 1.23,
+      "fcfYieldPct": 3.12,
+      "evEbitda": 21.67,
+      "totalDebtB": 1.13,
+      "totalCashB": 0.13
     },
     {
       "ticker": "ROP",
@@ -7112,7 +8688,11 @@
       "pbr": 2.35,
       "momentum12mPct": 3.33,
       "eps": 25.84,
-      "forwardEps": 24.57318
+      "forwardEps": 24.57,
+      "fcfYieldPct": 5.4,
+      "evEbitda": 16.55,
+      "totalDebtB": 9.72,
+      "totalCashB": 0.31
     },
     {
       "ticker": "ROST",
@@ -7130,7 +8710,11 @@
       "pbr": 9.17,
       "momentum12mPct": 10.16,
       "eps": 8.59,
-      "forwardEps": 9.00809
+      "forwardEps": 9.01,
+      "fcfYieldPct": 2.72,
+      "evEbitda": 16.93,
+      "totalDebtB": 4.92,
+      "totalCashB": 4.18
     },
     {
       "ticker": "RSG",
@@ -7148,7 +8732,11 @@
       "pbr": 6.05,
       "momentum12mPct": 15.27,
       "eps": 7.22,
-      "forwardEps": 8.00039
+      "forwardEps": 8.0,
+      "fcfYieldPct": 2.61,
+      "evEbitda": 16.39,
+      "totalDebtB": 14.27,
+      "totalCashB": 0.09
     },
     {
       "ticker": "RTX",
@@ -7162,11 +8750,15 @@
       "ebitEvPct": 4.11,
       "roicProxyPct": 4.56,
       "roePct": 12.85,
-      "per": 32.8,
+      "per": 31.97,
       "pbr": 3.93,
       "momentum12mPct": 12.44,
-      "eps": 6.15,
-      "forwardEps": 8.09477
+      "eps": 6.31,
+      "forwardEps": 8.09,
+      "fcfYieldPct": 3.05,
+      "evEbitda": 17.9,
+      "totalDebtB": 38.87,
+      "totalCashB": 9.17
     },
     {
       "ticker": "RVTY",
@@ -7180,11 +8772,15 @@
       "ebitEvPct": 1.89,
       "roicProxyPct": 2.59,
       "roePct": 3.45,
-      "per": 70.24,
+      "per": 69.93,
       "pbr": 2.43,
       "momentum12mPct": 64.63,
-      "eps": 2.25,
-      "forwardEps": 5.96881
+      "eps": 2.26,
+      "forwardEps": 5.97,
+      "fcfYieldPct": 3.58,
+      "evEbitda": 21.94,
+      "totalDebtB": 2.77,
+      "totalCashB": 0.59
     },
     {
       "ticker": "SBAC",
@@ -7202,7 +8798,11 @@
       "pbr": -4.06,
       "momentum12mPct": 1.69,
       "eps": 9.47,
-      "forwardEps": 7.91535
+      "forwardEps": 7.92,
+      "fcfYieldPct": 3.48,
+      "evEbitda": 18.98,
+      "totalDebtB": 15.26,
+      "totalCashB": 0.42
     },
     {
       "ticker": "SBUX",
@@ -7220,7 +8820,11 @@
       "pbr": -15.59,
       "momentum12mPct": 21.61,
       "eps": 2.21,
-      "forwardEps": 3.727
+      "forwardEps": 3.73,
+      "fcfYieldPct": 2.67,
+      "evEbitda": 24.04,
+      "totalDebtB": 22.44,
+      "totalCashB": 3.86
     },
     {
       "ticker": "SCHW",
@@ -7238,7 +8842,11 @@
       "pbr": 3.54,
       "momentum12mPct": -4.85,
       "eps": 5.9,
-      "forwardEps": 7.72927
+      "forwardEps": 7.73,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 77.59,
+      "totalCashB": 96.7
     },
     {
       "ticker": "SHW",
@@ -7256,7 +8864,11 @@
       "pbr": 20.58,
       "momentum12mPct": 7.21,
       "eps": 10.87,
-      "forwardEps": 13.14125
+      "forwardEps": 13.14,
+      "fcfYieldPct": 3.01,
+      "evEbitda": 20.17,
+      "totalDebtB": 14.8,
+      "totalCashB": 0.26
     },
     {
       "ticker": "SJM",
@@ -7274,7 +8886,11 @@
       "pbr": 2.27,
       "momentum12mPct": 32.22,
       "eps": 2.2,
-      "forwardEps": 10.99941
+      "forwardEps": 11.0,
+      "fcfYieldPct": 9.31,
+      "evEbitda": 9.33,
+      "totalDebtB": 6.92,
+      "totalCashB": 0.04
     },
     {
       "ticker": "SKYD",
@@ -7292,7 +8908,11 @@
       "pbr": 0.78,
       "momentum12mPct": null,
       "eps": -0.02,
-      "forwardEps": 0.05911
+      "forwardEps": 0.06,
+      "fcfYieldPct": 38.61,
+      "evEbitda": 16.58,
+      "totalDebtB": 16.07,
+      "totalCashB": 1.38
     },
     {
       "ticker": "SLB",
@@ -7310,7 +8930,11 @@
       "pbr": 2.54,
       "momentum12mPct": 20.35,
       "eps": 2.06,
-      "forwardEps": 3.07816
+      "forwardEps": 3.08,
+      "fcfYieldPct": 4.65,
+      "evEbitda": 10.36,
+      "totalDebtB": 12.81,
+      "totalCashB": 3.6
     },
     {
       "ticker": "SMCI",
@@ -7328,7 +8952,11 @@
       "pbr": 1.45,
       "momentum12mPct": -16.23,
       "eps": 4.74,
-      "forwardEps": 6.94506
+      "forwardEps": 6.95,
+      "fcfYieldPct": -47.68,
+      "evEbitda": 5.2,
+      "totalDebtB": 9.18,
+      "totalCashB": 6.91
     },
     {
       "ticker": "SN",
@@ -7346,7 +8974,11 @@
       "pbr": 11.27,
       "momentum12mPct": 119.52,
       "eps": 6.07,
-      "forwardEps": 7.90643
+      "forwardEps": 7.91,
+      "fcfYieldPct": 0.85,
+      "evEbitda": 29.26,
+      "totalDebtB": 0.91,
+      "totalCashB": 0.49
     },
     {
       "ticker": "SNA",
@@ -7364,7 +8996,11 @@
       "pbr": 2.88,
       "momentum12mPct": 1.04,
       "eps": 19.25,
-      "forwardEps": 20.8025
+      "forwardEps": 20.8,
+      "fcfYieldPct": 6.22,
+      "evEbitda": 12.23,
+      "totalDebtB": 1.31,
+      "totalCashB": 1.67
     },
     {
       "ticker": "SNDK",
@@ -7378,11 +9014,15 @@
       "ebitEvPct": 22.23,
       "roicProxyPct": 68.29,
       "roePct": 141.17,
-      "per": 5.9,
+      "per": 6.18,
       "pbr": 5.86,
       "momentum12mPct": 210.83,
-      "eps": 15.64,
-      "forwardEps": 35.47951
+      "eps": 14.95,
+      "forwardEps": 35.32,
+      "fcfYieldPct": 10.7,
+      "evEbitda": 4.72,
+      "totalDebtB": 0.2,
+      "totalCashB": 5.21
     },
     {
       "ticker": "SNPS",
@@ -7391,16 +9031,20 @@
       "sector": "Technology",
       "price": 480.88,
       "marketCapB": 91.51,
-      "evB": 98.84,
-      "ebitB": 3.24,
-      "ebitEvPct": 3.27,
+      "evB": 98.73,
+      "ebitB": 2.46,
+      "ebitEvPct": 2.49,
       "roicProxyPct": 1.83,
       "roePct": 2.68,
       "per": 115.32,
       "pbr": 2.99,
       "momentum12mPct": 3.7,
       "eps": 4.17,
-      "forwardEps": 23.50872
+      "forwardEps": 23.51,
+      "fcfYieldPct": 3.79,
+      "evEbitda": 40.1,
+      "totalDebtB": 10.82,
+      "totalCashB": 3.6
     },
     {
       "ticker": "SO",
@@ -7418,7 +9062,11 @@
       "pbr": 2.54,
       "momentum12mPct": 11.17,
       "eps": 4.34,
-      "forwardEps": 4.95406
+      "forwardEps": 4.95,
+      "fcfYieldPct": -4.76,
+      "evEbitda": 12.45,
+      "totalDebtB": 75.49,
+      "totalCashB": 1.74
     },
     {
       "ticker": "SOLV",
@@ -7436,7 +9084,11 @@
       "pbr": 3.13,
       "momentum12mPct": 8.54,
       "eps": 0.89,
-      "forwardEps": 7.57546
+      "forwardEps": 7.58,
+      "fcfYieldPct": 1.2,
+      "evEbitda": 19.82,
+      "totalDebtB": 5.29,
+      "totalCashB": 0.45
     },
     {
       "ticker": "SPG",
@@ -7454,7 +9106,11 @@
       "pbr": 17.67,
       "momentum12mPct": 25.13,
       "eps": 13.85,
-      "forwardEps": 6.96
+      "forwardEps": 6.96,
+      "fcfYieldPct": 3.39,
+      "evEbitda": 19.19,
+      "totalDebtB": 29.21,
+      "totalCashB": 0.57
     },
     {
       "ticker": "SPGI",
@@ -7472,7 +9128,11 @@
       "pbr": 6.79,
       "momentum12mPct": -4.01,
       "eps": 16.74,
-      "forwardEps": 20.17482
+      "forwardEps": 20.17,
+      "fcfYieldPct": 4.52,
+      "evEbitda": 17.89,
+      "totalDebtB": 13.58,
+      "totalCashB": 2.44
     },
     {
       "ticker": "SRE",
@@ -7490,7 +9150,11 @@
       "pbr": 1.53,
       "momentum12mPct": -7.51,
       "eps": 4.63,
-      "forwardEps": 5.47731
+      "forwardEps": 5.48,
+      "fcfYieldPct": -22.4,
+      "evEbitda": 16.39,
+      "totalDebtB": 37.47,
+      "totalCashB": 0.03
     },
     {
       "ticker": "STE",
@@ -7508,7 +9172,11 @@
       "pbr": 3.33,
       "momentum12mPct": -1.1,
       "eps": 8.41,
-      "forwardEps": 12.50752
+      "forwardEps": 12.51,
+      "fcfYieldPct": 3.4,
+      "evEbitda": 15.31,
+      "totalDebtB": 2.05,
+      "totalCashB": 0.53
     },
     {
       "ticker": "STLD",
@@ -7526,7 +9194,11 @@
       "pbr": 3.1,
       "momentum12mPct": 24.11,
       "eps": 13.48,
-      "forwardEps": 24.63704
+      "forwardEps": 24.64,
+      "fcfYieldPct": 1.41,
+      "evEbitda": 10.55,
+      "totalDebtB": 4.41,
+      "totalCashB": 0.93
     },
     {
       "ticker": "STT",
@@ -7544,7 +9216,11 @@
       "pbr": 1.71,
       "momentum12mPct": 23.23,
       "eps": 12.24,
-      "forwardEps": 15.46499
+      "forwardEps": 15.46,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 52.12,
+      "totalCashB": 160.38
     },
     {
       "ticker": "STX",
@@ -7562,7 +9238,11 @@
       "pbr": 40.82,
       "momentum12mPct": 108.26,
       "eps": 19.07,
-      "forwardEps": 64.19251
+      "forwardEps": 64.19,
+      "fcfYieldPct": 1.63,
+      "evEbitda": 24.25,
+      "totalDebtB": 2.67,
+      "totalCashB": 1.26
     },
     {
       "ticker": "STZ",
@@ -7580,7 +9260,11 @@
       "pbr": 2.7,
       "momentum12mPct": 4.11,
       "eps": 11.14,
-      "forwardEps": 12.12372
+      "forwardEps": 12.12,
+      "fcfYieldPct": 4.84,
+      "evEbitda": 9.81,
+      "totalDebtB": 10.32,
+      "totalCashB": 0.1
     },
     {
       "ticker": "SW",
@@ -7598,7 +9282,11 @@
       "pbr": 1.11,
       "momentum12mPct": 4.17,
       "eps": 0.86,
-      "forwardEps": 3.17336
+      "forwardEps": 3.17,
+      "fcfYieldPct": 4.93,
+      "evEbitda": 7.4,
+      "totalDebtB": 14.05,
+      "totalCashB": 0.72
     },
     {
       "ticker": "SWK",
@@ -7616,7 +9304,11 @@
       "pbr": 1.67,
       "momentum12mPct": 42.02,
       "eps": 5.68,
-      "forwardEps": 6.54717
+      "forwardEps": 6.55,
+      "fcfYieldPct": 13.13,
+      "evEbitda": 11.7,
+      "totalDebtB": 5.15,
+      "totalCashB": 0.74
     },
     {
       "ticker": "SWKS",
@@ -7634,7 +9326,11 @@
       "pbr": 2.11,
       "momentum12mPct": 27.87,
       "eps": 1.14,
-      "forwardEps": 7.5702
+      "forwardEps": 7.57,
+      "fcfYieldPct": 1.62,
+      "evEbitda": 21.48,
+      "totalDebtB": 2.65,
+      "totalCashB": 2.61
     },
     {
       "ticker": "SYF",
@@ -7652,7 +9348,11 @@
       "pbr": 1.31,
       "momentum12mPct": -24.88,
       "eps": 9.69,
-      "forwardEps": 10.47375
+      "forwardEps": 10.47,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 17.03,
+      "totalCashB": 15.9
     },
     {
       "ticker": "SYK",
@@ -7670,7 +9370,11 @@
       "pbr": 4.71,
       "momentum12mPct": -17.35,
       "eps": 9.15,
-      "forwardEps": 16.27768
+      "forwardEps": 16.28,
+      "fcfYieldPct": 3.35,
+      "evEbitda": 16.34,
+      "totalDebtB": 15.43,
+      "totalCashB": 3.27
     },
     {
       "ticker": "SYY",
@@ -7688,7 +9392,11 @@
       "pbr": 9.57,
       "momentum12mPct": 8.66,
       "eps": 3.73,
-      "forwardEps": 5.39728
+      "forwardEps": 5.4,
+      "fcfYieldPct": 6.22,
+      "evEbitda": 11.28,
+      "totalDebtB": 15.46,
+      "totalCashB": 3.17
     },
     {
       "ticker": "T",
@@ -7706,7 +9414,11 @@
       "pbr": 1.5,
       "momentum12mPct": 2.47,
       "eps": 1.94,
-      "forwardEps": 2.59426
+      "forwardEps": 2.59,
+      "fcfYieldPct": 7.52,
+      "evEbitda": 7.55,
+      "totalDebtB": 180.61,
+      "totalCashB": 10.77
     },
     {
       "ticker": "TDG",
@@ -7724,7 +9436,11 @@
       "pbr": -6.92,
       "momentum12mPct": -0.65,
       "eps": 35.51,
-      "forwardEps": 56.2797
+      "forwardEps": 56.28,
+      "fcfYieldPct": 1.88,
+      "evEbitda": 19.02,
+      "totalDebtB": 34.86,
+      "totalCashB": 2.3
     },
     {
       "ticker": "TDY",
@@ -7742,7 +9458,11 @@
       "pbr": 2.76,
       "momentum12mPct": 30.58,
       "eps": 21.84,
-      "forwardEps": 27.72471
+      "forwardEps": 27.72,
+      "fcfYieldPct": 3.11,
+      "evEbitda": 19.39,
+      "totalDebtB": 2.03,
+      "totalCashB": 0.56
     },
     {
       "ticker": "TEL",
@@ -7760,7 +9480,11 @@
       "pbr": 4.54,
       "momentum12mPct": -5.41,
       "eps": 11.07,
-      "forwardEps": 15.14575
+      "forwardEps": 15.15,
+      "fcfYieldPct": 3.65,
+      "evEbitda": 13.04,
+      "totalDebtB": 6.29,
+      "totalCashB": 1.7
     },
     {
       "ticker": "TER",
@@ -7778,7 +9502,11 @@
       "pbr": 10.39,
       "momentum12mPct": 26.0,
       "eps": 8.7,
-      "forwardEps": 12.16034
+      "forwardEps": 12.16,
+      "fcfYieldPct": 1.57,
+      "evEbitda": 21.56,
+      "totalDebtB": 0.14,
+      "totalCashB": 0.47
     },
     {
       "ticker": "TFC",
@@ -7796,7 +9524,11 @@
       "pbr": 0.9,
       "momentum12mPct": -12.43,
       "eps": 3.88,
-      "forwardEps": 4.88713
+      "forwardEps": 4.89,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 70.29,
+      "totalCashB": 56.55
     },
     {
       "ticker": "TGT",
@@ -7814,7 +9546,11 @@
       "pbr": 4.11,
       "momentum12mPct": 76.14,
       "eps": 11.0,
-      "forwardEps": 9.77083
+      "forwardEps": 9.77,
+      "fcfYieldPct": 3.23,
+      "evEbitda": 10.17,
+      "totalDebtB": 19.17,
+      "totalCashB": 4.46
     },
     {
       "ticker": "TJX",
@@ -7832,7 +9568,11 @@
       "pbr": 14.28,
       "momentum12mPct": -8.27,
       "eps": 5.49,
-      "forwardEps": 5.69827
+      "forwardEps": 5.7,
+      "fcfYieldPct": 2.93,
+      "evEbitda": 18.1,
+      "totalDebtB": 13.42,
+      "totalCashB": 4.61
     },
     {
       "ticker": "TKO",
@@ -7850,7 +9590,11 @@
       "pbr": 4.61,
       "momentum12mPct": 1.31,
       "eps": 3.74,
-      "forwardEps": 4.37784
+      "forwardEps": 4.38,
+      "fcfYieldPct": 2.07,
+      "evEbitda": 13.68,
+      "totalDebtB": 4.95,
+      "totalCashB": 0.63
     },
     {
       "ticker": "TMO",
@@ -7868,7 +9612,11 @@
       "pbr": 4.82,
       "momentum12mPct": 25.89,
       "eps": 18.96,
-      "forwardEps": 27.78648
+      "forwardEps": 27.79,
+      "fcfYieldPct": 2.44,
+      "evEbitda": 24.68,
+      "totalDebtB": 41.37,
+      "totalCashB": 6.06
     },
     {
       "ticker": "TMUS",
@@ -7886,7 +9634,11 @@
       "pbr": 3.11,
       "momentum12mPct": -14.2,
       "eps": 10.15,
-      "forwardEps": 14.37346
+      "forwardEps": 14.37,
+      "fcfYieldPct": 9.36,
+      "evEbitda": 8.15,
+      "totalDebtB": 118.99,
+      "totalCashB": 5.62
     },
     {
       "ticker": "TPL",
@@ -7904,7 +9656,11 @@
       "pbr": 10.45,
       "momentum12mPct": -8.3,
       "eps": 8.51,
-      "forwardEps": 73.12
+      "forwardEps": 73.12,
+      "fcfYieldPct": 0.43,
+      "evEbitda": 22.85,
+      "totalDebtB": 0.02,
+      "totalCashB": 0.37
     },
     {
       "ticker": "TPR",
@@ -7922,7 +9678,11 @@
       "pbr": 69.65,
       "momentum12mPct": -2.17,
       "eps": 7.93,
-      "forwardEps": 9.25533
+      "forwardEps": 9.26,
+      "fcfYieldPct": 5.75,
+      "evEbitda": 12.97,
+      "totalDebtB": 4.25,
+      "totalCashB": 0.78
     },
     {
       "ticker": "TRGP",
@@ -7940,7 +9700,11 @@
       "pbr": 17.18,
       "momentum12mPct": 74.04,
       "eps": 11.3,
-      "forwardEps": 12.34278
+      "forwardEps": 12.34,
+      "fcfYieldPct": 0.25,
+      "evEbitda": 14.67,
+      "totalDebtB": 19.84,
+      "totalCashB": 0.14
     },
     {
       "ticker": "TRMB",
@@ -7958,7 +9722,11 @@
       "pbr": 2.6,
       "momentum12mPct": -30.28,
       "eps": -0.68,
-      "forwardEps": 4.03152
+      "forwardEps": 4.03,
+      "fcfYieldPct": 5.47,
+      "evEbitda": 16.12,
+      "totalDebtB": 1.53,
+      "totalCashB": 0.21
     },
     {
       "ticker": "TROW",
@@ -7976,7 +9744,11 @@
       "pbr": 1.77,
       "momentum12mPct": -3.87,
       "eps": 9.91,
-      "forwardEps": 9.85159
+      "forwardEps": 9.85,
+      "fcfYieldPct": 10.43,
+      "evEbitda": 6.03,
+      "totalDebtB": 0.84,
+      "totalCashB": 3.77
     },
     {
       "ticker": "TRV",
@@ -7994,7 +9766,11 @@
       "pbr": 2.69,
       "momentum12mPct": 31.69,
       "eps": 37.8,
-      "forwardEps": 31.17975
+      "forwardEps": 31.18,
+      "fcfYieldPct": 20.3,
+      "evEbitda": 7.08,
+      "totalDebtB": 9.81,
+      "totalCashB": 6.18
     },
     {
       "ticker": "TSCO",
@@ -8012,7 +9788,11 @@
       "pbr": 6.92,
       "momentum12mPct": -29.22,
       "eps": 1.85,
-      "forwardEps": 2.05663
+      "forwardEps": 2.06,
+      "fcfYieldPct": 0.69,
+      "evEbitda": 13.07,
+      "totalDebtB": 6.72,
+      "totalCashB": 0.2
     },
     {
       "ticker": "TSLA",
@@ -8030,7 +9810,11 @@
       "pbr": 17.41,
       "momentum12mPct": -18.26,
       "eps": 0.95,
-      "forwardEps": 2.15426
+      "forwardEps": 2.15,
+      "fcfYieldPct": 0.34,
+      "evEbitda": 149.23,
+      "totalDebtB": 16.44,
+      "totalCashB": 45.45
     },
     {
       "ticker": "TSN",
@@ -8048,7 +9832,11 @@
       "pbr": 1.23,
       "momentum12mPct": 10.56,
       "eps": 1.28,
-      "forwardEps": 4.56672
+      "forwardEps": 4.57,
+      "fcfYieldPct": 6.64,
+      "evEbitda": 10.39,
+      "totalDebtB": 8.7,
+      "totalCashB": 0.82
     },
     {
       "ticker": "TT",
@@ -8062,11 +9850,15 @@
       "ebitEvPct": 4.61,
       "roicProxyPct": 11.42,
       "roePct": 36.94,
-      "per": 27.54,
+      "per": 27.09,
       "pbr": 9.53,
       "momentum12mPct": 2.62,
-      "eps": 14.39,
-      "forwardEps": 17.74303
+      "eps": 14.63,
+      "forwardEps": 17.74,
+      "fcfYieldPct": 3.99,
+      "evEbitda": 19.92,
+      "totalDebtB": 4.22,
+      "totalCashB": 1.23
     },
     {
       "ticker": "TTWO",
@@ -8084,7 +9876,11 @@
       "pbr": 10.7,
       "momentum12mPct": -15.11,
       "eps": -1.29,
-      "forwardEps": 10.4428
+      "forwardEps": 10.44,
+      "fcfYieldPct": 2.0,
+      "evEbitda": 55.95,
+      "totalDebtB": 2.91,
+      "totalCashB": 1.67
     },
     {
       "ticker": "TWLO",
@@ -8102,7 +9898,11 @@
       "pbr": 2.85,
       "momentum12mPct": 19.17,
       "eps": 8.3,
-      "forwardEps": 6.86703
+      "forwardEps": 6.87,
+      "fcfYieldPct": 4.12,
+      "evEbitda": 41.42,
+      "totalDebtB": 1.06,
+      "totalCashB": 2.89
     },
     {
       "ticker": "TXN",
@@ -8120,7 +9920,11 @@
       "pbr": 14.29,
       "momentum12mPct": 73.82,
       "eps": 7.95,
-      "forwardEps": 11.77278
+      "forwardEps": 11.77,
+      "fcfYieldPct": 1.74,
+      "evEbitda": 26.09,
+      "totalDebtB": 13.56,
+      "totalCashB": 8.14
     },
     {
       "ticker": "TXT",
@@ -8138,7 +9942,11 @@
       "pbr": 1.64,
       "momentum12mPct": -11.99,
       "eps": 5.61,
-      "forwardEps": 6.75927
+      "forwardEps": 6.76,
+      "fcfYieldPct": 5.68,
+      "evEbitda": 9.41,
+      "totalDebtB": 4.21,
+      "totalCashB": 1.61
     },
     {
       "ticker": "TYL",
@@ -8156,7 +9964,11 @@
       "pbr": 5.82,
       "momentum12mPct": -10.94,
       "eps": 8.17,
-      "forwardEps": 15.53996
+      "forwardEps": 15.54,
+      "fcfYieldPct": 4.25,
+      "evEbitda": 35.21,
+      "totalDebtB": 1.46,
+      "totalCashB": 0.88
     },
     {
       "ticker": "UAL",
@@ -8174,7 +9986,11 @@
       "pbr": 1.95,
       "momentum12mPct": -6.29,
       "eps": 11.09,
-      "forwardEps": 12.41638
+      "forwardEps": 12.42,
+      "fcfYieldPct": -1.66,
+      "evEbitda": 7.72,
+      "totalDebtB": 34.29,
+      "totalCashB": 14.65
     },
     {
       "ticker": "UBER",
@@ -8192,7 +10008,11 @@
       "pbr": 4.41,
       "momentum12mPct": -24.56,
       "eps": 1.7,
-      "forwardEps": 4.40362
+      "forwardEps": 4.4,
+      "fcfYieldPct": 6.07,
+      "evEbitda": 16.75,
+      "totalDebtB": 17.74,
+      "totalCashB": 10.07
     },
     {
       "ticker": "UDR",
@@ -8210,7 +10030,11 @@
       "pbr": 3.86,
       "momentum12mPct": 9.08,
       "eps": 2.11,
-      "forwardEps": 0.56
+      "forwardEps": 0.56,
+      "fcfYieldPct": 6.24,
+      "evEbitda": 18.11,
+      "totalDebtB": 5.94,
+      "totalCashB": 0.0
     },
     {
       "ticker": "UHS",
@@ -8228,7 +10052,11 @@
       "pbr": 1.42,
       "momentum12mPct": -17.26,
       "eps": 23.16,
-      "forwardEps": 23.01071
+      "forwardEps": 23.01,
+      "fcfYieldPct": 6.9,
+      "evEbitda": 6.39,
+      "totalDebtB": 6.18,
+      "totalCashB": 0.17
     },
     {
       "ticker": "ULTA",
@@ -8246,7 +10074,11 @@
       "pbr": 10.29,
       "momentum12mPct": 6.27,
       "eps": 27.44,
-      "forwardEps": 32.13959
+      "forwardEps": 32.14,
+      "fcfYieldPct": 3.65,
+      "evEbitda": 14.87,
+      "totalDebtB": 2.96,
+      "totalCashB": 0.24
     },
     {
       "ticker": "UNH",
@@ -8264,7 +10096,11 @@
       "pbr": 3.17,
       "momentum12mPct": 8.86,
       "eps": 17.43,
-      "forwardEps": 23.64601
+      "forwardEps": 23.65,
+      "fcfYieldPct": 8.52,
+      "evEbitda": 12.61,
+      "totalDebtB": 74.33,
+      "totalCashB": 28.55
     },
     {
       "ticker": "UNP",
@@ -8278,11 +10114,15 @@
       "ebitEvPct": 5.72,
       "roicProxyPct": 9.51,
       "roePct": 38.75,
-      "per": 21.99,
+      "per": 21.75,
       "pbr": 7.61,
       "momentum12mPct": 22.76,
-      "eps": 12.82,
-      "forwardEps": 14.46075
+      "eps": 12.96,
+      "forwardEps": 14.45,
+      "fcfYieldPct": 3.03,
+      "evEbitda": 14.72,
+      "totalDebtB": 31.11,
+      "totalCashB": 3.09
     },
     {
       "ticker": "UPS",
@@ -8300,7 +10140,11 @@
       "pbr": 6.24,
       "momentum12mPct": 14.62,
       "eps": 5.19,
-      "forwardEps": 8.08043
+      "forwardEps": 8.08,
+      "fcfYieldPct": 6.69,
+      "evEbitda": 9.63,
+      "totalDebtB": 30.52,
+      "totalCashB": 6.84
     },
     {
       "ticker": "URI",
@@ -8318,7 +10162,11 @@
       "pbr": 7.06,
       "momentum12mPct": 36.92,
       "eps": 45.11,
-      "forwardEps": 62.06434
+      "forwardEps": 62.06,
+      "fcfYieldPct": 3.09,
+      "evEbitda": 16.67,
+      "totalDebtB": 15.87,
+      "totalCashB": 0.15
     },
     {
       "ticker": "USB",
@@ -8336,7 +10184,11 @@
       "pbr": 1.37,
       "momentum12mPct": 0.47,
       "eps": 5.2,
-      "forwardEps": 5.87117
+      "forwardEps": 5.87,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 78.71,
+      "totalCashB": 55.01
     },
     {
       "ticker": "V",
@@ -8354,7 +10206,11 @@
       "pbr": 22.34,
       "momentum12mPct": 23.57,
       "eps": 12.45,
-      "forwardEps": 17.15065
+      "forwardEps": 17.15,
+      "fcfYieldPct": 2.63,
+      "evEbitda": 24.93,
+      "totalDebtB": 22.95,
+      "totalCashB": 14.08
     },
     {
       "ticker": "VEEV",
@@ -8372,7 +10228,11 @@
       "pbr": 5.45,
       "momentum12mPct": 21.94,
       "eps": 6.6,
-      "forwardEps": 10.27413
+      "forwardEps": 10.27,
+      "fcfYieldPct": 2.84,
+      "evEbitda": 32.27,
+      "totalDebtB": 0.15,
+      "totalCashB": 7.73
     },
     {
       "ticker": "VICI",
@@ -8390,7 +10250,11 @@
       "pbr": 0.89,
       "momentum12mPct": -8.98,
       "eps": 2.14,
-      "forwardEps": 2.97
+      "forwardEps": 2.97,
+      "fcfYieldPct": 1.45,
+      "evEbitda": 13.62,
+      "totalDebtB": 17.83,
+      "totalCashB": 0.27
     },
     {
       "ticker": "VLO",
@@ -8408,7 +10272,11 @@
       "pbr": 3.56,
       "momentum12mPct": 123.7,
       "eps": 43.97,
-      "forwardEps": 51.2229
+      "forwardEps": 51.22,
+      "fcfYieldPct": 12.62,
+      "evEbitda": 5.01,
+      "totalDebtB": 11.0,
+      "totalCashB": 9.84
     },
     {
       "ticker": "VLTO",
@@ -8426,7 +10294,11 @@
       "pbr": 8.7,
       "momentum12mPct": 15.42,
       "eps": 4.02,
-      "forwardEps": 4.85376
+      "forwardEps": 4.85,
+      "fcfYieldPct": 2.72,
+      "evEbitda": 21.82,
+      "totalDebtB": 3.12,
+      "totalCashB": 1.78
     },
     {
       "ticker": "VMC",
@@ -8444,7 +10316,11 @@
       "pbr": 4.22,
       "momentum12mPct": -4.57,
       "eps": 8.45,
-      "forwardEps": 10.07912
+      "forwardEps": 10.08,
+      "fcfYieldPct": 2.0,
+      "evEbitda": 17.68,
+      "totalDebtB": 5.32,
+      "totalCashB": 0.11
     },
     {
       "ticker": "VMRK",
@@ -8462,7 +10338,11 @@
       "pbr": 1.42,
       "momentum12mPct": 12.05,
       "eps": -0.15,
-      "forwardEps": 0.40239
+      "forwardEps": 0.4,
+      "fcfYieldPct": 3.17,
+      "evEbitda": 33.29,
+      "totalDebtB": 17.42,
+      "totalCashB": 0.11
     },
     {
       "ticker": "VRSK",
@@ -8480,7 +10360,11 @@
       "pbr": -23.83,
       "momentum12mPct": -4.12,
       "eps": 6.67,
-      "forwardEps": 8.70147
+      "forwardEps": 8.7,
+      "fcfYieldPct": 3.53,
+      "evEbitda": 19.92,
+      "totalDebtB": 4.63,
+      "totalCashB": 0.56
     },
     {
       "ticker": "VRSN",
@@ -8498,7 +10382,11 @@
       "pbr": -13.0,
       "momentum12mPct": 37.13,
       "eps": 9.43,
-      "forwardEps": 10.96282
+      "forwardEps": 10.96,
+      "fcfYieldPct": 2.7,
+      "evEbitda": 25.7,
+      "totalDebtB": 1.79,
+      "totalCashB": 0.48
     },
     {
       "ticker": "VRT",
@@ -8516,7 +10404,11 @@
       "pbr": 13.42,
       "momentum12mPct": 20.16,
       "eps": 5.35,
-      "forwardEps": 9.87387
+      "forwardEps": 9.87,
+      "fcfYieldPct": 4.01,
+      "evEbitda": 23.05,
+      "totalDebtB": 3.36,
+      "totalCashB": 3.71
     },
     {
       "ticker": "VRTX",
@@ -8534,7 +10426,11 @@
       "pbr": 6.37,
       "momentum12mPct": 15.07,
       "eps": 15.37,
-      "forwardEps": 19.91716
+      "forwardEps": 19.92,
+      "fcfYieldPct": 1.76,
+      "evEbitda": 26.13,
+      "totalDebtB": 6.48,
+      "totalCashB": 6.3
     },
     {
       "ticker": "VST",
@@ -8552,7 +10448,11 @@
       "pbr": 12.22,
       "momentum12mPct": -13.71,
       "eps": 7.64,
-      "forwardEps": 9.8384
+      "forwardEps": 9.84,
+      "fcfYieldPct": 1.9,
+      "evEbitda": 8.79,
+      "totalDebtB": 21.77,
+      "totalCashB": 2.74
     },
     {
       "ticker": "VTR",
@@ -8570,7 +10470,11 @@
       "pbr": 3.0,
       "momentum12mPct": 16.21,
       "eps": 0.52,
-      "forwardEps": 0.63
+      "forwardEps": 0.63,
+      "fcfYieldPct": 3.11,
+      "evEbitda": 24.52,
+      "totalDebtB": 12.67,
+      "totalCashB": 0.2
     },
     {
       "ticker": "VTRS",
@@ -8588,7 +10492,11 @@
       "pbr": 1.65,
       "momentum12mPct": 70.41,
       "eps": -0.53,
-      "forwardEps": 2.85778
+      "forwardEps": 2.86,
+      "fcfYieldPct": 13.96,
+      "evEbitda": 7.82,
+      "totalDebtB": 13.58,
+      "totalCashB": 2.01
     },
     {
       "ticker": "VYLR",
@@ -8606,7 +10514,11 @@
       "pbr": 1.82,
       "momentum12mPct": -1.84,
       "eps": 0.2,
-      "forwardEps": 2.63685
+      "forwardEps": 2.64,
+      "fcfYieldPct": 4.68,
+      "evEbitda": 11.54,
+      "totalDebtB": 7.45,
+      "totalCashB": 3.93
     },
     {
       "ticker": "VZ",
@@ -8624,7 +10536,11 @@
       "pbr": 1.96,
       "momentum12mPct": 34.22,
       "eps": 3.94,
-      "forwardEps": 5.30964
+      "forwardEps": 5.31,
+      "fcfYieldPct": 7.7,
+      "evEbitda": 7.67,
+      "totalDebtB": 195.29,
+      "totalCashB": 4.54
     },
     {
       "ticker": "WAB",
@@ -8642,7 +10558,11 @@
       "pbr": 4.19,
       "momentum12mPct": 31.35,
       "eps": 8.04,
-      "forwardEps": 12.59817
+      "forwardEps": 12.6,
+      "fcfYieldPct": 2.61,
+      "evEbitda": 19.43,
+      "totalDebtB": 6.77,
+      "totalCashB": 0.48
     },
     {
       "ticker": "WAT",
@@ -8660,7 +10580,11 @@
       "pbr": 3.11,
       "momentum12mPct": 27.84,
       "eps": 2.38,
-      "forwardEps": 16.5058
+      "forwardEps": 16.51,
+      "fcfYieldPct": -0.36,
+      "evEbitda": 29.82,
+      "totalDebtB": 5.51,
+      "totalCashB": 0.59
     },
     {
       "ticker": "WDAY",
@@ -8678,7 +10602,11 @@
       "pbr": 6.25,
       "momentum12mPct": -24.98,
       "eps": 4.94,
-      "forwardEps": 13.15639
+      "forwardEps": 13.16,
+      "fcfYieldPct": 8.19,
+      "evEbitda": 23.19,
+      "totalDebtB": 6.2,
+      "totalCashB": 5.64
     },
     {
       "ticker": "WDC",
@@ -8696,7 +10624,11 @@
       "pbr": 14.61,
       "momentum12mPct": 101.94,
       "eps": 27.31,
-      "forwardEps": 39.69512
+      "forwardEps": 39.7,
+      "fcfYieldPct": 2.0,
+      "evEbitda": 21.59,
+      "totalDebtB": 0.92,
+      "totalCashB": 1.31
     },
     {
       "ticker": "WEC",
@@ -8714,7 +10646,11 @@
       "pbr": 2.59,
       "momentum12mPct": 14.07,
       "eps": 5.52,
-      "forwardEps": 6.04719
+      "forwardEps": 6.05,
+      "fcfYieldPct": -5.22,
+      "evEbitda": 15.0,
+      "totalDebtB": 23.17,
+      "totalCashB": 0.06
     },
     {
       "ticker": "WELL",
@@ -8732,7 +10668,11 @@
       "pbr": 3.82,
       "momentum12mPct": 38.21,
       "eps": 2.36,
-      "forwardEps": 2.975
+      "forwardEps": 2.98,
+      "fcfYieldPct": 4.66,
+      "evEbitda": 55.8,
+      "totalDebtB": 21.19,
+      "totalCashB": 2.27
     },
     {
       "ticker": "WFC",
@@ -8750,7 +10690,11 @@
       "pbr": 1.48,
       "momentum12mPct": -13.81,
       "eps": 7.13,
-      "forwardEps": 7.99021
+      "forwardEps": 7.99,
+      "fcfYieldPct": null,
+      "evEbitda": null,
+      "totalDebtB": 463.93,
+      "totalCashB": 461.86
     },
     {
       "ticker": "WM",
@@ -8768,7 +10712,11 @@
       "pbr": 9.53,
       "momentum12mPct": 11.09,
       "eps": 7.66,
-      "forwardEps": 8.94432
+      "forwardEps": 8.94,
+      "fcfYieldPct": 2.64,
+      "evEbitda": 14.85,
+      "totalDebtB": 23.41,
+      "totalCashB": 0.25
     },
     {
       "ticker": "WMB",
@@ -8786,7 +10734,11 @@
       "pbr": 5.75,
       "momentum12mPct": 27.44,
       "eps": 2.6,
-      "forwardEps": 2.54174
+      "forwardEps": 2.54,
+      "fcfYieldPct": -3.17,
+      "evEbitda": 18.22,
+      "totalDebtB": 33.93,
+      "totalCashB": 1.76
     },
     {
       "ticker": "WMT",
@@ -8804,7 +10756,11 @@
       "pbr": 9.85,
       "momentum12mPct": 7.38,
       "eps": 2.76,
-      "forwardEps": 3.2283
+      "forwardEps": 3.23,
+      "fcfYieldPct": 0.48,
+      "evEbitda": 22.68,
+      "totalDebtB": 82.53,
+      "totalCashB": 13.43
     },
     {
       "ticker": "WRB",
@@ -8822,7 +10778,11 @@
       "pbr": 2.93,
       "momentum12mPct": 7.23,
       "eps": 4.73,
-      "forwardEps": 4.85061
+      "forwardEps": 4.85,
+      "fcfYieldPct": 9.26,
+      "evEbitda": 11.04,
+      "totalDebtB": 3.1,
+      "totalCashB": 3.52
     },
     {
       "ticker": "WSM",
@@ -8840,7 +10800,11 @@
       "pbr": 9.68,
       "momentum12mPct": -3.27,
       "eps": 10.27,
-      "forwardEps": 10.41203
+      "forwardEps": 10.41,
+      "fcfYieldPct": 4.71,
+      "evEbitda": 12.97,
+      "totalDebtB": 1.54,
+      "totalCashB": 0.99
     },
     {
       "ticker": "WST",
@@ -8858,7 +10822,11 @@
       "pbr": 8.86,
       "momentum12mPct": 38.67,
       "eps": 8.58,
-      "forwardEps": 10.39347
+      "forwardEps": 10.39,
+      "fcfYieldPct": 1.32,
+      "evEbitda": 27.15,
+      "totalDebtB": 0.31,
+      "totalCashB": 0.46
     },
     {
       "ticker": "WTW",
@@ -8876,7 +10844,11 @@
       "pbr": 4.1,
       "momentum12mPct": 5.14,
       "eps": 16.42,
-      "forwardEps": 22.89584
+      "forwardEps": 22.9,
+      "fcfYieldPct": 4.69,
+      "evEbitda": 12.85,
+      "totalDebtB": 7.1,
+      "totalCashB": 1.98
     },
     {
       "ticker": "WY",
@@ -8894,7 +10866,11 @@
       "pbr": 1.46,
       "momentum12mPct": -16.16,
       "eps": 0.62,
-      "forwardEps": 0.40764
+      "forwardEps": 0.41,
+      "fcfYieldPct": 4.27,
+      "evEbitda": 25.48,
+      "totalDebtB": 5.38,
+      "totalCashB": 0.35
     },
     {
       "ticker": "WYNN",
@@ -8912,7 +10888,11 @@
       "pbr": -38.07,
       "momentum12mPct": -35.43,
       "eps": 3.54,
-      "forwardEps": 4.03437
+      "forwardEps": 4.03,
+      "fcfYieldPct": 4.51,
+      "evEbitda": 10.6,
+      "totalDebtB": 12.36,
+      "totalCashB": 1.79
     },
     {
       "ticker": "XEL",
@@ -8930,7 +10910,11 @@
       "pbr": 1.94,
       "momentum12mPct": 10.61,
       "eps": 4.29,
-      "forwardEps": 4.57012
+      "forwardEps": 4.57,
+      "fcfYieldPct": -16.68,
+      "evEbitda": 14.25,
+      "totalDebtB": 42.75,
+      "totalCashB": 2.5
     },
     {
       "ticker": "XOM",
@@ -8948,7 +10932,11 @@
       "pbr": 2.37,
       "momentum12mPct": 35.74,
       "eps": 9.99,
-      "forwardEps": 12.18206
+      "forwardEps": 12.18,
+      "fcfYieldPct": 4.5,
+      "evEbitda": 8.44,
+      "totalDebtB": 34.25,
+      "totalCashB": 12.15
     },
     {
       "ticker": "XYL",
@@ -8966,7 +10954,11 @@
       "pbr": 2.12,
       "momentum12mPct": -30.42,
       "eps": 4.51,
-      "forwardEps": 5.8065
+      "forwardEps": 5.81,
+      "fcfYieldPct": 5.58,
+      "evEbitda": 12.34,
+      "totalDebtB": 3.03,
+      "totalCashB": 0.71
     },
     {
       "ticker": "XYZ",
@@ -8984,7 +10976,11 @@
       "pbr": 1.95,
       "momentum12mPct": 13.04,
       "eps": 0.76,
-      "forwardEps": 5.40355
+      "forwardEps": 5.4,
+      "fcfYieldPct": 1.88,
+      "evEbitda": 27.86,
+      "totalDebtB": 7.54,
+      "totalCashB": 8.24
     },
     {
       "ticker": "YUM",
@@ -9002,7 +10998,11 @@
       "pbr": -7.23,
       "momentum12mPct": 9.81,
       "eps": 12.42,
-      "forwardEps": 6.71573
+      "forwardEps": 6.72,
+      "fcfYieldPct": 2.99,
+      "evEbitda": 18.0,
+      "totalDebtB": 12.75,
+      "totalCashB": 2.11
     },
     {
       "ticker": "ZBH",
@@ -9020,7 +11020,11 @@
       "pbr": 1.55,
       "momentum12mPct": 17.59,
       "eps": 3.89,
-      "forwardEps": 8.96245
+      "forwardEps": 8.96,
+      "fcfYieldPct": 7.35,
+      "evEbitda": 10.57,
+      "totalDebtB": 7.66,
+      "totalCashB": 0.43
     },
     {
       "ticker": "ZBRA",
@@ -9038,7 +11042,11 @@
       "pbr": 4.35,
       "momentum12mPct": 30.66,
       "eps": 12.59,
-      "forwardEps": 22.16573
+      "forwardEps": 22.17,
+      "fcfYieldPct": 4.52,
+      "evEbitda": 14.53,
+      "totalDebtB": 2.78,
+      "totalCashB": 0.18
     },
     {
       "ticker": "ZTS",
@@ -9056,7 +11064,11 @@
       "pbr": 9.91,
       "momentum12mPct": -32.8,
       "eps": 5.88,
-      "forwardEps": 6.36279
+      "forwardEps": 6.36,
+      "fcfYieldPct": 6.29,
+      "evEbitda": 10.01,
+      "totalDebtB": 9.26,
+      "totalCashB": 1.53
     }
   ],
   "errors": []
